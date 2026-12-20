@@ -10,9 +10,10 @@ from .load_base import Ctx
 from .util import J, clean, key, norm_lower, read_json
 
 TOPIC_TABLES = {"layered_armor", "achievements", "guides", "habitats", "gathering", "translations",
-                "camps", "quest_availability", "festivals", "canteen", "loot", "gathering_rules", "videos"}
+                "camps", "quest_availability", "festivals", "canteen", "loot", "gathering_rules", "videos",
+                "heavy_bowgun"}
 # Topics whose `entries` is an object of named lists (not a flat list).
-DICT_TOPICS = {"canteen", "loot", "gathering_rules"}
+DICT_TOPICS = {"canteen", "loot", "gathering_rules", "heavy_bowgun"}
 
 TRANSLATABLE = {
     "item": ("items", "name_en"), "monster": ("monsters", "name_en"), "location": ("locations", "name_en"),
@@ -30,7 +31,8 @@ def _files():
     # written by mhw_etl.icons) are not seeds, so the loader must not try to validate them.
     skip = {"schemas", "builds", "icons", "save_format", "melder"}
     # Test fixtures that live next to a seed (shared by pytest and tools/canteen-engine-check.mjs).
-    skip_files = {"sim_cases.json"}
+    # corrections.json (heavy_bowgun) is a research-notes file with its own topic name, not a seed.
+    skip_files = {"sim_cases.json", "corrections.json"}
     return sorted(p for p in root.glob("*/*.json") if p.parent.name not in skip and p.name not in skip_files)
 
 
@@ -50,7 +52,10 @@ def _resolve(c: Ctx, ref_type: str, name: str | None, context: str):
 def _related(c: Ctx, related: list, context: str) -> list:
     out = []
     for r in related or []:
-        out.append({**r, "id": _resolve(c, r.get("type"), r.get("name_en"), context)})
+        rid = _resolve(c, r.get("type"), r.get("name_en"), context)
+        table = TRANSLATABLE.get(r.get("type"), (None,))[0]
+        es = _name_es(c.cur, table, rid) if table and rid is not None else None
+        out.append({**r, "id": rid, **({"name_es": es} if es and not r.get("name_es") else {})})
     return out
 
 
@@ -138,6 +143,7 @@ def load_research(c: Ctx) -> dict:
         vids.setdefault(v["guide_slug"], []).append(
             {**{k: v.get(k) for k in ("youtube_id", "title", "channel", "lang", "views", "likes", "published",
                                       "duration_s", "url")},
+             "topics": v.get("topics") or [],
              "low_confidence": bool(v.get("low_confidence")), "retrieved_at": videos_retrieved})
     for lst in vids.values():
         lst.sort(key=lambda x: (x["low_confidence"], -(x["views"] or 0)))
@@ -211,6 +217,8 @@ def load_research(c: Ctx) -> dict:
                                  "review_notes"], rows)
     loaded["canteen"] = {k: len(v) for k, v in can.items()}
 
+    loaded["heavy_bowgun"] = _load_heavy_bowgun(c, entries_by_topic.get("heavy_bowgun", {}))
+
     for topic, table in (("loot", "loot_rules"), ("gathering_rules", "gathering_rules")):
         rows = []
         for sec, lst in entries_by_topic.get(topic, {}).items():
@@ -262,6 +270,156 @@ def load_research(c: Ctx) -> dict:
         n += cur.rowcount
     loaded["quest_availability"] = n
     return loaded
+
+
+def _name_es(cur, table: str, id_) -> str | None:
+    if id_ is None:
+        return None
+    row = cur.execute(f"SELECT name_es FROM {table} WHERE id = ?", (id_,)).fetchone()
+    return row[0] if row else None
+
+
+def _hbg_armor(c: Ctx, pieces: list, ctx: str, unresolved: dict) -> list:
+    """armor_pre / armor_end entries: an armor piece by name_en, else an armor set (set_id)."""
+    out = []
+    cur = c.cur
+    for p in pieces or []:
+        name = p["name_en"]
+        aid = c.armor.map.get(key(name))
+        sid = c.armor_sets.map.get(key(name)) if aid is None else None
+        if aid is None and sid is None:
+            c.misses.add("armor", name, ctx)
+            unresolved["armor"].append(name)
+        name_es = _name_es(cur, "armor", aid) if aid is not None else _name_es(cur, "armor_sets", sid)
+        out.append({"armor_id": aid, "set_id": sid, "name_en": name, "name_es": name_es, "note_es": p.get("note_es")})
+    return out
+
+
+def _load_heavy_bowgun(c: Ctx, seed: dict) -> dict:
+    """Heavy Bowgun guide (research/heavy_bowgun/hbg_guide.json). An absent seed loads 0 rows.
+
+    Names that do not resolve are kept as NULL ids and listed in the returned `unresolved` report (monsters and
+    guns are the ones the guide cannot work without, so they are called out explicitly).
+    """
+    cur = c.cur
+    unresolved: dict[str, list] = {"armor": [], "skill": [], "weapon": [], "monster": [], "set_bonus": []}
+    guns = {key(r[1]): r for r in cur.execute(
+        "SELECT id, name_en, name_es, rarity FROM weapons WHERE weapon_type = 'heavy-bowgun'").fetchall()}
+
+    def gun(name: str | None, ctx: str) -> dict | None:
+        if not name:
+            return None
+        row = guns.get(key(name))
+        if row is None:
+            c.misses.add("weapon", name, ctx)
+            unresolved["weapon"].append(name)
+            return None
+        return {"weapon_id": row[0], "name_en": row[1], "name_es": row[2], "rarity": row[3]}
+
+    def skill(name: str, ctx: str):
+        sid = _resolve(c, "skill", name, ctx)
+        if sid is None:
+            unresolved["skill"].append(name)
+        return sid
+
+    mods = seed.get("mods", [])
+    mod_ids = {m["id"] for m in mods}
+
+    arch_rows = []
+    for i, e in enumerate(seed.get("archetypes", [])):
+        ctx = f"hbg archetype {e['id']}"
+        sb_name = e.get("set_bonus_en")
+        sb_id = c.bonuses.get(sb_name, ctx) if sb_name else None
+        if sb_name and sb_id is None:
+            unresolved["set_bonus"].append(sb_name)
+        skills = []
+        for s in e.get("skills", []):
+            sid = skill(s["name_en"], ctx)
+            skills.append({"skill_id": sid, "name_en": s["name_en"], "name_es": _name_es(cur, "skills", sid),
+                           "level": s.get("level"), "tier": s.get("tier"), "why_es": s.get("why_es")})
+        for m in e.get("mods", []):
+            if m["mod_id"] not in mod_ids:
+                c.misses.add("hbg_mod", m["mod_id"], ctx)
+        guns_out = []
+        for g in e.get("guns", []):
+            resolved = gun(g["name_en"], ctx)
+            guns_out.append({**(resolved or {"weapon_id": None, "name_en": g["name_en"], "name_es": None}),
+                             "tier": g.get("tier"), "why_es": g.get("why_es")})
+        notes = e.get("notes_es") or []
+        variants = []
+        for v in e.get("variants", []):
+            vctx = f"{ctx} variant {v['id']}"
+            vg = gun(v["gun_en"], vctx)
+            vskills = []
+            for s in v.get("skills", []):
+                sid = skill(s["name_en"], vctx)
+                vskills.append({"skill_id": sid, "name_en": s["name_en"], "name_es": _name_es(cur, "skills", sid),
+                                "level": s.get("level"), "why_es": s.get("why_es")})
+            vbonuses = []
+            for bn in v.get("set_bonuses_en", []):
+                bid = c.bonuses.get(bn, vctx)
+                if bid is None:
+                    unresolved["set_bonus"].append(bn)
+                vbonuses.append({"id": bid, "name_en": bn, "name_es": _name_es(cur, "armor_set_bonuses", bid)})
+            for m in v.get("mods", []):
+                if m["mod_id"] not in mod_ids:
+                    c.misses.add("hbg_mod", m["mod_id"], vctx)
+            variants.append({
+                "id": v["id"], "label_es": v["label_es"], "author": v["author"], "video_id": v["video_id"],
+                "gun": vg or {"weapon_id": None, "name_en": v["gun_en"], "name_es": None, "rarity": None},
+                "awakenings_es": v.get("awakenings_es", []), "mods": v.get("mods", []), "armor_es": v.get("armor_es"),
+                "set_bonuses": vbonuses, "skills": vskills, "tips_es": v.get("tips_es", []),
+                "target_es": v.get("target_es"), "needs_review": bool(v.get("needs_review")),
+                "sources": v.get("sources", [])})
+        arch_rows.append((
+            e["id"], e["letter"], e["label_es"], e.get("style_es"), J(e.get("ammo_keys", [])),
+            J(_hbg_armor(c, e.get("armor_pre"), f"{ctx} armor_pre", unresolved)),
+            J(_hbg_armor(c, e.get("armor_end"), f"{ctx} armor_end", unresolved)),
+            sb_id, J(skills), J(e.get("mods", [])), J(guns_out), J([notes] if isinstance(notes, str) else notes),
+            J(e.get("video_ids", [])), J(variants), bool(e.get("needs_review")), J(e.get("sources", [])), i + 1))
+    c.insert("hbg_archetypes", ["id", "letter", "label_es", "style_es", "ammo_keys", "armor_pre", "armor_end",
+                                "set_bonus_id", "skills", "mods", "guns", "notes_es", "video_ids", "variants",
+                                "needs_review", "sources", "sort_order"], arch_rows)
+
+    mon_rows = []
+    for i, e in enumerate(seed.get("monsters", [])):
+        ctx = f"hbg monster {e['name_en']}"
+        mid = c.monsters.get(e["name_en"], ctx)
+        if mid is None:
+            unresolved["monster"].append(e["name_en"])
+            continue
+        options = [{"ammo": o["ammo"], "target_es": o.get("target_es"),
+                    "gun_pre": gun(o.get("gun_pre_en"), f"{ctx} gun_pre"),
+                    "gun_end": gun(o.get("gun_end_en"), f"{ctx} gun_end")}
+                   for o in e.get("options", [])]
+        mon_rows.append((mid, e.get("sort", i + 1), e["stage"], e["primary"], e.get("secondary"), J(options),
+                         e.get("tempered_es"), e.get("changes_es"), bool(e.get("needs_review")),
+                         J(e.get("sources", []))))
+    c.insert("hbg_monsters", ["monster_id", "sort_order", "stage", "primary_arch", "secondary_arch", "options",
+                              "tempered_es", "changes_es", "needs_review", "sources"], mon_rows)
+
+    c.insert("hbg_mods", ["id", "name_es", "name_en", "effect_es", "limit_es", "notes_es", "needs_review", "sources",
+                          "sort_order"],
+             [(m["id"], m["name_es"], m.get("name_en"), m.get("effect_es"), m.get("limit_es"), m.get("notes_es"),
+               bool(m.get("needs_review")), J(m.get("sources", [])), i + 1) for i, m in enumerate(mods)])
+
+    c.insert("hbg_sections", ["id", "tab", "title_es", "body_md_es", "data", "video_ids", "needs_review", "sources",
+                              "sort_order"],
+             [(s["id"], s["tab"], s["title_es"], s.get("body_md_es"),
+               J(s["data"]) if s.get("data") is not None else None, J(s.get("video_ids", [])),
+               bool(s.get("needs_review")), J(s.get("sources", [])), s.get("sort", i + 1))
+              for i, s in enumerate(seed.get("sections", []))])
+
+    c.insert("hbg_credits", ["name", "role_es", "video_ids", "sort_order"],
+             [(k["name"], k.get("role_es"), J(k.get("video_ids", [])), i + 1)
+              for i, k in enumerate(seed.get("credits", []))])
+
+    counts = {"archetypes": len(arch_rows), "monsters": len(mon_rows), "mods": len(mods),
+              "sections": len(seed.get("sections", [])), "credits": len(seed.get("credits", []))}
+    unres = {k: sorted(set(v)) for k, v in unresolved.items() if v}
+    if unres:
+        counts["unresolved"] = unres
+    return counts
 
 
 def _src(e: dict) -> str:

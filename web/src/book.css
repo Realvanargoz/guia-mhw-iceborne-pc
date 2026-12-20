@@ -544,6 +544,10 @@ a:focus-visible {
   color: var(--gold-hi);
   border-bottom: 1px solid var(--gold-lo);
 }
+.table-wrap thead th:first-child {
+  background: linear-gradient(#3a2216, #26160d);
+  color: var(--gold-hi);
+}
 .table td {
   font-family: var(--font-data);
 }

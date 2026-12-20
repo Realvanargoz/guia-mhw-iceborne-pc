@@ -132,7 +132,12 @@
     "elemental",
     "status",
     "ranged_ammo",
-    "comfort_survival"
+    "comfort_survival",
+    "hbg_sticky",
+    "hbg_pierce",
+    "hbg_spread",
+    "hbg_elemental",
+    "hbg_normal"
    ]
   },
   "bow": {
@@ -347,7 +352,7 @@
      "why_es": "el daño de las fiolas no usa Agitator"
     }
    ],
-   "notes_es": "Seguimos el vídeo de Dem sobre el Hacha de carga con Impact Phial. Guard 5 sale del estilo de juego «bloqueo». Artillery 5 solo se alcanza con un bonus de set que levante el límite del secreto.",
+   "notes_es": "Seguimos el vídeo de Dem sobre el Hacha de carga con Impact Phial. Guard 5 sale del estilo de juego «bloqueo». Artillería 5 solo se alcanza con un bonus de set que levante el límite del secreto.",
    "needs_review": true,
    "sources": [
     {
@@ -561,6 +566,333 @@
    "discard": [],
    "notes_es": "Arquetipo de seguridad válido para cualquier arma.",
    "needs_review": true
+  },
+  "hbg_sticky": {
+   "label_es": "Ballesta pesada: Explosivos",
+   "weapon_types": [
+    "heavy-bowgun"
+   ],
+   "skills": [
+    {
+     "skill": "Artillery",
+     "level": 5,
+     "tier": 1,
+     "why_es": "Sube el daño de la munición Explosivo y de los ataques explosivos. Los niveles 4 y 5 necesitan Artillería clave (3 piezas de Zorah α+)."
+    },
+    {
+     "skill": "Free Elem/Ammo Up",
+     "level": 3,
+     "tier": 1,
+     "why_es": "Munición plus: cargadores más grandes. Con Explosivo 3 cada disparo extra cuenta."
+    },
+    {
+     "skill": "Special Ammo Boost",
+     "level": 2,
+     "tier": 2,
+     "why_es": "Sube un 10 % o un 20 % el disparo especial (Corazón o Francotirador de Wyvern)."
+    },
+    {
+     "skill": "Slugger",
+     "level": 3,
+     "tier": 2,
+     "why_es": "La munición Explosivo y los golpes de la ballesta aturden más."
+    },
+    {
+     "skill": "Stun Resistance",
+     "level": 3,
+     "tier": 2,
+     "why_es": "Anti aturdimiento: no te interrumpen a mitad de una tanda de disparos."
+    },
+    {
+     "skill": "Health Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Más vida para equivocarte cerca del monstruo."
+    },
+    {
+     "skill": "Guard",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Menos retroceso y menos aguante gastado al bloquear con el mod Escudo."
+    },
+    {
+     "skill": "Guard Up",
+     "level": 1,
+     "tier": 3,
+     "why_es": "Escudo: permite bloquear ataques que normalmente no se bloquean."
+    }
+   ],
+   "requires_bonus_any": [
+    "Zorah Magdaros Essence",
+    "Brachydios Will"
+   ],
+   "discard": [],
+   "notes_es": "Munición Explosivo 3 con Racimo y disparo especial. Daño explosivo y aturdimiento; pide mucha Artillería y un buen escudo. Artillería 5 solo se alcanza con Artillería clave: 3 piezas de Zorah α+ (Esencia Zorah Magdaros) o 4 de Brach Colérico α+ (Voluntad de Brachydios). Hoja de guía de Ballesta pesada; los niveles son una propuesta.",
+   "needs_review": true,
+   "sources": [
+    {
+     "id": "yt_dem_hbg_builds",
+     "title": "Dem: builds de Ballesta pesada (sin endgame)",
+     "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+    }
+   ]
+  },
+  "hbg_pierce": {
+   "label_es": "Ballesta pesada: Perforante",
+   "weapon_types": [
+    "heavy-bowgun"
+   ],
+   "skills": [
+    {
+     "skill": "Piercing Shots",
+     "level": 2,
+     "tier": 1,
+     "why_es": "Sube un 20 % el daño de la munición Perforante."
+    },
+    {
+     "skill": "Free Elem/Ammo Up",
+     "level": 3,
+     "tier": 1,
+     "why_es": "Munición plus: cargadores más grandes."
+    },
+    {
+     "skill": "Mind's Eye/Ballistics",
+     "level": 1,
+     "tier": 1,
+     "why_es": "Evita que los disparos reboten en partes duras."
+    },
+    {
+     "skill": "Weakness Exploit",
+     "level": 3,
+     "tier": 2,
+     "why_es": "Más afinidad al acertar a puntos débiles."
+    },
+    {
+     "skill": "Critical Eye",
+     "level": 5,
+     "tier": 2,
+     "why_es": "Afinidad directa para la munición física."
+    },
+    {
+     "skill": "Critical Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+    },
+    {
+     "skill": "Health Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Más vida."
+    },
+    {
+     "skill": "Guard Up",
+     "level": 1,
+     "tier": 3,
+     "why_es": "Escudo opcional: bloquea ataques que normalmente no se bloquean."
+    }
+   ],
+   "discard": [],
+   "notes_es": "Munición Perforante 3 en línea recta. Atraviesa cuerpos largos y pega varias veces; pide afinidad y buenos cargadores. Hoja de guía de Ballesta pesada; los niveles son una propuesta.",
+   "needs_review": true,
+   "sources": [
+    {
+     "id": "yt_dem_hbg_builds",
+     "title": "Dem: builds de Ballesta pesada (sin endgame)",
+     "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+    }
+   ]
+  },
+  "hbg_spread": {
+   "label_es": "Ballesta pesada: Abanico",
+   "weapon_types": [
+    "heavy-bowgun"
+   ],
+   "skills": [
+    {
+     "skill": "Spread/Power Shots",
+     "level": 2,
+     "tier": 1,
+     "why_es": "Sube un 20 % el daño de la munición Abanico."
+    },
+    {
+     "skill": "Free Elem/Ammo Up",
+     "level": 3,
+     "tier": 1,
+     "why_es": "Munición plus: cargadores más grandes."
+    },
+    {
+     "skill": "Guard",
+     "level": 5,
+     "tier": 1,
+     "why_es": "El estilo vive de bloquear cerca del monstruo."
+    },
+    {
+     "skill": "Offensive Guard",
+     "level": 3,
+     "tier": 2,
+     "why_es": "Bloqueo agresivo: más ataque tras bloquear en el momento justo."
+    },
+    {
+     "skill": "Weakness Exploit",
+     "level": 3,
+     "tier": 2,
+     "why_es": "Más afinidad al acertar a puntos débiles."
+    },
+    {
+     "skill": "Guard Up",
+     "level": 1,
+     "tier": 2,
+     "why_es": "Escudo: bloquea ataques que normalmente no se bloquean."
+    },
+    {
+     "skill": "Critical Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+    },
+    {
+     "skill": "Health Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Más vida."
+    }
+   ],
+   "discard": [],
+   "notes_es": "Munición Abanico 3 a quemarropa. Mucho daño cerca del monstruo, con escudo y bloqueo constante. Hoja de guía de Ballesta pesada; los niveles son una propuesta.",
+   "needs_review": true,
+   "sources": [
+    {
+     "id": "yt_dem_hbg_builds",
+     "title": "Dem: builds de Ballesta pesada (sin endgame)",
+     "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+    }
+   ]
+  },
+  "hbg_elemental": {
+   "label_es": "Ballesta pesada: Elemental",
+   "weapon_types": [
+    "heavy-bowgun"
+   ],
+   "skills": [
+    {
+     "skill": "Critical Element",
+     "level": 1,
+     "tier": 1,
+     "why_es": "Los críticos también multiplican el daño elemental (×1,5 en ballesta pesada)."
+    },
+    {
+     "skill": "Ice Attack",
+     "level": 5,
+     "tier": 1,
+     "why_es": "Ataque elemental. Cámbiala por Ataque de fuego, agua, rayo o draco según la debilidad de 3 estrellas del monstruo."
+    },
+    {
+     "skill": "Free Elem/Ammo Up",
+     "level": 3,
+     "tier": 1,
+     "why_es": "Munición plus: cargadores más grandes."
+    },
+    {
+     "skill": "Weakness Exploit",
+     "level": 3,
+     "tier": 2,
+     "why_es": "El daño elemental también se beneficia de los puntos débiles."
+    },
+    {
+     "skill": "Critical Eye",
+     "level": 4,
+     "tier": 2,
+     "why_es": "Afinidad para que el Elemento crítico rinda."
+    },
+    {
+     "skill": "Health Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Más vida."
+    },
+    {
+     "skill": "Guard Up",
+     "level": 1,
+     "tier": 3,
+     "why_es": "Escudo opcional."
+    }
+   ],
+   "discard": [
+    {
+     "skill": "Critical Boost",
+     "why_es": "el daño elemental no usa el multiplicador de Critical Boost"
+    }
+   ],
+   "notes_es": "Munición elemental con Elemento crítico (en la ballesta pesada el crítico elemental multiplica por 1,5). Funciona contra monstruos con debilidad de 3 estrellas. Cambia Ataque de hielo por el ataque del elemento débil del monstruo (fuego, agua, rayo o draco). Hoja de guía de Ballesta pesada; los niveles son una propuesta.",
+   "needs_review": true,
+   "sources": [
+    {
+     "id": "yt_dem_hbg_elemental",
+     "title": "Dem: builds elementales de Ballesta pesada",
+     "url": "https://www.youtube.com/watch?v=_AD9WTGEXJE"
+    }
+   ]
+  },
+  "hbg_normal": {
+   "label_es": "Ballesta pesada: Normal",
+   "weapon_types": [
+    "heavy-bowgun"
+   ],
+   "skills": [
+    {
+     "skill": "Normal Shots",
+     "level": 2,
+     "tier": 1,
+     "why_es": "Sube un 20 % el daño de la munición Normal."
+    },
+    {
+     "skill": "Free Elem/Ammo Up",
+     "level": 3,
+     "tier": 1,
+     "why_es": "Munición plus: cargadores más grandes."
+    },
+    {
+     "skill": "Mind's Eye/Ballistics",
+     "level": 1,
+     "tier": 2,
+     "why_es": "Evita que los disparos reboten en partes duras."
+    },
+    {
+     "skill": "Weakness Exploit",
+     "level": 3,
+     "tier": 2,
+     "why_es": "Más afinidad al acertar a puntos débiles."
+    },
+    {
+     "skill": "Critical Eye",
+     "level": 5,
+     "tier": 2,
+     "why_es": "Afinidad directa para la munición física."
+    },
+    {
+     "skill": "Critical Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+    },
+    {
+     "skill": "Health Boost",
+     "level": 3,
+     "tier": 3,
+     "why_es": "Más vida."
+    }
+   ],
+   "discard": [],
+   "notes_es": "Munición Normal 3 a media distancia. Cómoda y de cargador largo; funciona con casi todo. Hoja de guía de Ballesta pesada; los niveles son una propuesta.",
+   "needs_review": true,
+   "sources": [
+    {
+     "id": "yt_dem_hbg_builds",
+     "title": "Dem: builds de Ballesta pesada (sin endgame)",
+     "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+    }
+   ]
   }
  },
  "play_styles": {
@@ -631,6 +963,14 @@
   "yt_dem_cb_impact": {
    "title": "Dem: build de Hacha de carga con fiola de impacto",
    "url": "https://www.youtube.com/watch?v=ozzSBPNg5aw"
+  },
+  "yt_dem_hbg_builds": {
+   "title": "Dem: builds de Ballesta pesada (sin endgame)",
+   "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+  },
+  "yt_dem_hbg_elemental": {
+   "title": "Dem: builds elementales de Ballesta pesada",
+   "url": "https://www.youtube.com/watch?v=_AD9WTGEXJE"
   }
  }
 }

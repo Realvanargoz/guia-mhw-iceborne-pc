@@ -5,7 +5,7 @@ import { Link, useParams } from "react-router-dom";
 import { useApi } from "../api";
 import { ELink, ErrorBox, Loading, Name, Pct, Rarity, RankBadge, Section } from "../components/ui";
 import { usePageTitle } from "../usePageTitle";
-import { ARMOR_TYPE, ELEMENT_ES, WEAPON_TYPE } from "../labels";
+import { AMMO_LABEL, ARMOR_TYPE, ELEMENT_ES, WEAPON_TYPE, RECOIL_DEV_LEGEND, RECOIL_NO_DATA, ammoGlyph, deviationEs, recoilEs, recoilKnown, reloadEs, specialEs } from "../labels";
 
 export function WeaponList() {
   const [type, setType] = useState("great-sword");
@@ -92,6 +92,46 @@ export function WeaponPage() {
           <p className="muted">Sin receta en la base de datos.</p>
         )}
       </Section>
+      {w.ammo && (
+        <Section title="Munición">
+          {w.weapon_type === "heavy-bowgun" && (
+            <p className="small">
+              <Link to="/ballesta-pesada">Guía de Ballesta pesada</Link>
+            </p>
+          )}
+          <div className="table-wrap">
+            <table className="table">
+              <thead>
+                <tr>
+                  <th>Munición</th>
+                  <th>Cargador</th>
+                  <th>Retroceso</th>
+                  <th>Recarga</th>
+                </tr>
+              </thead>
+              <tbody>
+                {Object.entries(w.ammo.ammo as Record<string, any>).map(([k, c]) => (
+                  <tr key={k}>
+                    <td>
+                      <img src={ammoGlyph(k)} alt="" width={18} height={18} /> {AMMO_LABEL[k] ?? k}
+                    </td>
+                    <td>
+                      {c.clip}
+                      {c.rapid ? <span className="badge" title="Disparo rápido"> Rápido</span> : null}
+                    </td>
+                    <td title={recoilKnown(c.recoil) ? undefined : RECOIL_NO_DATA}>{recoilEs(c.recoil)}{recoilKnown(c.recoil) ? null : <span className="sr-only"> {RECOIL_NO_DATA}</span>}</td>
+                    <td>{reloadEs(c.reload) || "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="muted small">
+            Desvío: {deviationEs(w.ammo.deviation)} · Especial: {specialEs(w.ammo.special) || "—"}
+          </p>
+          <p className="muted small">{RECOIL_DEV_LEGEND}</p>
+        </Section>
+      )}
       <Section title="Árbol de mejora">
         <ol className="tree">
           {w.tree.map((t: any) => (

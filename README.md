@@ -29,6 +29,7 @@ Requisitos: Windows 10 u 11 y Microsoft Edge (la aplicación abre su propia vent
 - **Constructor de equipo** con composiciones guardadas en tu base de datos local.
 - **Calendario** de festivales, asedios y recordatorios propios.
 - **Cantina**, **fusionador** de objetos y guías de misiones, mapas y coronas.
+- **Guía de Ballesta pesada**: qué ballesta y qué munición usar contra cada monstruo, cinco arquetipos de build con variantes de endgame, tabla de munición de cada ballesta, mods y manejo. Cada arquetipo se abre en el Constructor ya configurado.
 - **Logros** con seguimiento de progreso.
 - **Perfil desde tu partida de Steam**: se lee en modo solo lectura y solo al pulsar «Actualizar perfil».
 - **Funciona sin conexión**, sin cuenta, sin publicidad y sin telemetría.
@@ -111,6 +112,7 @@ pwsh scripts/build-windows.ps1 -Version x.y.z -OptimizeIcons
 - Las licencias de las librerías, tipografías y código de terceros están en [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 - Monster Hunter, Monster Hunter: World, Iceborne, sus personajes, monstruos, nombres, iconos e imágenes son marcas y obras protegidas de **CAPCOM CO., LTD.** © CAPCOM CO., LTD. ALL RIGHTS RESERVED. Steam es una marca de Valve Corporation. Este proyecto es una guía de aficionados: **no está afiliado, patrocinado ni respaldado por Capcom, Valve ni Steam**. Si eres titular de derechos y quieres que se retire o cambie algún contenido, escribe a info@asesoriatics.com.
 - **Idea del constructor de builds:** el constructor por fases se basa en el método de **Dem** ([youtube.com/@Demsito](https://www.youtube.com/@Demsito)), explicado en su vídeo [«DEJA de COPIAR Builds y EMPIEZA a CREARLAS con ESTE Método»](https://www.youtube.com/watch?v=ozzSBPNg5aw). La idea y el orden de los pasos son suyos; esta guía no está afiliada a su canal.
+- **Guía de Ballesta pesada:** investigación a partir de los vídeos de DaRK FaLGu ([youtube.com/watch?v=F0V5UkF5svQ](https://www.youtube.com/watch?v=F0V5UkF5svQ)), Franky Quests ([OKFPW3OgAiI](https://www.youtube.com/watch?v=OKFPW3OgAiI)), Dem ([38QwGFRDS44](https://www.youtube.com/watch?v=38QwGFRDS44) y [_AD9WTGEXJE](https://www.youtube.com/watch?v=_AD9WTGEXJE)) Akrem ([JAGgKurTUkI](https://www.youtube.com/watch?v=JAGgKurTUkI)) y Chancla de Fresa ([ZJUWbVLNR9A](https://www.youtube.com/watch?v=ZJUWbVLNR9A), variantes de endgame); las tablas de munición salen de MHWorldData (MIT). Los vídeos pertenecen a sus autores.
 - **Fuentes de datos:** MHWorldData (Gathering Hall Studios, MIT), mhw-db.com, Kiranico, Fextralife Monster Hunter World Wiki, Monster Hunter Wiki, PowerPyx, mhw.poedb.tw (también los iconos de los ingredientes de la cantina), Fandom («How the Monster Hunter World Canteen Works»: regla de nivel por rama), Team BRG y la guía «Meowster's Hunting Book» de Steam Community (colores de las ramas de la cantina), Game8, Pondryhills, el calendario oficial de eventos de Capcom y los textos oficiales de logros de Steam. Los vídeos de YouTube pertenecen a sus autores y solo se cargan al pulsarlos. Las guías son resúmenes propios y cada ficha enlaza sus fuentes.
 
 ## Desarrollo con IA

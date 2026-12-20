@@ -11,7 +11,7 @@ import { Loading } from "../../components/ui";
 import { RANK_LABEL } from "../../labels";
 import "../../builder.css";
 import "../../planner.css";
-import { DraftStatus, SkillCat, deleteDraft, getDraft, getVersion, loadSetBonuses, loadSkills, loadTemplate, solveSig, useCatalog, useDraftAutosave } from "./planApi";
+import { DraftStatus, SkillCat, deleteDraft, getDraft, getVersion, loadRules, loadSetBonuses, loadSkills, loadTemplate, solveSig, useCatalog, useDraftAutosave } from "./planApi";
 import {
   Draft,
   PlanState,
@@ -116,7 +116,8 @@ export default function Wizard() {
   const step = stepFromParams(sp);
   const idx = STEPS.findIndex((s) => s.id === step);
   const [offer, setOffer] = useState<Draft | null>(null);
-  const [bootDone, setBootDone] = useState(() => readBoot(sp).kind !== "none");
+  const [bootDone, setBootDone] = useState(() => { const k = readBoot(sp).kind; return k !== "none" && k !== "link"; });
+  const [prevDraft, setPrevDraft] = useState<Draft | null>(null);
   const [navOpen, setNavOpen] = useState(false);
   const [live, setLive] = useState("");
   const [visitedEditor, setVisitedEditor] = useState(step === "probar");
@@ -153,6 +154,41 @@ export default function Wizard() {
       loadTemplate({ monster: b.monster, goal: b.goal, rank: objective.rank, cap: b.cap })
         .then((template) => dispatch({ type: "applyTemplate", template, silent: true }))
         .catch(() => undefined); // la plantilla es solo informativa; el editor sigue funcionando
+      return;
+    }
+    if (b.kind === "link" && b.weapon) {
+      /* ?arma=&arquetipo=&ranuras= desde las guías de arma: plan nuevo en «objetivo» con la plantilla ya aplicada */
+      const rank = b.rank ?? "MR";
+      /* el enlace ya está consumido: se quita de la URL (F5 o cambiar de paso no deben rehacer el plan); se conserva ?paso= */
+      const stripped = new URLSearchParams(sp);
+      ["arma", "arquetipo", "ranuras", "monster", "rank"].forEach((k) => stripped.delete(k));
+      setSp(stripped, { replace: true });
+      (async () => {
+        /* si había un borrador previo, no se pierde: se ofrece restaurarlo (el autoguardado solo escribe tras editar) */
+        getDraft()
+          .then((r) => {
+            if (r.draft && (r.draft.plan?.targets?.length || r.draft.plan?.objective)) setPrevDraft(r.draft);
+          })
+          .catch(() => undefined);
+        let archetype = b.archetype;
+        try {
+          const r = await loadRules();
+          if (archetype && !r.weapon_types[b.weapon!]?.archetypes.includes(archetype)) archetype = null;
+        } catch {
+          archetype = null;
+        }
+        const objective = { ...emptyObjective(), weapon_type: b.weapon, archetype, monster_id: b.monster, weapon_slots: b.slots, rank, cap: b.cap };
+        dispatch({ type: "loadDraft", draft: { plan: { objective, mode: b.owned ? "owned" : "ideal" }, step: "objetivo" } });
+        if (archetype || b.monster) {
+          try {
+            const template = await loadTemplate({ monster: b.monster, rank, cap: b.cap, archetype });
+            dispatch({ type: "applyTemplate", template, silent: true });
+          } catch {
+            /* la plantilla es opcional: el paso «objetivo» sigue siendo editable */
+          }
+        }
+        setBootDone(true);
+      })();
       return;
     }
     if (b.kind === "saved" && b.saved != null) {
@@ -268,6 +304,35 @@ export default function Wizard() {
             </button>
             <button type="button" className="bd-btn bd-btn--ghost" onClick={startOver}>
               Empezar de cero
+            </button>
+          </div>
+        </section>
+      )}
+
+      {prevDraft && !offer && (
+        <section className="pl-banner" aria-label="Plan nuevo desde la guía">
+          <p>
+            Se ha creado un plan nuevo desde la guía de Ballesta pesada; tu borrador anterior se sustituirá cuando edites.
+          </p>
+          <div className="pl-row">
+            <button
+              type="button"
+              className="bd-btn"
+              onClick={() => {
+                dispatch({ type: "loadDraft", draft: prevDraft });
+                setPrevDraft(null);
+                const s = prevDraft.step;
+                if (s && STEPS.some((x) => x.id === s)) {
+                  const n = new URLSearchParams(sp);
+                  n.set("paso", s);
+                  setSp(n, { replace: true });
+                }
+              }}
+            >
+              Volver a mi borrador
+            </button>
+            <button type="button" className="bd-btn bd-btn--ghost" onClick={() => setPrevDraft(null)}>
+              Descartar aviso
             </button>
           </div>
         </section>

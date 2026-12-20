@@ -414,7 +414,7 @@ export const branchIcons = {
 };
 
 // gold wax seal for anim/skill-seal.webm (drawn on a 120 px box)
-export function skillSealSvg() {
+export function skillSealSvg(emblem) {
   const r = rng(4242), p1 = r() * 6.28, p2 = r() * 6.28, blob = [];
   for (let i = 0; i < 160; i++) {
     const t = (i / 160) * Math.PI * 2, rad = 52 * (1 + 0.04 * Math.sin(14 * t + p1) + 0.03 * Math.sin(7 * t + p2));
@@ -431,8 +431,98 @@ export function skillSealSvg() {
 <circle cx="60" cy="60" r="40" fill="none" stroke="#6e430c" stroke-width="2.2"/>
 <circle cx="60" cy="60" r="37.6" fill="none" stroke="#fff0b0" stroke-width="1.1" stroke-opacity=".7"/>
 <circle cx="60" cy="60" r="33.5" fill="none" stroke="#6e430c" stroke-width="1" stroke-opacity=".6" stroke-dasharray="1.2 3.2" stroke-linecap="round"/>
-${st} transform="translate(1.2 1.6)" fill="#6e430c"/>${st} transform="translate(-.8 -.8)" fill="#fff0b0"/>${st} fill="#d8a540"/>
-<circle cx="60" cy="61" r="4.5" fill="#8a5a12"/>
+${emblem ? `<g transform="translate(1.2 1.6)">${emblem('#6e430c')}</g><g transform="translate(-.8 -.8)">${emblem('#fff0b0')}</g>${emblem('#d8a540')}` : `${st} transform="translate(1.2 1.6)" fill="#6e430c"/>${st} transform="translate(-.8 -.8)" fill="#fff0b0"/>${st} fill="#d8a540"/>
+<circle cx="60" cy="61" r="4.5" fill="#8a5a12"/>`}
 <ellipse cx="40" cy="31" rx="15" ry="7" transform="rotate(-35 40 31)" fill="#fff" opacity=".22"/>
 </svg>`;
 }
+
+/* ------------------------------------------------------------------ heavy bowgun guide (web/public/ui/hbg/) */
+// glyphs: 24x24, single colour (currentColor). Strokes use currentColor too. No masks/ids needed.
+const hb = (body) => `<svg ${NS} viewBox="0 0 24 24" width="24" height="24" fill="currentColor">${body}</svg>\n`;
+const hs = (d, w = 1.6) => `<path d="${d}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const burst = (cx, cy, R, r, n, rot = -90) => `<polygon points="${starPts(cx, cy, R, r, rot, n)}"/>`;
+export const hbgIcons = {
+  // --- archetypes
+  'arch-sticky': hb(`<circle cx="9" cy="15" r="5.6"/><path d="M12.6 10.6 Q14 8.8 15.4 8.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>${burst(17.6, 6.4, 5.6, 2.4, 8)}`),
+  'arch-pierce': hb(`${hs('M2 12 H19', 1.8)}<path d="M22.4 12 L17.6 8.8 V15.2 Z"/><ellipse cx="8" cy="12" rx="2.2" ry="6.4" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="13.6" cy="12" rx="2" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/>`),
+  'arch-spread': hb(`<circle cx="3.6" cy="12" r="1.8"/>${hs('M5 11.4 L17.2 5.2 M5.4 12 H18.4 M5 12.6 L17.2 18.8', 1.2)}<circle cx="19.2" cy="4.4" r="2.5"/><circle cx="21" cy="12" r="2.5"/><circle cx="19.2" cy="19.6" r="2.5"/>`),
+  'arch-elemental': hb(`<path fill-rule="evenodd" d="M12 1.6 C16.8 6.8 19.8 10 19.8 14.2 A7.8 7.8 0 0 1 4.2 14.2 C4.2 11.2 6 9 7.8 7.2 C8 9 8.6 10 9.8 10.6 C9.2 7 10.2 4 12 1.6 Z M13.4 10.6 L8.6 15.8 H11.8 L10.6 19.8 L15.6 14 H12.4 Z"/>`),
+  'arch-normal': hb(`<circle cx="16.4" cy="12" r="6"/>${hs('M2.4 8.6 H8.4 M1.4 12 H8 M2.4 15.4 H8.4', 1.5)}`),
+  // --- ammo
+  'ammo-normal': hb(`<path d="M12 1.8 Q16.6 5.4 16.6 10.4 V19 H7.4 V10.4 Q7.4 5.4 12 1.8 Z"/><rect x="6.4" y="20.2" width="11.2" height="2.2" rx=".8"/>`),
+  'ammo-pierce': hb(`<path d="M12 1 L15.2 8.6 H8.8 Z"/>${hs('M12 8 V21.4', 2)}<path d="M8 15.8 H16 M8.6 19 H15.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>`),
+  'ammo-spread': hb(`<circle cx="12" cy="6.4" r="4"/><circle cx="6.2" cy="16.4" r="4"/><circle cx="17.8" cy="16.4" r="4"/>`),
+  'ammo-sticky': hb(`<circle cx="12" cy="9.4" r="7.4"/><path d="M6.2 13 Q6.2 21.6 7.9 21.6 Q9.6 21.6 9.6 14 Z M14 14 Q14 19 15.2 19 Q16.4 19 16.4 13.4 Z M10.6 15 Q10.6 22.4 12 22.4 Q13.4 22.4 13.4 15 Z"/>`),
+  'ammo-cluster': hb(`<circle cx="12" cy="12" r="5.4"/><circle cx="12" cy="3.4" r="2.2"/><circle cx="12" cy="20.6" r="2.2"/><circle cx="3.4" cy="12" r="2.2"/><circle cx="20.6" cy="12" r="2.2"/><circle cx="5.9" cy="5.9" r="1.6"/><circle cx="18.1" cy="5.9" r="1.6"/><circle cx="5.9" cy="18.1" r="1.6"/><circle cx="18.1" cy="18.1" r="1.6"/>`),
+  'ammo-fire': hb(`<path d="M12.4 1.2 C13 5 17.8 7.6 18.6 13.2 C19.4 18.6 16 22.6 12 22.6 C8 22.6 4.8 19.6 5.4 15 C5.8 12.2 7.4 10.6 8.6 9 C9 10.6 9.6 11.4 10.6 11.8 C10.2 8 10.8 4.2 12.4 1.2 Z M12 14.6 C10.6 16 10.2 17.4 10.8 18.6 C11.4 19.6 12.8 19.6 13.4 18.6 C14 17.4 13.4 15.8 12 14.6 Z" fill-rule="evenodd"/>`),
+  'ammo-water': hb(`<path d="M12 1.6 C14.4 6 19 10.4 19 15 A7 7 0 0 1 5 15 C5 10.4 9.6 6 12 1.6 Z"/>`),
+  'ammo-thunder': hb(`<path d="M14.4 1 L4.6 13.2 H10.4 L8.4 23 L19.6 9.6 H13.4 L16 1 Z"/>`),
+  'ammo-ice': hb(`${hs('M12 1.8 V22.2 M3.2 6.9 L20.8 17.1 M3.2 17.1 L20.8 6.9', 1.8)}${hs('M9.2 3.6 L12 6.2 L14.8 3.6 M9.2 20.4 L12 17.8 L14.8 20.4 M3.6 10.6 L7.2 9.6 L6.6 6.2 M20.4 13.4 L16.8 14.4 L17.4 17.8 M20.4 10.6 L16.8 9.6 L17.4 6.2 M3.6 13.4 L7.2 14.4 L6.6 17.8', 1.3)}`),
+  'ammo-dragon': hb(`<path fill-rule="evenodd" d="M1 12 Q12 1.6 23 12 Q12 22.4 1 12 Z M12 5.6 C10.4 7.8 10.4 16.2 12 18.4 C13.6 16.2 13.6 7.8 12 5.6 Z"/><path d="M12 2.6 L13 5 H11 Z M5 4.4 L8 6.2 L6.2 7.6 Z M19 4.4 L16 6.2 L17.8 7.6 Z"/>`),
+  'ammo-status': hb(`<path d="M9 1.8 H15 V3.4 H14 V8.4 L19.4 18 A2.4 2.4 0 0 1 17.3 21.6 H6.7 A2.4 2.4 0 0 1 4.6 18 L10 8.4 V3.4 H9 Z M7.4 15.6 H16.6 L18 18.2 H6 Z" fill-rule="evenodd"/><circle cx="12" cy="12.6" r="1.1"/>`),
+  'ammo-wyvern': hb(`<path d="M12 21.6 C5 16.4 1.6 12.6 1.6 8.6 A4.9 4.9 0 0 1 12 6.2 A4.9 4.9 0 0 1 22.4 8.6 C22.4 12.6 19 16.4 12 21.6 Z M12 8.4 L9 14 H11.2 L10.6 17.8 L15 12 H12.8 L14 8.4 Z" fill-rule="evenodd"/><path d="M3 4 L7 1.6 L6 5 Z M21 4 L17 1.6 L18 5 Z"/>`),
+  'ammo-slicing': hb(`<path fill-rule="evenodd" d="M12 1.4 L14.2 4.6 L18 3.8 L18.4 7.6 L22 9 L19.8 12 L22 15 L18.4 16.4 L18 20.2 L14.2 19.4 L12 22.6 L9.8 19.4 L6 20.2 L5.6 16.4 L2 15 L4.2 12 L2 9 L5.6 7.6 L6 3.8 L9.8 4.6 Z M12 8.8 A3.2 3.2 0 1 0 12.01 8.8 Z"/>`),
+  // --- mods
+  'mod-recoil': hb(`<rect x="12.4" y="8.4" width="9.6" height="7.2" rx="1.4"/>${hs('M9 12 H1.8 M4.8 8.8 L1.6 12 L4.8 15.2', 1.8)}${hs('M9.8 5.8 L7.6 3.6 M9.8 18.2 L7.6 20.4', 1.4)}`),
+  'mod-reload': hb(`${hs('M19.6 12 A7.6 7.6 0 1 1 16.8 6.2', 2)}<path d="M13.2 2.6 L20.4 4 L17.6 10.4 Z"/><rect x="10.8" y="9" width="2.4" height="6" rx="1"/>`),
+  'mod-deviation': hb(`<path fill-rule="evenodd" d="M12 3.6 A8.4 8.4 0 1 1 11.99 3.6 Z M12 5.4 A6.6 6.6 0 1 0 12.01 5.4 Z"/>${hs('M12 .8 V6 M12 18 V23.2 M.8 12 H6 M18 12 H23.2', 1.5)}<path d="M12 9.6 L14.4 12 L12 14.4 L9.6 12 Z"/>${hs('M5 20.6 Q8 18 10.6 20.6 T16 20.6', 1.2)}`),
+  'mod-close': hb(`<circle cx="12" cy="12" r="2.6"/>${hs('M2.2 6 L7.4 12 L2.2 18 M21.8 6 L16.6 12 L21.8 18', 2)}`),
+  'mod-long': hb(`${hs('M2 12 H22 M6 7.6 L1.8 12 L6 16.4 M18 7.6 L22.2 12 L18 16.4', 1.8)}<rect x="10.4" y="8" width="3.2" height="8" rx=".8"/>`),
+  'mod-shield': hb(`<path fill-rule="evenodd" d="M12 1.6 L20.8 4.6 V11 C20.8 16.6 17 20.6 12 22.6 C7 20.6 3.2 16.6 3.2 11 V4.6 Z M12 4 L5.4 6.3 V11 C5.4 15.2 8.4 18.4 12 20.2 Z"/>`),
+  'mod-barrel': hb(`<path d="M1.6 9.4 H4.4 V8 H7 V9.4 H19 L22.4 8.2 V15.8 L19 14.6 H7 V16 H4.4 V14.6 H1.6 Z"/>${hs('M10.4 4.4 V7.2 M14 4.4 V7.2 M10.4 19 V16.8 M14 19 V16.8', 1.4)}`),
+  'mod-special': hb(`<path d="M12 1 L14.4 9.6 L23 12 L14.4 14.4 L12 23 L9.6 14.4 L1 12 L9.6 9.6 Z"/>`),
+  'mod-scope': hb(`<path fill-rule="evenodd" d="M1.4 8.4 H3.6 L5 7 H19 L20.4 8.4 H22.6 V15.6 H20.4 L19 17 H5 L3.6 15.6 H1.4 Z M12 8.6 A3.4 3.4 0 1 0 12.01 8.6 Z"/><rect x="10.6" y="3" width="2.8" height="3"/><rect x="10.6" y="18" width="2.8" height="3"/>`),
+};
+
+// side-view stylised heavy bowgun, 720x300: engraved gold line-art on transparent
+export const HBG_ZONES = {
+  barrel: [60, 132], stock: [622, 150], scope: [356, 84], shield: [188, 176], magazine: [430, 214],
+};
+export function hbgDiagramSvg() {
+  const g1 = '#f0d98a', g2 = '#d8b25a', g3 = '#8a6a22';
+  const line = (d, w = 2.4, c = 'url(#hg)', extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+  const fillp = (d, op = .09) => `<path d="${d}" fill="${g2}" fill-opacity="${op}" stroke="url(#hg)" stroke-width="2.4" stroke-linejoin="round"/>`;
+  const body = [
+    // barrel with muzzle flare + rings
+    fillp('M26 116 L48 120 H340 V146 H48 L26 150 Z'),
+    line('M60 124 H336 M60 142 H336', 1, g3),
+    ...[110, 170, 230, 290].map((x) => line(`M${x} 118 V148`, 1.6)),
+    line('M26 116 V150 M38 119 V147', 1.4),
+    // lower rail
+    fillp('M70 146 V156 H300 V146', .05),
+    // shield mount (front underside)
+    fillp('M150 156 H226 L238 176 L222 200 H162 L146 176 Z', .12),
+    line('M160 166 H216 M154 176 H230 M162 188 H216', 1.2, g3),
+    `<circle cx="188" cy="176" r="6" fill="none" stroke="url(#hg)" stroke-width="1.8"/>`,
+    // scope
+    fillp('M310 92 H402 L412 100 V108 H300 V100 Z', .1),
+    line('M322 92 V84 H388 V92', 1.8),
+    `<circle cx="396" cy="100" r="7" fill="none" stroke="url(#hg)" stroke-width="1.8"/>`,
+    line('M330 108 V118 M382 108 V118', 2),
+    // receiver
+    fillp('M340 104 H520 L538 120 V180 L520 192 H340 Z', .1),
+    line('M356 118 H500 M356 178 H500', 1, g3),
+    line('M360 124 H380 M360 130 H380', 1.4, g3),
+    `<circle cx="496" cy="148" r="14" fill="none" stroke="url(#hg)" stroke-width="2"/><circle cx="496" cy="148" r="5" fill="${g2}" fill-opacity=".5"/>`,
+    // magazine (middle, below)
+    fillp('M388 192 H474 V232 H388 Z', .14),
+    line('M396 202 H466 M396 214 H466 M396 226 H466', 1.1, g3),
+    line('M432 192 V232', 1.2, g3),
+    // grip + trigger
+    fillp('M508 192 L548 192 L560 236 H524 Z', .08),
+    line('M512 192 Q500 210 516 220', 1.6),
+    // stock
+    fillp('M536 112 L700 94 Q712 94 712 106 L700 178 Q698 188 688 190 L630 198 L598 218 L572 190 L536 184 Z', .08),
+    line('M560 126 L690 112 M556 166 L668 170', 1.1, g3),
+    `<circle cx="630" cy="152" r="12" fill="none" stroke="url(#hg)" stroke-width="1.6"/><path d="M630 144 L634 152 L630 160 L626 152 Z" fill="${g2}"/>`,
+    line('M700 94 L712 106', 1.4),
+    // engraved flourishes
+    line('M262 170 Q290 156 322 170 T380 168', 1, g3, 'stroke-dasharray="2 5"'),
+    line('M560 232 Q600 246 650 232', 1, g3, 'stroke-dasharray="2 5"'),
+  ].join('\n');
+  return `<svg ${NS} width="720" height="300" viewBox="0 0 720 300"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${g1}"/><stop offset=".55" stop-color="${g2}"/><stop offset="1" stop-color="#b08a38"/></linearGradient></defs>\n${body}\n</svg>`;
+}
+
+// emblem for the build-seal: bowgun crosshair, drawn in the seal's 120 px box (layered 3 times by skillSealSvg)
+export const hbgSealEmblem = (fill) => `<g fill="${fill}" stroke="${fill}" stroke-linejoin="round"><circle cx="60" cy="60" r="19" fill="none" stroke-width="4"/><path d="M60 32 V46 M60 74 V88 M32 60 H46 M74 60 H88" fill="none" stroke-width="4.4" stroke-linecap="round"/><path d="M60 50 L70 60 L60 70 L50 60 Z" stroke-width="0"/></g>`;

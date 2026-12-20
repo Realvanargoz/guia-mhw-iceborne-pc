@@ -67,5 +67,19 @@ if (!only || only.startsWith('canteen')) {
   for (const f of fs.readdirSync(CANTEEN, { recursive: true })) { const s = fs.statSync(path.join(CANTEEN, f)); if (s.isFile()) console.log('canteen/' + f, s.size); }
 }
 
+// ---- heavy bowgun guide (web/public/ui/hbg/**): `node build.mjs hbg`
+const HBG = path.join(UI, 'hbg');
+if (!only || only.startsWith('hbg')) {
+  fs.mkdirSync(path.join(HBG, 'anim'), { recursive: true });
+  for (const [id, s] of Object.entries(A.hbgIcons)) fs.writeFileSync(path.join(HBG, `${id}.svg`), s);
+  const d = path.join(render('hbg-diagram', page(720, 300, A.hbgDiagramSvg()), 'png-sequence', 1), 'frame_000001.png');
+  ff('-i', d, '-c:v', 'libwebp', '-pix_fmt', 'yuva420p', '-quality', '80', '-compression_level', '6', path.join(HBG, 'hbg-diagram.webp'));
+  fs.copyFileSync(d, path.join(WORK, 'hbg-diagram.png'));
+  await (await import('./anim.mjs')).hbg({ page, render, UI: HBG, A });
+  let total = 0;
+  for (const f of fs.readdirSync(HBG, { recursive: true })) { const s = fs.statSync(path.join(HBG, f)); if (s.isFile()) { total += s.size; console.log('hbg/' + f, s.size); } }
+  console.log('hbg total', total, total > 150 * 1024 ? 'OVER BUDGET' : 'ok');
+}
+
 if (!only || only === 'anim') (await import('./anim.mjs')).default({ page, render, ff, UI, WORK, A });
 if (!only || only === 'contact') (await import('./contact.mjs')).default({ page, render, ff, UI, WORK, OUT, fs, path });

@@ -91,6 +91,13 @@
               "string",
               "null"
             ]
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z_]+$"
+            }
           }
         },
         "additionalProperties": false

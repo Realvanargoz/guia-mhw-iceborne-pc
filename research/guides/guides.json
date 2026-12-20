@@ -434,6 +434,128 @@
     }
    ],
    "needs_review": true
+  },
+  {
+   "slug": "ballesta-pesada",
+   "kind": "weapon",
+   "title_es": "Ballesta pesada: qué usar contra cada monstruo",
+   "title_en": "Heavy Bowgun: what to use against each monster",
+   "summary_es": "Guía de Ballesta pesada para Iceborne: 5 estilos de munición (Explosivos, Perforante, Abanico, Elemental y Normal), qué ballesta usar contra 70 monstruos y cómo montar mods, habilidades y armadura.",
+   "body_md_es": "## De qué va\nLa Ballesta pesada gasta munición, no filo. Esta guía te dice **qué munición y qué ballesta usar contra cada monstruo** de Monster Hunter World e Iceborne, con una opción de progresión y otra de endgame.\n\n## Los cinco estilos\n- **A. Explosivos**: munición Explosivo y Racimo con Artillería 5.\n- **B. Perforante**: cuerpos largos.\n- **C. Abanico**: quemarropa con escudo.\n- **D. Elemental**: Elemento crítico contra debilidades de 3 estrellas.\n- **E. Normal**: la opción cómoda a media distancia.\n\nCada estilo se puede abrir en el [Constructor](/constructor) como objetivo precargado. Explosivos, Perforante y Abanico traen además una variante de endgame de Chancla de Fresa.\n\n## Antes de empezar\nLas ballestas Safi (Snipecannon, Burstcannon, Scorchcannon) y las piezas de Fatalis son de **endgame**: la guía separa la columna de progresión de la de endgame.\n\n[Abrir la guía interactiva](/ballesta-pesada)\n",
+   "steps_es": [
+    "Elige el monstruo en la tabla y mira su munición principal y su alternativa.",
+    "Equipa la ballesta que te propone la guía (pre-endgame o endgame) y comprueba que tiene cargador de esa munición.",
+    "Monta el arquetipo (A–E) con sus habilidades: tipo de munición, Munición plus y Artillería, Guardia o Elemento crítico.",
+    "Coloca los mods en las 5 ranuras de la ballesta: Retroceso, Recarga o Cañón de poder, y Escudo según tu estilo.",
+    "Configura el cambio rápido de munición y el menú radial para fabricar pólvora y munición.",
+    "Come en la cantina: Bombardero Felyne sube un 15 % la munición Explosivo.",
+    "Contra curtidos y archicurtidos, ajusta escudo o movilidad con la nota de cada monstruo."
+   ],
+   "related": [
+    {
+     "type": "skill",
+     "name_en": "Artillery",
+     "note_es": "Explosivos (nivel 5 con Artillería clave)"
+    },
+    {
+     "type": "skill",
+     "name_en": "Free Elem/Ammo Up",
+     "note_es": "Munición plus"
+    },
+    {
+     "type": "skill",
+     "name_en": "Special Ammo Boost",
+     "note_es": "Disparo especial"
+    },
+    {
+     "type": "skill",
+     "name_en": "Piercing Shots",
+     "note_es": "Perforante"
+    },
+    {
+     "type": "skill",
+     "name_en": "Spread/Power Shots",
+     "note_es": "Abanico"
+    },
+    {
+     "type": "skill",
+     "name_en": "Normal Shots",
+     "note_es": "Normal"
+    },
+    {
+     "type": "skill",
+     "name_en": "Critical Element",
+     "note_es": "Elemental"
+    },
+    {
+     "type": "skill",
+     "name_en": "Guard",
+     "note_es": "Guardia mejorada"
+    },
+    {
+     "type": "weapon",
+     "name_en": "Magda Gemitus Vulcan",
+     "note_es": "Explosivos en progresión"
+    },
+    {
+     "type": "weapon",
+     "name_en": "Baleful Night",
+     "note_es": "Perforante en progresión"
+    },
+    {
+     "type": "weapon",
+     "name_en": "Righteous Varka",
+     "note_es": "Abanico en progresión"
+    },
+    {
+     "type": "weapon",
+     "name_en": "Vor Buster",
+     "note_es": "Endgame: Fatalis"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Investigación del usuario (vídeos citados) (DaRK FaLGu)",
+     "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+    },
+    {
+     "title": "Investigación del usuario (vídeos citados) (Franky Quests)",
+     "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI"
+    },
+    {
+     "title": "Investigación del usuario (vídeos citados) (Dem)",
+     "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+    },
+    {
+     "title": "Investigación del usuario (vídeos citados) (Akrem)",
+     "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+    },
+    {
+     "title": "Investigación del usuario (vídeos citados) (Dem)",
+     "url": "https://www.youtube.com/watch?v=_AD9WTGEXJE"
+    },
+    {
+     "title": "Investigación del usuario (vídeos citados) (Chancla de Fresa)",
+     "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+    },
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    },
+    {
+     "title": "Fextralife MHW - Zorah Magdaros Essence",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+    },
+    {
+     "title": "Fextralife MHW - Artillery Secret",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery+Secret"
+    },
+    {
+     "title": "Fextralife MHW - Iceborne Heavy Bowguns",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Iceborne+Heavy+Bowguns"
+    }
+   ],
+   "needs_review": true
   }
  ]
 }

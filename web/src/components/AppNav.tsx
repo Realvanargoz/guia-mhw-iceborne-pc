@@ -33,6 +33,10 @@ export const NAV_GROUPS: { label: string; items: [string, string][] }[] = [
     ],
   },
   {
+    label: "Guías de armas",
+    items: [["/ballesta-pesada", "Ballesta pesada"]],
+  },
+  {
     label: "Información",
     items: [["/acerca", "Acerca de"]],
   },

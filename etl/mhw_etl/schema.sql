@@ -258,6 +258,15 @@ CREATE TABLE weapon_recipes (
 );
 CREATE INDEX ON weapon_recipes (item_id);
 
+-- Bowgun ammo (light + heavy); see schema_sqlite.sql for the JSON shape and ammo keys.
+CREATE TABLE weapon_ammo (
+  weapon_id    int PRIMARY KEY REFERENCES weapons(id),
+  ammo_config  text NOT NULL,
+  deviation    text,
+  special      text,
+  ammo         jsonb NOT NULL DEFAULT '{}'
+);
+
 -- ------------------------------------------------------ decorations / charms
 CREATE TABLE decorations (
   id       int PRIMARY KEY,
@@ -485,6 +494,72 @@ CREATE TABLE canteen_rules (
   sources       jsonb NOT NULL DEFAULT '[]',
   needs_review  boolean NOT NULL DEFAULT false,
   review_notes  jsonb NOT NULL DEFAULT '[]'
+);
+
+-- ------------------------------------------------------ heavy bowgun guide
+-- Seed: research/heavy_bowgun/hbg_guide.json (see schema_sqlite.sql for the column meanings).
+CREATE TABLE hbg_archetypes (
+  id            text PRIMARY KEY,
+  letter        text NOT NULL,
+  label_es      text NOT NULL,
+  style_es      text,
+  ammo_keys     jsonb NOT NULL DEFAULT '[]',
+  armor_pre     jsonb NOT NULL DEFAULT '[]',
+  armor_end     jsonb NOT NULL DEFAULT '[]',
+  set_bonus_id  int REFERENCES armor_set_bonuses(id),
+  skills        jsonb NOT NULL DEFAULT '[]',
+  mods          jsonb NOT NULL DEFAULT '[]',
+  guns          jsonb NOT NULL DEFAULT '[]',
+  notes_es      jsonb NOT NULL DEFAULT '[]',
+  video_ids     jsonb NOT NULL DEFAULT '[]',
+  variants      jsonb NOT NULL DEFAULT '[]',
+  needs_review  boolean NOT NULL DEFAULT false,
+  sources       jsonb NOT NULL DEFAULT '[]',
+  sort_order    int NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_monsters (
+  monster_id     int PRIMARY KEY REFERENCES monsters(id),
+  sort_order     int NOT NULL DEFAULT 0,
+  stage          text NOT NULL,
+  primary_arch   text NOT NULL,
+  secondary_arch text,
+  options        jsonb NOT NULL DEFAULT '[]',
+  tempered_es    text,
+  changes_es     text,
+  needs_review   boolean NOT NULL DEFAULT false,
+  sources        jsonb NOT NULL DEFAULT '[]'
+);
+
+CREATE TABLE hbg_mods (
+  id            text PRIMARY KEY,
+  name_es       text NOT NULL,
+  name_en       text,
+  effect_es     text,
+  limit_es      text,
+  notes_es      text,
+  needs_review  boolean NOT NULL DEFAULT false,
+  sources       jsonb NOT NULL DEFAULT '[]',
+  sort_order    int NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_sections (
+  id            text PRIMARY KEY,
+  tab           text NOT NULL,
+  title_es      text NOT NULL,
+  body_md_es    text,
+  data          jsonb,
+  video_ids     jsonb NOT NULL DEFAULT '[]',
+  needs_review  boolean NOT NULL DEFAULT false,
+  sources       jsonb NOT NULL DEFAULT '[]',
+  sort_order    int NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_credits (
+  name          text PRIMARY KEY,
+  role_es       text,
+  video_ids     jsonb NOT NULL DEFAULT '[]',
+  sort_order    int NOT NULL DEFAULT 0
 );
 
 -- Loot / gathering rule seeds (research/loot/*.json): one row per entry, free-form data in jsonb.

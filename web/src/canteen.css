@@ -1,20 +1,4 @@
 /* Cantina, vídeos, equipo por objetivo y reglas */
-.yt-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--sp-4); }
-.yt { margin: 0; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
-.yt__frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
-.yt__frame iframe, .yt__thumb { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.yt__thumb { padding: 0; cursor: pointer; background: #000; }
-.yt__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.yt__thumb:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
-.yt__nopreview { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; text-align: center; background: var(--parchment-hi); color: var(--text); font-size: 13px; }
-.yt__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 40px; display: grid; place-items: center; border-radius: 10px; background: rgba(163, 42, 31, 0.92); color: #fff; font-size: 20px; }
-.yt__thumb:hover .yt__play { background: #c2321f; }
-.yt__dur { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,.8); color: #fff; font: 600 12px var(--font-data); padding: 1px 5px; border-radius: 3px; }
-.yt__cap { padding: var(--sp-3); display: flex; flex-direction: column; gap: 6px; }
-.yt__title { font-size: 15px; line-height: 1.3; }
-.yt__meta { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; color: var(--muted); align-items: center; }
-.yt__cap .yt__warn { white-space: normal; overflow: visible; text-overflow: clip; max-width: 100%; display: block; line-height: 1.35; border-radius: 6px; height: auto; }
-.yt__links a { font-weight: 700; }
 
 .gb__bar { display: inline-flex; gap: 4px; margin-bottom: var(--sp-3); }
 .gb__bar button { padding: 8px 14px; min-height: 40px; border: 1px solid var(--line-strong); background: var(--surface); border-radius: 6px; font: 700 14px var(--font-data); color: var(--text); cursor: pointer; }

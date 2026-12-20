@@ -143,7 +143,73 @@ export const GUIDE_KIND: Record<string, string> = {
   cooking: "Cocina",
   gathering: "Recolección",
   loot: "Botín",
+  weapon: "Armas",
 };
+
+/** Munición de ballesta (clave de MHWorldData → nombre en español, según los objetos «ammo» del catálogo). */
+export const AMMO_LABEL: Record<string, string> = {
+  normal1: "Normal 1",
+  normal2: "Normal 2",
+  normal3: "Normal 3",
+  pierce1: "Perforante 1",
+  pierce2: "Perforante 2",
+  pierce3: "Perforante 3",
+  spread1: "Abanico 1",
+  spread2: "Abanico 2",
+  spread3: "Abanico 3",
+  sticky1: "Explosivo 1",
+  sticky2: "Explosivo 2",
+  sticky3: "Explosivo 3",
+  cluster1: "Racimo 1",
+  cluster2: "Racimo 2",
+  cluster3: "Racimo 3",
+  recover1: "Recuperación 1",
+  recover2: "Recuperación 2",
+  poison1: "Veneno 1",
+  poison2: "Veneno 2",
+  paralysis1: "Paralizante 1",
+  paralysis2: "Paralizante 2",
+  sleep1: "Sueño 1",
+  sleep2: "Sueño 2",
+  exhaust1: "Fatiga 1",
+  exhaust2: "Fatiga 2",
+  flaming: "Fuego",
+  water: "Agua",
+  freeze: "Hielo",
+  thunder: "Rayo",
+  dragon: "Dragón",
+  slicing: "Cortante",
+  wyvern: "Wyvern",
+  demon: "Demonio",
+  armor: "Armadura",
+  tranq: "Tranquilizante",
+};
+
+/** Clave de munición → glifo en /ui/hbg/. */
+export function ammoGlyph(key: string): string {
+  const m: [RegExp, string][] = [
+    [/^normal/, "normal"], [/^pierce/, "pierce"], [/^spread/, "spread"], [/^sticky/, "sticky"], [/^cluster/, "cluster"],
+    [/^flaming$/, "fire"], [/^water$/, "water"], [/^thunder$/, "thunder"], [/^freeze$/, "ice"], [/^dragon$/, "dragon"],
+    [/^wyvern$/, "wyvern"], [/^slicing$/, "slicing"],
+  ];
+  const hit = m.find(([re]) => re.test(key));
+  return `/ui/hbg/ammo-${hit ? hit[1] : "status"}.svg`;
+}
+
+export const RECOIL_NO_DATA = "sin dato de retroceso en la fuente";
+/** Retroceso: la fuente usa -1 (o nada) cuando no hay dato; mayor número = más retroceso. */
+export function recoilEs(v: number | null | undefined): string {
+  return v == null || v < 0 ? "—" : String(v);
+}
+export const recoilKnown = (v: number | null | undefined): v is number => v != null && v >= 0;
+/** Desvío: nivel numérico (0 = ninguno); si no es numérico se muestra tal cual. */
+export function deviationEs(v: string | number | null | undefined): string {
+  if (v == null || v === "") return "—";
+  const n = Number(v);
+  if (!Number.isFinite(n)) return String(v);
+  return n === 0 ? "ninguno" : `nivel ${n}`;
+}
+export const RECOIL_DEV_LEGEND = "Retroceso: mayor número = más retroceso (— = sin dato en la fuente). Desvío: nivel 0 = ninguno; a más nivel, más se desvían los disparos.";
 
 export const LOCATION_KIND: Record<string, string> = {
   map: "Mapa de caza",
@@ -287,3 +353,15 @@ export const CONDITION_ES: Record<string, string> = {
   "Shiny Drop": "Material caído",
   Track: "Rastros",
 };
+
+/** Velocidad de recarga de las ballestas (valores de la API en inglés). */
+export const RELOAD_LABEL: Record<string, string> = { fast: "Rápida", normal: "Normal", slow: "Lenta", "very slow": "Muy lenta" };
+export const reloadEs = (v?: string | null): string => (v ? RELOAD_LABEL[v.toLowerCase()] ?? v : "");
+
+/** Disparo especial de las ballestas. */
+export const SPECIAL_LABEL: Record<string, string> = {
+  Wyvernheart: "Corazón de wyvern",
+  Wyvernsnipe: "Francotirador wyvern",
+  Wyvernblast: "Explosión wyvern",
+};
+export const specialEs = (v?: string | null): string => (v ? SPECIAL_LABEL[v] ?? v : "");

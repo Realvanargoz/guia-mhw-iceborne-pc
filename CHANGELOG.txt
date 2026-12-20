@@ -1,6 +1,13 @@
 ﻿# Historial de cambios de Guía MHW Iceborne · PC
 # Formato: "## versión" y debajo una línea por mejora o corrección ("- ..."). El instalador muestra solo lo posterior a la versión que ya tengas.
 
+## 0.1.7
+- Nueva guía interactiva de Ballesta pesada (menú «Guías de armas»): arquetipos (Explosiva, Perforante, Abanico, Elemental y Normal), munición y ballestas recomendadas por monstruo, personalización y manejo.
+- Los arquetipos Explosiva, Perforante y Abanico incluyen una variante de endgame (Cañón endemoniado y ballestas de Safi'jiiva) con despertares, mods y armadura, comparada con la build base. Lo que no está confirmado lleva la marca «Revisar».
+- Cada monstruo del Bestiario muestra su bloque de Ballesta pesada y puede abrirse en el Constructor con el arquetipo y el rango ya cargados.
+- Las fichas de ballestas incluyen la tabla de munición (cargador, retroceso, recarga, desvío y especial).
+- Nuevos créditos de la guía de Ballesta pesada (DaRK FaLGu, Franky Quests, Dem, Akrem y Chancla de Fresa) en «Acerca de».
+
 ## 0.1.6
 - Cantina renovada con un simulador gráfico: mesa y plato con tus ingredientes, matriz de tipo × rama con los iconos de los 114 ingredientes y resultado al momento (habilidades felyne, estrellas, Ataque/Defensa/Res. elemental P/M/G y barras por rama).
 - Regla corregida: cada rama de color da solo su nivel de habilidad más alto (6 de Artillería = Piro Felyne, sin Bombardero ni Puntería). Las bebidas ocupan hueco y bajan la estadística.

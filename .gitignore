@@ -60,3 +60,5 @@ docker-compose.legacy.yml
 # ---------------------------------------------------------------------------
 /Docs/*.docx
 /Docs/*.xlsx
+/Docs/**/*.docx
+/Docs/**/*.xlsx

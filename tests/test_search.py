@@ -237,7 +237,7 @@ def _capture_requests():
 
 
 # Catalogue rows that did not exist when build/golden/pg was captured (excluded only from the golden-side check).
-_AFTER_CAPTURE = {("guide", "cantina-combinaciones")}
+_AFTER_CAPTURE = {("guide", "cantina-combinaciones"), ("guide", "ballesta-pesada")}
 
 
 @pytest.mark.skipif(not CAPTURES.is_dir(), reason="build/golden/pg captures missing")

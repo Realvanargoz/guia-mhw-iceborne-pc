@@ -80,7 +80,8 @@ for i in pick(best):
 add("/api/bestiary/99999")
 add("/api/festivals", "/api/calendar", "/api/calendar?start=2025-01-01&end=2025-12-31", "/api/calendar?start=2026-01-01&end=2026-03-01",
     "/api/calendar?start=2030-06-01&end=2030-06-30", "/api/calendar/now",
-    "/api/canteen", "/api/loot-rules", "/api/gathering-rules", "/api/melder")
+    "/api/canteen", "/api/heavy-bowgun", "/api/heavy-bowgun/monster/17", "/api/heavy-bowgun/monster/99999",
+    "/api/loot-rules", "/api/gathering-rules", "/api/melder")
 bm = [m["id"] for m in best]
 for i in pick(best):
     add(f"/api/builds/monster/{i}", f"/api/builds/monster/{i}?rank=MR&cap=full")

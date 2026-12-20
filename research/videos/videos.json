@@ -183,6 +183,116 @@
       "embeddable": true,
       "low_confidence": true,
       "url": "https://www.youtube.com/watch?v=CQUCDDpBGag"
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "F0V5UkF5svQ",
+      "title": "MHW ICEBORNE | Guia de Manejo de Armas: BALLESTA PESADA (Final)",
+      "channel": "DaRK FaLGu",
+      "lang": "es",
+      "views": 10832,
+      "likes": 338,
+      "published": "2020-05-31",
+      "duration_s": 1867,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ",
+      "topics": [
+        "manejo",
+        "personalizacion"
+      ]
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "OKFPW3OgAiI",
+      "title": "Monster Hunter World |  Ballesta Pesada | Guía de Armas |",
+      "channel": "Franky Quests",
+      "lang": "es",
+      "views": 37308,
+      "likes": 832,
+      "published": "2018-01-31",
+      "duration_s": 815,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI",
+      "topics": [
+        "manejo"
+      ]
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "38QwGFRDS44",
+      "title": "Estas Builds Hicieron que Me ENCANTE la BALLESTA PESADA",
+      "channel": "Dem",
+      "lang": "es",
+      "views": 2233,
+      "likes": 70,
+      "published": "2026-10-24",
+      "duration_s": 673,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=38QwGFRDS44",
+      "topics": [
+        "hbg_sticky",
+        "hbg_pierce",
+        "hbg_spread",
+        "hbg_normal"
+      ]
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "JAGgKurTUkI",
+      "title": "MHW HBG Guia. Tutorial de Ballesta Pesada para Monster Hunter world. Tutorial, Tips, Consejos HBG",
+      "channel": "Akrem",
+      "lang": "es",
+      "views": 51689,
+      "likes": 2108,
+      "published": "2020-05-15",
+      "duration_s": 1807,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI",
+      "topics": [
+        "manejo",
+        "personalizacion"
+      ]
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "_AD9WTGEXJE",
+      "title": "Estas Builds APROVECHAN al máximo el potencial ELEMENTAL de la Ballesta Pesada",
+      "channel": "Dem",
+      "lang": "es",
+      "views": 904,
+      "likes": 31,
+      "published": "2026-11-01",
+      "duration_s": 638,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=_AD9WTGEXJE",
+      "topics": [
+        "hbg_elemental"
+      ]
+    },
+    {
+      "guide_slug": "ballesta-pesada",
+      "youtube_id": "ZJUWbVLNR9A",
+      "title": "TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "channel": "Chancla de Fresa",
+      "lang": "es",
+      "views": 31466,
+      "likes": 835,
+      "published": "2025-01-12",
+      "duration_s": 481,
+      "embeddable": true,
+      "low_confidence": false,
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A",
+      "topics": [
+        "hbg_sticky",
+        "hbg_pierce",
+        "hbg_spread",
+        "personalizacion"
+      ]
     }
   ]
 }

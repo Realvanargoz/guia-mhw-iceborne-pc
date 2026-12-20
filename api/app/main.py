@@ -21,6 +21,7 @@ from .planner_rules import router as planner_rules_router
 from .catalog_lists import router as catalog_lists_router
 from .calendar import router as calendar_router
 from .canteen import router as canteen_router
+from .heavy_bowgun import router as heavy_bowgun_router, weapon_ammo
 from . import db
 from . import search as search_index  # el nombre no debe chocar con la ruta `search`
 from .desktop import ActivityMiddleware, router as desktop_router
@@ -153,6 +154,7 @@ app.include_router(planner_rules_router)
 app.include_router(planner_store_router)
 app.include_router(catalog_lists_router)
 app.include_router(canteen_router)
+app.include_router(heavy_bowgun_router)
 app.include_router(loot_router)
 app.include_router(melder_router)
 app.include_router(desktop_router)
@@ -441,7 +443,8 @@ def weapon(weapon_id: int):
               SELECT wr.type, i.id item_id, i.name_es, i.name_en, i.rarity, wr.quantity FROM weapon_recipes wr
               JOIN items i ON i.id = wr.item_id WHERE wr.weapon_id = ?""", (weapon_id,)),
             "tree": chain,
-            "upgrades": all_("SELECT id, name_es, name_en, rarity FROM weapons WHERE previous_id = ?", (weapon_id,))}
+            "upgrades": all_("SELECT id, name_es, name_en, rarity FROM weapons WHERE previous_id = ?", (weapon_id,)),
+            "ammo": weapon_ammo(weapon_id)}
 
 
 # --------------------------------------------------- skills, decos, charms

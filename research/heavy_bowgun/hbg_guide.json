@@ -1,0 +1,3352 @@
+{
+ "topic": "heavy_bowgun",
+ "retrieved_at": "2026-12-20",
+ "notes": "Guía de Ballesta pesada para MHW Iceborne. Semilla generada por research/heavy_bowgun/build_seed.py a partir de la hoja del usuario (Docs/Ballesta_pesada), corregida con el catálogo y con corrections.json. Todo lo marcado needs_review está pendiente de confirmar.",
+ "entries": {
+  "archetypes": [
+   {
+    "id": "hbg_sticky",
+    "letter": "A",
+    "label_es": "Explosivos",
+    "style_es": "Munición Explosivo 3 con Racimo y disparo especial. Daño explosivo y aturdimiento; pide mucha Artillería y un buen escudo.",
+    "ammo_keys": [
+     "sticky3",
+     "cluster3"
+    ],
+    "armor_pre": [
+     {
+      "name_en": "Zorah Headgear α+",
+      "note_es": "Artillería 2. Con la cota y la faja de Zorah α+ suma Artillería 5."
+     },
+     {
+      "name_en": "Zorah Hide α+",
+      "note_es": "Artillería 2. Tres piezas de Zorah α+ activan Esencia de Zorah Magdaros, que da Artillería clave."
+     },
+     {
+      "name_en": "Zorah Spine α+",
+      "note_es": "Artillería 1. Las piezas β+ de Zorah no traen Artillería: usa las α+ si quieres el nivel 5."
+     },
+     {
+      "name_en": "Acidic Glavenus Braces β+",
+      "note_es": "Anti aturdimiento 2 y ranuras 4/2/1."
+     },
+     {
+      "name_en": "Zinogre Greaves α+",
+      "note_es": "Pieza de la hoja del usuario. Si necesitas más ranuras, cámbiala por las grebas Acidic Glavenus β+."
+     }
+    ],
+    "armor_end": [
+     {
+      "name_en": "Dragon α+",
+      "note_es": "Set de Fatalis (en el catálogo aparece como «Dragon α+»). Con 2 piezas activa «Inheritance» y con 4 «Transcendance». No trae Artillería: si lo usas sin las 3 piezas de Zorah α+ pierdes los niveles 4 y 5."
+     },
+     {
+      "name_en": "Kulve Taroth's Fury α+",
+      "note_es": "Munición plus 3 en una sola pieza y sin ranuras."
+     }
+    ],
+    "set_bonus_en": "Zorah Magdaros Essence",
+    "skills": [
+     {
+      "name_en": "Artillery",
+      "level": 5,
+      "tier": 1,
+      "why_es": "Sube el daño de la munición Explosivo y de los ataques explosivos. Los niveles 4 y 5 necesitan Artillería clave (3 piezas de Zorah α+)."
+     },
+     {
+      "name_en": "Free Elem/Ammo Up",
+      "level": 3,
+      "tier": 1,
+      "why_es": "Munición plus: cargadores más grandes. Con Explosivo 3 cada disparo extra cuenta."
+     },
+     {
+      "name_en": "Special Ammo Boost",
+      "level": 2,
+      "tier": 2,
+      "why_es": "Sube un 10 % o un 20 % el disparo especial (Corazón o Francotirador de Wyvern)."
+     },
+     {
+      "name_en": "Slugger",
+      "level": 3,
+      "tier": 2,
+      "why_es": "La munición Explosivo y los golpes de la ballesta aturden más."
+     },
+     {
+      "name_en": "Stun Resistance",
+      "level": 3,
+      "tier": 2,
+      "why_es": "Anti aturdimiento: no te interrumpen a mitad de una tanda de disparos."
+     },
+     {
+      "name_en": "Health Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Más vida para equivocarte cerca del monstruo."
+     },
+     {
+      "name_en": "Guard",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Menos retroceso y menos aguante gastado al bloquear con el mod Escudo."
+     },
+     {
+      "name_en": "Guard Up",
+      "level": 1,
+      "tier": 3,
+      "why_es": "Escudo: permite bloquear ataques que normalmente no se bloquean."
+     }
+    ],
+    "mods": [
+     {
+      "mod_id": "recoil",
+      "count": 1,
+      "why_es": "Menos retroceso entre disparos de Explosivo."
+     },
+     {
+      "mod_id": "reload",
+      "count": 1,
+      "why_es": "El Explosivo 3 recarga muy despacio en casi todas las ballestas."
+     },
+     {
+      "mod_id": "shield",
+      "count": 3,
+      "why_es": "Escudo ×3 para bloquear de cerca. Si no necesitas tanto bloqueo, cambia un escudo por Cañón de poder."
+     }
+    ],
+    "guns": [
+     {
+      "name_en": "Magda Gemitus Vulcan",
+      "tier": "pre",
+      "why_es": "Cargador de 3 disparos de Explosivo 3 y el mejor Racimo de las ballestas de progresión. Cargador de Explosivo 3: 3, Racimo 3: 2."
+     },
+     {
+      "name_en": "Solemn Reflection",
+      "tier": "pre",
+      "why_es": "La ballesta de Shara Ishvalda que cita la hoja; su cargador de Explosivo 3 es de 1. Cargador de Explosivo 3: 1, Racimo 3: 1."
+     },
+     {
+      "name_en": "Demonlord Beastbuster",
+      "tier": "end",
+      "why_es": "Cargador de 3, recarga lenta y afinidad +10 %. Cargador de Explosivo 3: 3, Racimo 3: 1."
+     },
+     {
+      "name_en": "Vor Buster",
+      "tier": "end",
+      "why_es": "La de más ataque (510), de Fatalis. Cargador de Explosivo 3: 3, Racimo 3: 1."
+     }
+    ],
+    "notes_es": [
+     "El objetivo del set es Artillería 5: hacen falta 3 piezas de Zorah α+ (rango maestro). Las β+ no la traen.",
+     "Bombardero Felyne (cantina) sube un 15 % la munición Explosivo. Mira la guía de la [Cantina](/cantina).",
+     "Conviene Francotirador o Corazón de Wyvern según la ballesta; el mod de disparo especial solo cambia a su versión Tipo 2."
+    ],
+    "video_ids": [
+     "38QwGFRDS44"
+    ],
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+     },
+     {
+      "title": "Fextralife MHW - Zorah Magdaros Essence",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+     },
+     {
+      "title": "Fextralife MHW - Artillery Secret",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery+Secret"
+     },
+     {
+      "title": "Fextralife MHW - Zorah Magdaros Essence",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+     },
+     {
+      "title": "Fextralife MHW - Artillery Secret",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery+Secret"
+     },
+     {
+      "title": "Fextralife MHW - Felyne Bombardier",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Felyne+Bombardier"
+     },
+     {
+      "title": "Fextralife MHW - Artillery",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+     },
+     {
+      "title": "Fextralife MHW - Slugger",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Slugger"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ],
+    "variants": [
+     {
+      "label_es": "Endgame según Chancla de Fresa",
+      "author": "Chancla de Fresa",
+      "video_id": "ZJUWbVLNR9A",
+      "needs_review": true,
+      "id": "sticky_endgame",
+      "gun_en": "Demonlord Beastbuster",
+      "mods": [
+       {
+        "mod_id": "recoil",
+        "count": 4,
+        "why_es": "Con retroceso mínimo puedes disparar Explosivo 3 seguido. La última ranura es para Escudo."
+       },
+       {
+        "mod_id": "shield",
+        "count": 1,
+        "why_es": "Mínimo un escudo: esta armadura tiene poca defensa."
+       }
+      ],
+      "armor_es": "Esencia Nargacuga (3 piezas de Nargacuga): da Afiladísimo/tiro extra real, así que muchos disparos salen gratis. Poca defensa. El vídeo cita también una «armadura de evento» sin dar nombre.",
+      "set_bonuses_en": [
+       "Nargacuga Essence"
+      ],
+      "skills": [
+       {
+        "name_en": "Free Elem/Ammo Up",
+        "why_es": "Más Explosivo en el cargador. Según el vídeo se puede conseguir con un amuleto."
+       },
+       {
+        "name_en": "Slugger",
+        "why_es": "Junto con la capa de impacto el monstruo cae una y otra vez."
+       },
+       {
+        "name_en": "Guard",
+        "why_es": "Para bloquear con un solo escudo."
+       },
+       {
+        "name_en": "True Razor Sharp/Spare Shot",
+        "why_es": "Viene del bonus de set Esencia Nargacuga: disparos que no gastan munición."
+       },
+       {
+        "name_en": "Attack Boost",
+        "why_es": "Opcional: se cambia por Ataque o por Guardia según tu estilo."
+       }
+      ],
+      "tips_es": [
+       "En el juego temprano no hay ballesta que merezca la pena para Explosivo: necesitas el Cañón endemoniado (Rajang Rabioso).",
+       "Explosivo hace el mismo daño a cualquier distancia (no tiene distancia crítica): dispara desde donde estés a salvo.",
+       "Con la Capa de impacto (Impact Mantle, nombre en español sin confirmar) y Bonus al aturdir el monstruo se queda aturdido casi sin parar.",
+       "Alternativa arriesgada: cambia retrocesos por Cañón largo para aturdir aún más.",
+       "La munición Explosivo es limitada: aunque fabriques pólvora, vuelve al campamento a reponer."
+      ],
+      "target_es": null,
+      "sources": [
+       {
+        "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+        "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+       },
+       {
+        "title": "Game8 MHW - What Is Critical Distance?",
+        "url": "https://game8.co/games/Monster-Hunter-World/archives/306225"
+       },
+       {
+        "title": "Fextralife MHW - Impact Mantle",
+        "url": "https://monsterhunterworld.wiki.fextralife.com/Impact+Mantle"
+       },
+       {
+        "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+        "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+       }
+      ]
+     }
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "hbg_pierce",
+    "letter": "B",
+    "label_es": "Perforante",
+    "style_es": "Munición Perforante 3 en línea recta. Atraviesa cuerpos largos y pega varias veces; pide afinidad y buenos cargadores.",
+    "ammo_keys": [
+     "pierce3"
+    ],
+    "armor_pre": [
+     {
+      "name_en": "Golden Lunehelm β+",
+      "note_es": "«Tocado Dorado» de la hoja: Bonus salud 2."
+     },
+     {
+      "name_en": "Kirin Jacket β+",
+      "note_es": "Bonus afinidad 2."
+     },
+     {
+      "name_en": "Kaiser Vambraces α+",
+      "note_es": "Bonus punto débil 2."
+     },
+     {
+      "name_en": "Shara Ishvalda Coil β+",
+      "note_es": "Bonus salud 2 y ranuras 4/3."
+     },
+     {
+      "name_en": "Kirin Leg Guards β+",
+      "note_es": "Munición plus 2. Completa el 3 con una joya."
+     }
+    ],
+    "armor_end": [
+     {
+      "name_en": "Dragon α+",
+      "note_es": "Set de Fatalis (4 piezas según la hoja). La cintura trae Bonus afinidad 3."
+     },
+     {
+      "name_en": "Velkhana γ+",
+      "note_es": "Pieza de la hoja del usuario para endgame."
+     }
+    ],
+    "set_bonus_en": null,
+    "skills": [
+     {
+      "name_en": "Piercing Shots",
+      "level": 2,
+      "tier": 1,
+      "why_es": "Sube un 20 % el daño de la munición Perforante."
+     },
+     {
+      "name_en": "Free Elem/Ammo Up",
+      "level": 3,
+      "tier": 1,
+      "why_es": "Munición plus: cargadores más grandes."
+     },
+     {
+      "name_en": "Mind's Eye/Ballistics",
+      "level": 1,
+      "tier": 1,
+      "why_es": "Evita que los disparos reboten en partes duras."
+     },
+     {
+      "name_en": "Weakness Exploit",
+      "level": 3,
+      "tier": 2,
+      "why_es": "Más afinidad al acertar a puntos débiles."
+     },
+     {
+      "name_en": "Critical Eye",
+      "level": 5,
+      "tier": 2,
+      "why_es": "Afinidad directa para la munición física."
+     },
+     {
+      "name_en": "Critical Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+     },
+     {
+      "name_en": "Health Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Más vida."
+     },
+     {
+      "name_en": "Guard Up",
+      "level": 1,
+      "tier": 3,
+      "why_es": "Escudo opcional: bloquea ataques que normalmente no se bloquean."
+     }
+    ],
+    "mods": [
+     {
+      "mod_id": "power_barrel",
+      "count": 2,
+      "why_es": "Más impactos de Perforante."
+     },
+     {
+      "mod_id": "long_range",
+      "count": 2,
+      "why_es": "Más daño a larga distancia, donde juega el Perforante."
+     },
+     {
+      "mod_id": "shield",
+      "count": 1,
+      "why_es": "Escudo opcional."
+     }
+    ],
+    "guns": [
+     {
+      "name_en": "Baleful Night",
+      "tier": "pre",
+      "why_es": "La ballesta de Nargacuga: cargador de 6 y afinidad +20 %. Cargador de Perforante 3: 6."
+     },
+     {
+      "name_en": "The Guttering Gasp",
+      "tier": "pre",
+      "why_es": "Cargador de 5 y más ataque. Cargador de Perforante 3: 5."
+     },
+     {
+      "name_en": "Vor Buster",
+      "tier": "end",
+      "why_es": "Cargador de 8 y 510 de ataque. Cargador de Perforante 3: 8."
+     },
+     {
+      "name_en": "Safi's Snipecannon",
+      "tier": "end",
+      "why_es": "La ballesta de la hoja; ojo, es de endgame (asedio de Safi'jiiva). Cargador de Perforante 3: 3."
+     }
+    ],
+    "notes_es": [
+     "Perforante rinde con monstruos de cuerpo largo (cabeza a cola) y con el monstruo quieto.",
+     "Las ballestas Safi (Snipecannon, Burstcannon, Scorchcannon) son de endgame: no son de progresión inicial."
+    ],
+    "video_ids": [
+     "38QwGFRDS44"
+    ],
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+     },
+     {
+      "title": "Fextralife MHW - Piercing Shots",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Piercing+Shots"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Fextralife MHW - Safi's Snipecannon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Snipecannon"
+     },
+     {
+      "title": "Fextralife MHW - Safi's Burstcannon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Burstcannon"
+     }
+    ],
+    "variants": [
+     {
+      "label_es": "Endgame según Chancla de Fresa",
+      "author": "Chancla de Fresa",
+      "video_id": "ZJUWbVLNR9A",
+      "needs_review": true,
+      "id": "pierce_endgame",
+      "gun_en": "Safi's Snipecannon",
+      "awakenings_es": [
+       "Aumento de ataque V (Attack Increase V) ×2",
+       "Mejora de ranuras III (Slot Upgrade III)",
+       "Supresor de retroceso (Recoil Suppressor)",
+       "Capacidad de Perforante III (Pierce Capacity III)",
+       "Los nombres en español de las habilidades despertadas no están en el catálogo; el inglés es el de Game8. Se obtienen al azar en el asedio de Safi'jiiva."
+      ],
+      "mods": [
+       {
+        "mod_id": "deviation",
+        "count": 2,
+        "why_es": "Menos desvío mejora la puntería a distancia."
+       },
+       {
+        "mod_id": "long_range",
+        "count": 1,
+        "why_es": "Perforante pega a distancia media y larga."
+       },
+       {
+        "mod_id": "power_barrel",
+        "count": 1,
+        "why_es": "Obligatorio para Perforante según el vídeo: más impactos en cuerpos largos."
+       },
+       {
+        "mod_id": "shield",
+        "count": 1,
+        "why_es": "Mínimo un escudo: la armadura tiene poca defensa."
+       }
+      ],
+      "armor_es": "Brach Colérico + Rajang Rabioso (piezas α+ o β+ mezcladas). Voluntad de Brachydios (Instigador clave) y Voluntad de Rajang (Bonus de afinidad clave).",
+      "set_bonuses_en": [
+       "Brachydios Will",
+       "Rajang Will"
+      ],
+      "skills": [
+       {
+        "name_en": "Free Elem/Ammo Up",
+        "why_es": "Más Perforante en el cargador."
+       },
+       {
+        "name_en": "Guard",
+        "why_es": "Menos retroceso y menos aguante gastado al bloquear."
+       },
+       {
+        "name_en": "Health Boost",
+        "why_es": "Más vida para encajar golpes; es la primera habilidad que se puede quitar."
+       },
+       {
+        "name_en": "Critical Boost",
+        "why_es": "Sube el crítico: rinde con la afinidad que dan las dos Voluntades."
+       },
+       {
+        "name_en": "Weakness Exploit",
+        "why_es": "Más afinidad al acertar a puntos débiles."
+       },
+       {
+        "name_en": "Artillery",
+        "why_es": "Según Chancla de Fresa, solo sirve para acortar el enfriamiento del disparo especial. No está confirmado."
+       },
+       {
+        "name_en": "Attack Boost",
+        "why_es": "Ataque extra."
+       },
+       {
+        "name_en": "Piercing Shots",
+        "why_es": "Sube el daño de la munición Perforante."
+       }
+      ],
+      "tips_es": [
+       "Bazelgeuse es un buen blanco: su cuerpo largo deja que Perforante lo atraviese de punta a punta.",
+       "No usa la Mira especial: con la afinidad ya alta gana poco (opinión de Chancla de Fresa).",
+       "El Cañón de poder hace que Perforante golpee más veces. El vídeo lo explica como más recorrido del proyectil; la wiki dice que sube la frecuencia de impactos."
+      ],
+      "target_es": "Bazelgeuse",
+      "sources": [
+       {
+        "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+        "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+       },
+       {
+        "title": "Game8 MHW - Safi'jiiva Heavy Bowguns (habilidades despertadas)",
+        "url": "https://game8.co/games/Monster-Hunter-World/archives/297487"
+       },
+       {
+        "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+        "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+       },
+       {
+        "title": "Fextralife MHW - Artillery",
+        "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+       }
+      ]
+     }
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "hbg_spread",
+    "letter": "C",
+    "label_es": "Abanico",
+    "style_es": "Munición Abanico 3 a quemarropa. Mucho daño cerca del monstruo, con escudo y bloqueo constante.",
+    "ammo_keys": [
+     "spread3"
+    ],
+    "armor_pre": [
+     {
+      "name_en": "Golden Lunehelm β+",
+      "note_es": "Bonus salud 2."
+     },
+     {
+      "name_en": "Pride Mail β+",
+      "note_es": "Guardia mejorada 2 y ranuras 4/1/1."
+     },
+     {
+      "name_en": "Uragaan Vambraces α+",
+      "note_es": "Guardia mejorada 2."
+     },
+     {
+      "name_en": "Damascus Greaves α+",
+      "note_es": "Guardia mejorada 2. Con las otras dos piezas llegas a Guardia 5."
+     },
+     {
+      "name_en": "Shara Ishvalda Coil β+",
+      "note_es": "Bonus salud 2."
+     }
+    ],
+    "armor_end": [
+     {
+      "name_en": "Dragon α+",
+      "note_es": "Set de Fatalis. El yelmo trae Guardia mejorada 3 y Anti aturdimiento 3."
+     },
+     {
+      "name_en": "Kulve Taroth's Fury α+",
+      "note_es": "Munición plus 3 en una sola pieza."
+     }
+    ],
+    "set_bonus_en": null,
+    "skills": [
+     {
+      "name_en": "Spread/Power Shots",
+      "level": 2,
+      "tier": 1,
+      "why_es": "Sube un 20 % el daño de la munición Abanico."
+     },
+     {
+      "name_en": "Free Elem/Ammo Up",
+      "level": 3,
+      "tier": 1,
+      "why_es": "Munición plus: cargadores más grandes."
+     },
+     {
+      "name_en": "Guard",
+      "level": 5,
+      "tier": 1,
+      "why_es": "El estilo vive de bloquear cerca del monstruo."
+     },
+     {
+      "name_en": "Offensive Guard",
+      "level": 3,
+      "tier": 2,
+      "why_es": "Bloqueo agresivo: más ataque tras bloquear en el momento justo."
+     },
+     {
+      "name_en": "Weakness Exploit",
+      "level": 3,
+      "tier": 2,
+      "why_es": "Más afinidad al acertar a puntos débiles."
+     },
+     {
+      "name_en": "Guard Up",
+      "level": 1,
+      "tier": 2,
+      "why_es": "Escudo: bloquea ataques que normalmente no se bloquean."
+     },
+     {
+      "name_en": "Critical Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+     },
+     {
+      "name_en": "Health Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Más vida."
+     }
+    ],
+    "mods": [
+     {
+      "mod_id": "close_range",
+      "count": 2,
+      "why_es": "Quemarropa: Abanico pega más de cerca."
+     },
+     {
+      "mod_id": "shield",
+      "count": 3,
+      "why_es": "Escudo ×3 para bloquear sin salir de la zona de daño."
+     }
+    ],
+    "guns": [
+     {
+      "name_en": "Righteous Varka",
+      "tier": "pre",
+      "why_es": "La ballesta de Velkhana: cargador de 3 y recarga lenta. Cargador de Abanico 3: 3."
+     },
+     {
+      "name_en": "Ruinous Destruction",
+      "tier": "pre",
+      "why_es": "465 de ataque y cargador de 3. Es la ballesta de Nergigante. Cargador de Abanico 3: 3."
+     },
+     {
+      "name_en": "Safi's Burstcannon",
+      "tier": "end",
+      "why_es": "La ballesta de la hoja: cargador de 3 y +5 % de afinidad; es de endgame. Cargador de Abanico 3: 3."
+     },
+     {
+      "name_en": "Vor Buster",
+      "tier": "end",
+      "why_es": "Cargador de 8 de Abanico y 510 de ataque. Cargador de Abanico 3: 8."
+     }
+    ],
+    "notes_es": [
+     "Si el monstruo se aleja mucho, cambia a Perforante o Normal con el cambio rápido de munición.",
+     "La hoja del usuario recomienda «Coraje Wyvern» (Corazón de Wyvern) para este estilo; confirma qué ballesta lo trae."
+    ],
+    "video_ids": [
+     "38QwGFRDS44"
+    ],
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+     },
+     {
+      "title": "Fextralife MHW - Spread Power Shots",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Spread+Power+Shots"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ],
+    "variants": [
+     {
+      "label_es": "Endgame según Chancla de Fresa",
+      "author": "Chancla de Fresa",
+      "video_id": "ZJUWbVLNR9A",
+      "needs_review": true,
+      "id": "spread_endgame",
+      "gun_en": "Safi's Burstcannon",
+      "awakenings_es": [
+       "Aumento de ataque V (Attack Increase V) ×2",
+       "Mejora de ranuras (Slot Upgrade)",
+       "Supresor de retroceso (Recoil Suppressor)",
+       "Capacidad de Abanico III (Spread Capacity III)",
+       "Los nombres en español de las habilidades despertadas no están en el catálogo; el inglés es el de Game8. Se obtienen al azar en el asedio de Safi'jiiva."
+      ],
+      "mods": [
+       {
+        "mod_id": "close_range",
+        "count": 4,
+        "why_es": "Todo a Quemarropa: el desvío no importa a bocajarro."
+       },
+       {
+        "mod_id": "shield",
+        "count": 1,
+        "why_es": "Un escudo para bloquear entre disparos."
+       }
+      ],
+      "armor_es": "Safi'jiiva + Brach Colérico. Sello de Safi'jiiva (Desvelar dracovena: afinidad y elemento arriba, pero la salud baja con cada ataque) y Voluntad de Brachydios (Instigador clave).",
+      "set_bonuses_en": [
+       "Safi'jiiva Seal",
+       "Brachydios Will"
+      ],
+      "skills": [
+       {
+        "name_en": "Spread/Power Shots",
+        "why_es": "Sube el daño de la munición Abanico."
+       },
+       {
+        "name_en": "Free Elem/Ammo Up",
+        "why_es": "Más Abanico en el cargador."
+       },
+       {
+        "name_en": "Dragonvein Awakening",
+        "why_es": "Viene del Sello de Safi'jiiva."
+       },
+       {
+        "name_en": "Guard",
+        "why_es": "Para bloquear con el mod Escudo sin perder la posición."
+       },
+       {
+        "name_en": "Weakness Exploit",
+        "why_es": "Más afinidad al acertar a puntos débiles."
+       },
+       {
+        "name_en": "Critical Boost",
+        "why_es": "Sube el crítico."
+       },
+       {
+        "name_en": "Health Boost",
+        "why_es": "Más vida para encajar golpes; es la primera habilidad que se puede quitar."
+       }
+      ],
+      "tips_es": [
+       "Si te ves confiado, cambia una Quemarropa por la Mira especial: el vídeo enseña unos 600 a 700 de daño extra.",
+       "Buen arma para la ascensión del rango maestro 100 contra Nergigante Regio: se hace en menos de 10 minutos."
+      ],
+      "target_es": "Nergigante",
+      "sources": [
+       {
+        "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+        "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+       },
+       {
+        "title": "Game8 MHW - Safi'jiiva Heavy Bowguns (habilidades despertadas)",
+        "url": "https://game8.co/games/Monster-Hunter-World/archives/297487"
+       },
+       {
+        "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+        "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+       }
+      ]
+     }
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "hbg_elemental",
+    "letter": "D",
+    "label_es": "Elemental",
+    "style_es": "Munición elemental con Elemento crítico (en la ballesta pesada el crítico elemental multiplica por 1,5). Funciona contra monstruos con debilidad de 3 estrellas.",
+    "ammo_keys": [
+     "flaming",
+     "water",
+     "thunder",
+     "freeze",
+     "dragon"
+    ],
+    "armor_pre": [
+     {
+      "name_en": "Rimeguard Helm β+",
+      "note_es": "Velkhana β+: dos piezas activan Elemento crítico (bonus de set Velkhana Divinity)."
+     },
+     {
+      "name_en": "Rimeguard Mail β+",
+      "note_es": "Segunda pieza de Velkhana β+."
+     },
+     {
+      "name_en": "Kirin Longarms β+",
+      "note_es": "Ataque de rayo 3 y ranuras 4/2/2."
+     },
+     {
+      "name_en": "Kirin Leg Guards β+",
+      "note_es": "Munición plus 2."
+     }
+    ],
+    "armor_end": [
+     {
+      "name_en": "Safi'jiiva β+",
+      "note_es": "«5 Safi'jiiva» de la hoja. Ojo: sus piezas traen Bonus críticos, que el elemento no usa; lo que interesa son las ranuras."
+     }
+    ],
+    "set_bonus_en": "Velkhana Divinity",
+    "skills": [
+     {
+      "name_en": "Critical Element",
+      "level": 1,
+      "tier": 1,
+      "why_es": "Los críticos también multiplican el daño elemental (×1,5 en ballesta pesada)."
+     },
+     {
+      "name_en": "Ice Attack",
+      "level": 5,
+      "tier": 1,
+      "why_es": "Ataque elemental. Cámbiala por Ataque de fuego, agua, rayo o draco según la debilidad de 3 estrellas del monstruo."
+     },
+     {
+      "name_en": "Free Elem/Ammo Up",
+      "level": 3,
+      "tier": 1,
+      "why_es": "Munición plus: cargadores más grandes."
+     },
+     {
+      "name_en": "Weakness Exploit",
+      "level": 3,
+      "tier": 2,
+      "why_es": "El daño elemental también se beneficia de los puntos débiles."
+     },
+     {
+      "name_en": "Critical Eye",
+      "level": 4,
+      "tier": 2,
+      "why_es": "Afinidad para que el Elemento crítico rinda."
+     },
+     {
+      "name_en": "Health Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Más vida."
+     },
+     {
+      "name_en": "Guard Up",
+      "level": 1,
+      "tier": 3,
+      "why_es": "Escudo opcional."
+     }
+    ],
+    "mods": [
+     {
+      "mod_id": "power_barrel",
+      "count": 2,
+      "why_es": "Cañón de poder, como pide la hoja del usuario."
+     },
+     {
+      "mod_id": "reload",
+      "count": 2,
+      "why_es": "La munición elemental tiene cargadores grandes; recargar menos veces es daño constante."
+     },
+     {
+      "mod_id": "shield",
+      "count": 1,
+      "why_es": "Escudo opcional."
+     }
+    ],
+    "guns": [
+     {
+      "name_en": "Righteous Varka",
+      "tier": "pre",
+      "why_es": "Hielo con cargador de 7. Cargador de Hielo: 7."
+     },
+     {
+      "name_en": "The Guttering Gasp",
+      "tier": "pre",
+      "why_es": "Fuego con cargador de 7. Cargador de Fuego: 7, Dragón: 3."
+     },
+     {
+      "name_en": "Albadash",
+      "tier": "end",
+      "why_es": "Fuego, Agua, Rayo y Hielo con cargador de 7 y 480 de ataque. Sustituye a «Kjárr Elemental», que no existe. Cargador de Fuego: 7, Agua: 7, Rayo: 7, Hielo: 7, Dragón: 3."
+     },
+     {
+      "name_en": "Kjárr Assault \"Ice\" (MR)",
+      "tier": "end",
+      "why_es": "Hielo con cargador de 7 y afinidad +15 %. Cargador de Hielo: 7, Dragón: 3."
+     }
+    ],
+    "notes_es": [
+     "Elige la munición según la debilidad de 3 estrellas del monstruo (la tabla de monstruos de esta guía la indica).",
+     "Evita Bonus críticos: el daño elemental no usa ese multiplicador.",
+     "Contra Alatreon la ballesta pesada tiene el multiplicador elemental más bajo (0,2); deja el elemento al resto del equipo."
+    ],
+    "video_ids": [
+     "_AD9WTGEXJE"
+    ],
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=_AD9WTGEXJE"
+     },
+     {
+      "title": "Fextralife MHW - Critical Element",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Critical+Element"
+     },
+     {
+      "title": "Fextralife MHW - True Critical Element",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/True+Critical+Element"
+     },
+     {
+      "title": "Fextralife MHW - Alatreon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Alatreon"
+     },
+     {
+      "title": "Gamestegy - Alatreon elemental thresholds",
+      "url": "https://gamestegy.com/post/monster-hunter-world-iceborne/245/alatreon-elemental-thresholds"
+     }
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "hbg_normal",
+    "letter": "E",
+    "label_es": "Normal",
+    "style_es": "Munición Normal 3 a media distancia. Cómoda y de cargador largo; funciona con casi todo.",
+    "ammo_keys": [
+     "normal3"
+    ],
+    "armor_pre": [
+     {
+      "name_en": "Dober Helm β+",
+      "note_es": "Munición plus 2."
+     },
+     {
+      "name_en": "Zinogre Mail α+",
+      "note_es": "Disparo normal 1 y Poder latente 3."
+     },
+     {
+      "name_en": "Kaiser Vambraces α+",
+      "note_es": "Bonus punto débil 2."
+     },
+     {
+      "name_en": "Shara Ishvalda Coil β+",
+      "note_es": "Bonus salud 2."
+     },
+     {
+      "name_en": "Kirin Leg Guards β+",
+      "note_es": "Munición plus 2: con el casco llegas a Munición plus 3 con margen."
+     }
+    ],
+    "armor_end": [
+     {
+      "name_en": "Dragon α+",
+      "note_es": "Set de Fatalis (4 piezas según la hoja)."
+     }
+    ],
+    "set_bonus_en": null,
+    "skills": [
+     {
+      "name_en": "Normal Shots",
+      "level": 2,
+      "tier": 1,
+      "why_es": "Sube un 20 % el daño de la munición Normal."
+     },
+     {
+      "name_en": "Free Elem/Ammo Up",
+      "level": 3,
+      "tier": 1,
+      "why_es": "Munición plus: cargadores más grandes."
+     },
+     {
+      "name_en": "Mind's Eye/Ballistics",
+      "level": 1,
+      "tier": 2,
+      "why_es": "Evita que los disparos reboten en partes duras."
+     },
+     {
+      "name_en": "Weakness Exploit",
+      "level": 3,
+      "tier": 2,
+      "why_es": "Más afinidad al acertar a puntos débiles."
+     },
+     {
+      "name_en": "Critical Eye",
+      "level": 5,
+      "tier": 2,
+      "why_es": "Afinidad directa para la munición física."
+     },
+     {
+      "name_en": "Critical Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Sube el multiplicador de crítico; solo rinde con afinidad alta."
+     },
+     {
+      "name_en": "Health Boost",
+      "level": 3,
+      "tier": 3,
+      "why_es": "Más vida."
+     }
+    ],
+    "mods": [
+     {
+      "mod_id": "recoil",
+      "count": 2,
+      "why_es": "Menos retroceso para disparar más rápido."
+     },
+     {
+      "mod_id": "long_range",
+      "count": 2,
+      "why_es": "Normal rinde a media y larga distancia. Si juegas cerca, cambia por Quemarropa."
+     },
+     {
+      "mod_id": "shield",
+      "count": 1,
+      "why_es": "Escudo opcional."
+     }
+    ],
+    "guns": [
+     {
+      "name_en": "Fatal Assault III",
+      "tier": "pre",
+      "why_es": "«Árbol de mineral»: cargador de 5 de Normal. Cargador de Normal 3: 5."
+     },
+     {
+      "name_en": "Magda Gemitus Vulcan",
+      "tier": "pre",
+      "why_es": "Cargador de 5 y 450 de ataque. Cargador de Normal 3: 5."
+     },
+     {
+      "name_en": "Demonlord Beastbuster",
+      "tier": "end",
+      "why_es": "Cargador de 6 y afinidad +10 %. Cargador de Normal 3: 6."
+     },
+     {
+      "name_en": "Vor Buster",
+      "tier": "end",
+      "why_es": "Cargador de 8 y 510 de ataque. Cargador de Normal 3: 8."
+     }
+    ],
+    "notes_es": [
+     "Es el arquetipo más sencillo: úsalo mientras aprendes las zonas débiles del monstruo."
+    ],
+    "video_ids": [
+     "38QwGFRDS44"
+    ],
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=38QwGFRDS44"
+     },
+     {
+      "title": "Fextralife MHW - Normal Shots",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Normal+Shots"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ],
+    "needs_review": true
+   }
+  ],
+  "monsters": [
+   {
+    "name_en": "Great Jagras",
+    "sort": 1,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Barriga hinchada",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Igual; cae rápido por KO o Abanico.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Kulu-Ya-Ku",
+    "sort": 2,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Ignora la roca que sostiene",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Mantén Explosivos para romper la roca al instante.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Pukei-Pukei",
+    "sort": 3,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza/Cola",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Añade Antiveneno Nv. 3 o Manto Inmunidad.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Barroth",
+    "sort": 4,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Ignora el barro y cabeza dura",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Igual; Explosivos rompe la corona de la cabeza fácil.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Jyuratodus",
+    "sort": 5,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "De cabeza a cola en el barro",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Igual; lleva Ojo Mental.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Tobi-Kadachi",
+    "sort": 6,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cola/Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia Mejorada Nv. 5 por sus saltos rápidos.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Anjanath",
+    "sort": 7,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo largo y cabeza",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Apunta a la garganta inflamada para derribarlo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Rathian",
+    "sort": 8,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     },
+     {
+      "ammo": "paralysis1",
+      "target_es": "Munición de apoyo: paraliza para ganar daño libre",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia Mejorada + Antiveneno; derriba al volar.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Tzitzi-Ya-Ku",
+    "sort": 9,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Antiaturdimiento Nv. 3 para ignorar su flash.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Paolumu",
+    "sort": 10,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Bolsa del cuello",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Usa Explosivos si pasa mucho tiempo en el aire.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Great Girros",
+    "sort": 11,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Antiparálisis Nv. 3 para evitar cadenas con su manada.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Radobaan",
+    "sort": 12,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Destroza todos los huesos",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Igual; Rompepartes acelera los derribos.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Legiana",
+    "sort": 13,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "La derriba del aire",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Mantén Explosivos; evita que vuele constantemente.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Odogaron",
+    "sort": 14,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Daño principal",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "paralysis2",
+      "target_es": "Frena su velocidad",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Escudo x3 + Guardia 5; muy rápido para Perforante.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Rathalos",
+    "sort": 15,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Derribo aéreo",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "cluster3",
+      "target_es": "Complemento al derribo",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Explosivos o Abanico tras derribarlo con cápsula flash.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Diablos",
+    "sort": 16,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Alas y cuerpo ancho",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "freeze",
+      "target_es": "Debilidad al hielo",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Albadash"
+     }
+    ],
+    "tempered_es": "CT: Escudo x3 + Guardia 5 para bloquear sus embestidas.",
+    "changes_es": "Hielo (pre-endgame): Noche aterradora / Baleful Night no tiene esa munición; se usa Varka virtuoso / Righteous Varka. Hielo (endgame): Cañón Safi: mira / Safi's Snipecannon no tiene esa munición; se usa Albadash / Albadash.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Zorah Magdaros",
+    "sort": 17,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Núcleos de magma",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "cluster3",
+      "target_es": "Núcleos de magma",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "Rango alto (no hay Archicurtido): Artillería pesada sube los cañones del asedio, no la ballesta; Explosivos y Racimo para los núcleos de magma.",
+    "changes_es": "La hoja hablaba de «AT (Rango Alto)»: Zorah Magdaros no tiene versión archicurtida; Artillería pesada solo potencia el equipo de asedio.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Dodogama",
+    "sort": 18,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Mandíbula llena de rocas",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Igual; explota su boca para derribarlo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Lavasioth",
+    "sort": 19,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Ignora su lava endurecida",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Prohibido Perforante/Abanico sin ablandar; usa Explosivos.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Uragaan",
+    "sort": 20,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo largo",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Barbilla",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Joya Escudo (Guard Up) obligatoria para su gas/fuego.",
+    "changes_es": "Explosivo 3 (pre-endgame): Noche aterradora / Baleful Night no tiene esa munición; se usa Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Pink Rathian",
+    "sort": 21,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza/Patas",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 para su voltereta venenosa.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Bazelgeuse",
+    "sort": 22,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "De cabeza a cola es enorme",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Joya Escudo para sus bombas.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Azure Rathalos",
+    "sort": 23,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "No baja del aire; bájalo a KO",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Igual; Explosivos es el único estilo cómodo contra él.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Black Diablos",
+    "sort": 24,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Daño principal",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "paralysis2",
+      "target_es": "Demasiado agresiva: frénala",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Escudo x3 + Guardia 5; muy peligrosa sin escudo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Kirin",
+    "sort": 25,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Solo el cuerno es vulnerable",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT / AT: Joya Escudo obligatoria para sus rayos en línea.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Nergigante",
+    "sort": 26,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Rompe espinas blancas al instante",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT / AT: Guardia 5 + Escudo x3 para su picado en bomba.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Teostra",
+    "sort": 27,
+    "stage": "base",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cara",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     },
+     {
+      "ammo": "water",
+      "target_es": "Debilidad al agua",
+      "gun_pre_en": "Royal Light Cortege",
+      "gun_end_en": "Albadash"
+     }
+    ],
+    "tempered_es": "CT / AT: Joya Escudo para bloquear la Supernova.",
+    "changes_es": "Agua (pre-endgame): Varka virtuoso / Righteous Varka no tiene esa munición; se usa Luz Comitiva Real / Royal Light Cortege. Agua (endgame): Cañón Safi: abanico / Safi's Burstcannon no tiene esa munición; se usa Albadash / Albadash.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Kushala Daora",
+    "sort": 28,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Cola",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT / AT: según algunos jugadores su barrera de viento desvía los disparos; lleva Ojo mental/balística y prioriza Explosivos. No hay fuente que confirme que Perforante o Normal «reboten».",
+    "changes_es": "La hoja decía «prohibido Perforante/Normal (rebotan); solo Explosivos» y «ignora su aura de viento»: ninguna fuente lo confirma, así que se suaviza y se sugiere Ojo mental/balística.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Kushala Daora",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Kushala+Daora"
+     },
+     {
+      "title": "Fextralife MHW - Mind's Eye Ballistics",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Mind%27s+Eye+Ballistics"
+     }
+    ]
+   },
+   {
+    "name_en": "Vaal Hazak",
+    "sort": 29,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo muy largo",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "flaming",
+      "target_es": "Debilidad al fuego",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Albadash"
+     }
+    ],
+    "tempered_es": "CT / AT: Resistencia Efluvio Nv. 3 obligatoria.",
+    "changes_es": "Fuego (pre-endgame): Noche aterradora / Baleful Night no tiene esa munición; se usa Magda Gemitus Vulcano / Magda Gemitus Vulcan. Fuego (endgame): Cañón Safi: mira / Safi's Snipecannon no tiene esa munición; se usa Albadash / Albadash.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Xeno'jiiva",
+    "sort": 30,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuando su pecho brilla en rojo",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "AT (Rango Alto): Joya Escudo + Guardia 5 + Ignífugo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Deviljho",
+    "sort": 31,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Pecho/Cabeza",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Alternativa explosiva",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 para su aliento de draco y pisotones.",
+    "changes_es": "Explosivo 3 (pre-endgame): Noche aterradora / Baleful Night no tiene esa munición; se usa Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Kulve Taroth",
+    "sort": 32,
+    "stage": "base",
+    "primary": "hbg_pierce",
+    "secondary": "hbg_elemental",
+    "options": [
+     {
+      "ammo": "thunder",
+      "target_es": "Fase manto",
+      "gun_pre_en": "Rajang Destroyer",
+      "gun_end_en": "Kjárr Assault \"Spark\" (MR)"
+     },
+     {
+      "ammo": "pierce3",
+      "target_es": "Fase sin manto",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Kjárr Assault \"Spark\" (MR)"
+     },
+     {
+      "ammo": "freeze",
+      "target_es": "Fase sin manto (debilidad al hielo)",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Kjárr Assault \"Ice\" (MR)"
+     }
+    ],
+    "tempered_es": "MR: misión de evento «Fiebre del oro eterna» (The Eternal Gold Rush), que no es un asedio: Rompepartes 3 + Guardia 5 + Escudo.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: mira / Safi's Snipecannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Rayo (pre-endgame): sustituida por Destructor Rajang / Rajang Destroyer. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. Hielo (pre-endgame): sustituida por Varka virtuoso / Righteous Varka. El asedio de Kulve Taroth es de rango alto (juego base); la versión de rango maestro es la misión de evento «Fiebre del oro eterna», no un asedio. La munición de Rayo en fase manto no se pudo verificar.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Kulve Taroth",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Kulve+Taroth"
+     }
+    ]
+   },
+   {
+    "name_en": "Lunastra",
+    "sort": 33,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Zonas de impacto pésimas",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT / AT: Manto Ignífugo + Antiviento + Astucia para su nova.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Behemoth",
+    "sort": 34,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": "hbg_spread",
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Tanque cabeza",
+      "gun_pre_en": "Ruinous Destruction",
+      "gun_end_en": "Safi's Burstcannon"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Alternativa explosiva",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "Extremo (evento «Un visitante de Eorzea (extremo)», HR 50): Escudo (Guard Up) para su salto y su explosión de fuego; Guardia 5 y Regeneración de salud según tu estilo. El arma sugerida (Abanico o Explosivo) es solo una sugerencia sin fuente.",
+    "changes_es": "Nombre oficial: Bégimo (la hoja decía «Behemoth»). La ballesta que la hoja propone como pre-endgame (Cañón endemoniado / Demonlord Beastbuster) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Abanico 3 (pre-endgame): sustituida por Destrucción regia / Ruinous Destruction. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan. No hay fuente que respalde el rol de la ballesta pesada contra el Behemoth extremo: se marca como sugerencia.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - A Visitor from Eorzea (Extreme)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/A+Visitor+from+Eorzea+(Extreme)"
+     },
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     }
+    ]
+   },
+   {
+    "name_en": "Leshen",
+    "sort": 35,
+    "stage": "base",
+    "primary": "hbg_elemental",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "flaming",
+      "target_es": "Cabeza (debilidad al fuego)",
+      "gun_pre_en": "The Guttering Gasp",
+      "gun_end_en": "Safi's Scorchcannon"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Alternativa explosiva",
+      "gun_pre_en": "The Guttering Gasp",
+      "gun_end_en": "Vor Buster"
+     }
+    ],
+    "tempered_es": "Misión fija (evento Witcher, solo un jugador): la señal Igni es de Geralt y quema las raíces del Leshen; no hay fuente que diga que aturda.",
+    "changes_es": "Explosivo 3 (endgame): Cañón Safi: fuego+rayo / Safi's Scorchcannon no tiene esa munición; se usa Vor Buster. La hoja decía que la señal Igni aturde al Leshen: solo se confirma que quema sus raíces y que la usa Geralt.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Contract: Woodland Spirit",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Contract:+Woodland+Spirit"
+     },
+     {
+      "title": "TheGamer - evento Witcher en PC",
+      "url": "https://www.thegamer.com/the-witcher-3-geralt-monster-hunter-world-pc-event/"
+     }
+    ]
+   },
+   {
+    "name_en": "Ancient Leshen",
+    "sort": 36,
+    "stage": "base",
+    "primary": "hbg_sticky",
+    "secondary": "hbg_elemental",
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Corta su teletransporte a KO",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "Evento («Contract: Woodland Spirit», HR 50): Bonus salud 3 + Guardia 5 + Joya Escudo.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón endemoniado / Demonlord Beastbuster) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Contract: Woodland Spirit",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Contract:+Woodland+Spirit"
+     },
+     {
+      "title": "TheGamer - evento Witcher en PC",
+      "url": "https://www.thegamer.com/the-witcher-3-geralt-monster-hunter-world-pc-event/"
+     }
+    ]
+   },
+   {
+    "name_en": "Beotodus",
+    "sort": 37,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Atraviesa bajo la nieve",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Manto Impermeable o Acuático/Polar para movilidad.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Banbaro",
+    "sort": 38,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuernos y torso ancho",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 para bloquear cuando embiste con un árbol.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Viper Tobi-Kadachi",
+    "sort": 39,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Evita su movilidad errática",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Antiveneno Nv. 3 + Antiparálisis Nv. 3.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Nightshade Paolumu",
+    "sort": 40,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Bájalo del aire sin acercarte",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Antisueño Nv. 3 obligatorio para ignorar sus nubes.",
+    "changes_es": "Nombre oficial: Paolumu Somnus (la hoja decía «Paolumu Sombrío»).",
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Coral Pukei-Pukei",
+    "sort": 41,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cola/Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     },
+     {
+      "ammo": "freeze",
+      "target_es": "Debilidad al hielo",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Albadash"
+     }
+    ],
+    "tempered_es": "CT: Joya Escudo para bloquear su chorro de agua.",
+    "changes_es": "Hielo (endgame): Cañón Safi: abanico / Safi's Burstcannon no tiene esa munición; se usa Albadash / Albadash.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Barioth",
+    "sort": 42,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Rompe alas primero para frenarlo",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Escudo x3; romper brazos es prioridad #1.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Nargacuga",
+    "sort": 43,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza/Alas",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 para su doble golpe de cola.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Glavenus",
+    "sort": 44,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo largo y garganta",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Joya Escudo para bloquear su tajo giratorio.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Tigrex",
+    "sort": 45,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Frena embestidas continuas",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Escudo x3 obligatorio.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Brachydios",
+    "sort": 46,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Mantiene distancia de la baba",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Antiexplosión Nv. 3 obligatorio.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Shrieking Legiana",
+    "sort": 47,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Controla ambas Legianas",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Cápsulas boñiga + Resistencia al Hielo.",
+    "changes_es": "Nombre oficial: Legiana Aullador (la hoja decía «Legiana Aulladora»).",
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Fulgur Anjanath",
+    "sort": 48,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo largo y carga",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 para su mordisco eléctrico cargado.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Acidic Glavenus",
+    "sort": 49,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cola cristalizada/Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Antidefensa Nv. 3 + Guardia 5.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Ebony Odogaron",
+    "sort": 50,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Corta estado de draco a golpes",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Resistencia Draco o Manto Dracón + Escudo x3.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Velkhana",
+    "sort": 51,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": "hbg_sticky",
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Ruinous Destruction",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Alternativa explosiva",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT / AT: En AT Velkhana, Abanico 3 + Extensión Evasión 3.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: abanico / Safi's Burstcannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Abanico 3 (pre-endgame): sustituida por Destrucción regia / Ruinous Destruction. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Seething Bazelgeuse",
+    "sort": 52,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Mejor blanco de Perforante",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Joya Escudo + Guardia 5 para bombardeo final.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Blackveil Vaal Hazak",
+    "sort": 53,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Atraviesa todo su cuerpo",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "CT: Resistencia Efluvio 3 + Joya Escudo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Namielle",
+    "sort": 54,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": "hbg_elemental",
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cuerpo largo",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "flaming",
+      "target_es": "Hidratada",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Safi's Scorchcannon"
+     }
+    ],
+    "tempered_es": "CT / AT: En AT Namielle, Explosivo 3 + Joya Escudo.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: mira / Safi's Snipecannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. Fuego (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Ruiner Nergigante",
+    "sort": 55,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Rompe espinas negras/blancas",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Escudo x3.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Shara Ishvalda",
+    "sort": 56,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Roca y cabeza/pecho",
+      "gun_pre_en": "Baleful Night",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "Evento: Joya Escudo + Guardia 5 para rayo sónico.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Zinogre",
+    "sort": 57,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza cargada",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Escudo x3; ideal farmeo joyas.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Yian Garuga",
+    "sort": 58,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Ignora cuerpo duro y rapidez",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Antiveneno + Guardia 5.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Scarred Yian Garuga",
+    "sort": 59,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Evita spam de fuego",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT (Tierras Destino): Guardia 5 + Escudo x3.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Gold Rathian",
+    "sort": 60,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Ignora cabeza blindada",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Antiveneno 3 + Guardia 5 + Joya Escudo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Silver Rathalos",
+    "sort": 61,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Bájalo del aire a KO",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Manto Ignífugo + Joya Escudo.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Brute Tigrex",
+    "sort": 62,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Corta rugidos encadenados",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Tapones 5 o Guardia 5 + Escudo x3.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Rajang",
+    "sort": 63,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "No requiere ablandar brazos",
+      "gun_pre_en": "Solemn Reflection",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Guardia 5 + Escudo x3 + Mente Serena.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Stygian Zinogre",
+    "sort": 64,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Safi's Burstcannon"
+     }
+    ],
+    "tempered_es": "CT (Tierras Destino): Guardia 5 + Resistencia Draco.",
+    "changes_es": null,
+    "needs_review": false,
+    "sources": []
+   },
+   {
+    "name_en": "Safi'jiiva",
+    "sort": 65,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": "hbg_elemental",
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Kjárr Assault \"Spark\" (MR)"
+     },
+     {
+      "ammo": "water",
+      "target_es": "Apoyo elemental",
+      "gun_pre_en": "Royal Light Cortege",
+      "gun_end_en": "Kjárr Assault \"Water\" (MR)"
+     },
+     {
+      "ammo": "thunder",
+      "target_es": "Apoyo elemental",
+      "gun_pre_en": "Rajang Destroyer",
+      "gun_end_en": "Kjárr Assault \"Spark\" (MR)"
+     }
+    ],
+    "tempered_es": "Asedio: Rompepartes 3. El Zafiro del Emperador no se puede bloquear ni con Escudo: escóndete tras las rocas del mapa.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: mira / Safi's Snipecannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. Perforante 3 (endgame): «Kjárr Elemental» no existe; se usa Cañón Kjárr (Kadachi) (RM) / Kjárr Assault \"Spark\" (MR). Agua (pre-endgame): sustituida por Luz Comitiva Real / Royal Light Cortege. Agua (endgame): «Kjárr Elemental» no existe; se usa Cañón Kjárr (agua) (RM) / Kjárr Assault \"Water\" (MR). Rayo (pre-endgame): sustituida por Destructor Rajang / Rajang Destroyer. Rayo (endgame): «Kjárr Elemental» no existe; se usa Cañón Kjárr (Kadachi) (RM) / Kjárr Assault \"Spark\" (MR). Safi'jiiva no tiene debilidad elemental de 3 estrellas en el catálogo: el elemento es solo apoyo y Perforante es la opción principal.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     },
+     {
+      "title": "Push Square - Safi'jiiva Siege",
+      "url": "https://www.pushsquare.com/news/2019/12/monster_hunter_world_icebornes_safijiiva_siege_is_live_on_ps4"
+     },
+     {
+      "title": "Fextralife MHW - Safi'jiiva",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi%27jiiva"
+     }
+    ]
+   },
+   {
+    "name_en": "Raging Brachydios",
+    "sort": 66,
+    "stage": "iceborne",
+    "primary": "hbg_pierce",
+    "secondary": "hbg_sticky",
+    "options": [
+     {
+      "ammo": "pierce3",
+      "target_es": "Opción Perforante",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Safi's Snipecannon"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Opción Explosivo",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "Especial: Antiexplosión 3 + Joya Escudo + Guardia 5.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: mira / Safi's Snipecannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Furious Rajang",
+    "sort": 67,
+    "stage": "iceborne",
+    "primary": "hbg_sticky",
+    "secondary": null,
+    "options": [
+     {
+      "ammo": "sticky3",
+      "target_es": "Distancia y KO fácil",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT (Mew are Number One): Guardia 5 + Escudo x3.",
+    "changes_es": "Nombre oficial: Rajang Rabioso (la hoja decía «Rajang Furioso»). La ballesta que la hoja propone como pre-endgame (Cañón endemoniado / Demonlord Beastbuster) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Furious Rajang (misiones objetivo)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Furious+Rajang"
+     }
+    ]
+   },
+   {
+    "name_en": "Frostfang Barioth",
+    "sort": 68,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": "hbg_sticky",
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Cabeza",
+      "gun_pre_en": "Ruinous Destruction",
+      "gun_end_en": "Demonlord Beastbuster"
+     },
+     {
+      "ammo": "sticky3",
+      "target_es": "Alternativa explosiva",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Demonlord Beastbuster"
+     }
+    ],
+    "tempered_es": "CT: Joya Escudo + Antihielo; mejor evasión.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Safi: abanico / Safi's Burstcannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Abanico 3 (pre-endgame): sustituida por Destrucción regia / Ruinous Destruction. Explosivo 3 (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan.",
+    "needs_review": true,
+    "sources": []
+   },
+   {
+    "name_en": "Alatreon",
+    "sort": 69,
+    "stage": "iceborne",
+    "primary": "hbg_elemental",
+    "secondary": "hbg_pierce",
+    "options": [
+     {
+      "ammo": "freeze",
+      "target_es": "Debilidad al hielo",
+      "gun_pre_en": "Righteous Varka",
+      "gun_end_en": "Kjárr Assault \"Ice\" (MR)"
+     },
+     {
+      "ammo": "flaming",
+      "target_es": "Alternativa elemental",
+      "gun_pre_en": "Magda Gemitus Vulcan",
+      "gun_end_en": "Kjárr Assault \"Rage\" (MR)"
+     },
+     {
+      "ammo": "pierce3",
+      "target_es": "En solitario",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Safi's Snipecannon"
+     }
+    ],
+    "tempered_es": "Dragón Negro: la ballesta pesada tiene el multiplicador elemental más bajo (0,2), así que no rinde para debilitar el Juicio de Escatón; deja el elemento al resto del equipo.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Cañón Kjárr (hielo) (RM) / Kjárr Assault \"Ice\" (MR), Cañón Kjárr (Anja) (RM) / Kjárr Assault \"Rage\" (MR), Cañón Safi: mira / Safi's Snipecannon) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Hielo (pre-endgame): sustituida por Varka virtuoso / Righteous Varka. Fuego (pre-endgame): sustituida por Magda Gemitus Vulcano / Magda Gemitus Vulcan. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. Elemental con ballesta pesada contra Alatreon es posible pero poco eficiente; la hoja lo daba como opción normal.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Alatreon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Alatreon"
+     },
+     {
+      "title": "Gamestegy - Alatreon elemental thresholds",
+      "url": "https://gamestegy.com/post/monster-hunter-world-iceborne/245/alatreon-elemental-thresholds"
+     }
+    ]
+   },
+   {
+    "name_en": "Fatalis",
+    "sort": 70,
+    "stage": "iceborne",
+    "primary": "hbg_spread",
+    "secondary": "hbg_pierce",
+    "options": [
+     {
+      "ammo": "spread3",
+      "target_es": "Opción Abanico",
+      "gun_pre_en": "Ruinous Destruction",
+      "gun_end_en": "Safi's Burstcannon"
+     },
+     {
+      "ammo": "pierce3",
+      "target_es": "Opción Perforante",
+      "gun_pre_en": "Franz Glacia",
+      "gun_end_en": "Vor Buster"
+     }
+    ],
+    "tempered_es": "Jefe final. Consejo (sin fuente específica de ballesta pesada): el bloqueo con escudo recibe mucho daño de chip; valora Evasión + Rompepartes 3.",
+    "changes_es": "La ballesta que la hoja propone como pre-endgame (Vor Buster) es de endgame (Safi'jiiva, Kjárr, Fatalis, Rajang Furioso con Demonlord…), no de progresión: queda solo en la columna endgame y en pre-endgame se usa la mejor ballesta con cada munición. Abanico 3 (pre-endgame): sustituida por Destrucción regia / Ruinous Destruction. Perforante 3 (pre-endgame): sustituida por Franz Glacia / Franz Glacia. «Evitar escudo pesado» se mantiene solo como consejo: una guía avisa del daño de chip al bloquear a Fatalis, pero no hay fuente propia de ballesta pesada.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Windows Central - guía Fatalis",
+      "url": "https://www.windowscentral.com/monster-hunter-world-fatalis-ultimate-guide"
+     },
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     }
+    ]
+   }
+  ],
+  "mods": [
+   {
+    "id": "recoil",
+    "name_es": "Supresor de retroceso (traducción no oficial)",
+    "name_en": "Recoil Suppressor",
+    "effect_es": "Reduce el retroceso al disparar. Menos retroceso significa más disparos por segundo, así que sube el daño por segundo. Lo que ganas depende del tipo de munición.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Pieza clave para la munición de disparo rápido (Normal, Perforante, Abanico).",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "reload",
+    "name_es": "Asistencia de recarga (traducción no oficial)",
+    "name_en": "Reload Assist",
+    "effect_es": "Acelera la recarga. Lo que ganas varía según el tipo de munición.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Útil con cargadores pequeños o con munición de recarga lenta, como Explosivo.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "deviation",
+    "name_es": "Supresor de desvío (traducción no oficial)",
+    "name_en": "Deviation Suppressor",
+    "effect_es": "Reduce la dispersión de los disparos.",
+    "limit_es": "Solo se puede usar si la ballesta tiene desvío.",
+    "notes_es": "No sirve en ballestas sin desvío (mira la columna Desvío de la tabla).",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "close_range",
+    "name_es": "Aumento de corto alcance (quemarropa) (traducción no oficial)",
+    "name_en": "Close Range Up",
+    "effect_es": "Aumenta el daño a corta distancia.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Es el mod «Quemarropa» de las guías en español. Va bien con Abanico.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "long_range",
+    "name_es": "Aumento de largo alcance (traducción no oficial)",
+    "name_en": "Long Range Up",
+    "effect_es": "Aumenta el daño a larga distancia.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Se combina con Perforante y Normal a media o larga distancia.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "shield",
+    "name_es": "Escudo",
+    "name_en": "Shield",
+    "effect_es": "Permite bloquear de frente con la ballesta.",
+    "limit_es": "Se apila. En la comunidad se citan hasta 4 escudos; 3 es lo habitual. Con más escudos se reduce más el daño por bloqueo.",
+    "notes_es": "Guardia mejorada (Guard) reduce el retroceso y el gasto de aguante al bloquear. La habilidad Escudo (Guard Up) permite bloquear ataques que normalmente no se bloquean.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Steam MHW - 4 Shields on HBG (hilo de la comunidad)",
+      "url": "https://steamcommunity.com/app/582010/discussions/0/1744519865920465877"
+     },
+     {
+      "title": "GameWith MHW Iceborne - How to use Heavy Bowgun",
+      "url": "https://gamewith.net/monsterhunterworld-iceborne/article/show/9282"
+     }
+    ]
+   },
+   {
+    "id": "long_barrel",
+    "name_es": "Cañón largo (traducción no oficial)",
+    "name_en": "Long Barrel",
+    "effect_es": "Aumenta el rango crítico y la velocidad del proyectil.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Lo que las guías llaman «largo alcance» en el cañón puede ser este mod o el de Largo alcance; confírmalo dentro del juego.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "power_barrel",
+    "name_es": "Cañón de poder (traducción no oficial)",
+    "name_en": "Power Barrel",
+    "effect_es": "Aumenta la frecuencia de impactos de la munición Perforante y la acumulación de aturdimiento y agotamiento de las municiones Explosivo y Agotadora.",
+    "limit_es": "Se apila; el tope exacto no está verificado (se limita solo por las ranuras de la rareza).",
+    "notes_es": "Encaja con Perforante y con Explosivos.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "special",
+    "name_es": "Mod de disparo especial (Tipo 2) (traducción no oficial)",
+    "name_en": "Wyvernheart Mod / Wyvernsnipe Mod",
+    "effect_es": "Cambia el disparo especial de la ballesta por su versión Tipo 2: Corazón de Wyvern (Wyvernheart) o Francotirador de Wyvern (Wyvernsnipe).",
+    "limit_es": "Una sola vez, porque modifica el disparo especial (sin verificar).",
+    "notes_es": "Solo tiene sentido si el disparo especial de la ballesta es del mismo tipo. Dato de una sola fuente.",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   },
+   {
+    "id": "scope",
+    "name_es": "Mira especial (traducción no oficial)",
+    "name_en": "Special Scope",
+    "effect_es": "Permite equipar la mira especial: +30 % de daño al acertar a distancia supercrítica.",
+    "limit_es": "Un solo mod (sin verificar).",
+    "notes_es": "Dato de una sola fuente. En la guía del usuario aparece como «mira especial».",
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "id": "controles",
+    "tab": "manejo",
+    "title_es": "Controles y apuntado",
+    "body_md_es": "La ballesta pesada es un arma a distancia lenta y muy potente. No gasta filo: gasta **munición**, y cada tipo de munición tiene su propio cargador.\n\n- Aprende primero a **sacar el arma y apuntar**. Mientras apuntas te mueves más despacio.\n- Los botones dependen de tu configuración (teclado o mando). Mira en las opciones cuál dispara, cuál apunta y cuál recarga.\n- Cada munición rinde a una distancia distinta. Abanico pega más de cerca; Perforante y Normal rinden a media y larga distancia. Los mods de alcance y el Cañón largo mueven esa distancia ideal.\n- **Explosivo y Racimo no tienen distancia crítica**: hacen el mismo daño a cualquier distancia (Chancla de Fresa; Game8 lo confirma). Aprovecha para disparar desde un sitio seguro.\n- Para aturdir con Explosivo, la **Capa de impacto** (Impact Mantle) multiplica el aturdimiento de los ataques que ya aturden por 1,3, y **Bonus al aturdir** (Slugger) suma más. Chancla de Fresa los combina en la build Explosiva; si funciona con la munición de ballesta es un dato sin confirmar.\n- Apunta siempre a la **zona débil**. La tabla de monstruos de esta guía dice a qué parte disparar con cada munición.\n- Sin munición puedes dar un golpe cuerpo a cuerpo con la ballesta. Hace poco daño, pero Bonus al aturdir (Slugger) lo mejora.\n",
+    "data": null,
+    "video_ids": [
+     "OKFPW3OgAiI",
+     "F0V5UkF5svQ",
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 1,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     },
+     {
+      "title": "Game8 MHW - What Is Critical Distance?",
+      "url": "https://game8.co/games/Monster-Hunter-World/archives/306225"
+     },
+     {
+      "title": "Fextralife MHW - Impact Mantle",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Impact+Mantle"
+     }
+    ]
+   },
+   {
+    "id": "recarga",
+    "tab": "manejo",
+    "title_es": "Recarga y cargadores",
+    "body_md_es": "Cada tipo de munición tiene un **cargador**: los disparos que haces antes de recargar. En Explosivo 3 es de 1 a 3 disparos según la ballesta; en Normal 3 o en munición elemental puede ser de 5 a 8.\n\n- Recarga cuando el monstruo está lejos, derribado o atrapado. No recargues a un paso de su ataque.\n- Cada ballesta recarga a una velocidad distinta (de muy lenta a normal). El mod Asistencia de recarga la acelera.\n- Munición plus (la habilidad Elem. oculto/munición+) agranda varios cargadores. Es primaria en todos los arquetipos de esta guía.\n- Con cargadores pequeños, cada recarga es parte del ciclo de daño: cuenta los disparos antes de acercarte.\n- La munición **Explosivo** es limitada: aunque fabriques pólvora sobre la marcha, cuenta con volver al campamento a reponerla (Chancla de Fresa).\n",
+    "data": null,
+    "video_ids": [
+     "JAGgKurTUkI",
+     "OKFPW3OgAiI",
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 2,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI"
+     },
+     {
+      "title": "Fextralife MHW - Free Elem Ammo Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Free+Elem+Ammo+Up"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     }
+    ]
+   },
+   {
+    "id": "cambio_rapido",
+    "tab": "manejo",
+    "title_es": "Cambio rápido de munición y menú radial",
+    "body_md_es": "Cambia de munición al instante con el **cambio rápido**: tu build casi siempre usa dos tipos, por ejemplo Explosivo y Racimo, o Abanico y Perforante.\n\n- Pon en el **menú radial** la fabricación de **pólvora y de la munición** que más gastas. Así fabricas sobre la marcha, sin abrir el inventario.\n- Después de vaciar un tipo de munición, fabrícalo en cuanto tengas un hueco seguro.\n- La munición de estado (Parálisis, Sueño, Veneno, Agotadora) y la de apoyo (Recuperación, Armadura, Demonio) también ocupan sitio en el cargador: llévalas solo si las vas a usar.\n",
+    "data": null,
+    "video_ids": [
+     "OKFPW3OgAiI",
+     "JAGgKurTUkI"
+    ],
+    "sort": 3,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+     }
+    ]
+   },
+   {
+    "id": "guardia",
+    "tab": "manejo",
+    "title_es": "Guardia con escudo",
+    "body_md_es": "Con el mod **Escudo** la ballesta pesada puede bloquear de frente. Apilar escudos reduce más el daño de cada bloqueo; tres es lo habitual.\n\n- **Guardia mejorada (Guard)** reduce el retroceso y el aguante que gastas al bloquear.\n- **Escudo (Guard Up)** permite bloquear ataques que normalmente no se bloquean.\n- **Bloqueo agresivo (Offensive Guard)** da ataque extra tras un bloqueo en el momento justo.\n- Hay ataques imposibles de bloquear incluso con Escudo, como el **Zafiro del Emperador de Safi'jiiva**: escóndete tras las rocas del mapa.\n- Contra Fatalis, bloquear deja mucho daño de chip. Es un consejo de una guía; no hay fuente propia de ballesta pesada.\n",
+    "data": null,
+    "video_ids": [
+     "JAGgKurTUkI",
+     "F0V5UkF5svQ"
+    ],
+    "sort": 4,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     },
+     {
+      "title": "Push Square - Safi'jiiva Siege",
+      "url": "https://www.pushsquare.com/news/2019/12/monster_hunter_world_icebornes_safijiiva_siege_is_live_on_ps4"
+     },
+     {
+      "title": "Fextralife MHW - Safi'jiiva",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi%27jiiva"
+     },
+     {
+      "title": "Windows Central - guía Fatalis",
+      "url": "https://www.windowscentral.com/monster-hunter-world-fatalis-ultimate-guide"
+     },
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     }
+    ]
+   },
+   {
+    "id": "disparo_especial",
+    "tab": "manejo",
+    "title_es": "Corazón y Francotirador de Wyvern",
+    "body_md_es": "Cada ballesta trae un **disparo especial** fijo, que se carga aparte de la munición:\n\n- **Corazón de Wyvern (Wyvernheart)**, la «Coraje Wyvern» de la hoja: pensado para estar cerca del monstruo.\n- **Francotirador de Wyvern (Wyvernsnipe)**: un disparo potente para mantener distancia.\n\nEjemplos comprobados: la Safi's Burstcannon trae Corazón de Wyvern y la Safi's Snipecannon trae Francotirador de Wyvern. La tabla de ballestas de la app muestra el tipo de cada una.\n\n- **Bonus tiro especial (Special Ammo Boost)** sube un 10 % o un 20 % su potencia.\n- El mod de disparo especial cambia el disparo a su versión **Tipo 2**.\n- Según una guía, Tiempo de carga (Focus) acorta su enfriamiento. Es un dato de una sola fuente.\n- Según Chancla de Fresa, **Artillería** también acorta el enfriamiento del disparo especial. No lo confirma la wiki (solo lo cita para el Fuego de Wyvern) ni el catálogo: dato sin confirmar.\n",
+    "data": null,
+    "video_ids": [
+     "OKFPW3OgAiI",
+     "F0V5UkF5svQ",
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 5,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=OKFPW3OgAiI"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     },
+     {
+      "title": "Fextralife MHW - Artillery",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+     },
+     {
+      "title": "Fextralife MHW - Safi's Burstcannon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Burstcannon"
+     },
+     {
+      "title": "Fextralife MHW - Safi's Snipecannon",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Snipecannon"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Fextralife MHW - Special Ammo Boost",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Special+Ammo+Boost"
+     }
+    ]
+   },
+   {
+    "id": "bombardero",
+    "tab": "manejo",
+    "title_es": "Bombardero Felyne y cantina",
+    "body_md_es": "La habilidad de comida **Bombardero Felyne** sube el daño de las ballestas, los cañones y la munición **Explosivo**: un 15 % extra en Explosivo.\n\n- Se consigue en la cantina con ingredientes de tipo **Artillería** (4 ingredientes).\n- Las fuentes citan Explosivo (Sticky en inglés), no Racimo: no cuentes con que mejore el Racimo.\n- Es obligatoria en las builds explosivas (arquetipo A).\n\nMira cómo montar el plato en la guía de la [Cantina](/cantina).\n",
+    "data": null,
+    "video_ids": [
+     "JAGgKurTUkI"
+    ],
+    "sort": 6,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+     },
+     {
+      "title": "Fextralife MHW - Felyne Bombardier",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Felyne+Bombardier"
+     },
+     {
+      "title": "Fextralife MHW - Artillery",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+     }
+    ]
+   },
+   {
+    "id": "curtidos",
+    "tab": "manejo",
+    "title_es": "Curtidos, Archicurtidos y Tierras Guía",
+    "body_md_es": "**CT** significa Curtido y **AT** Archicurtido. Los curtidos aguantan más y golpean más fuerte: la tabla de monstruos incluye un ajuste para cada uno.\n\n- Contra Archicurtidos (por ejemplo Velkhana o Namielle) y contra Fatalis, valora la **movilidad** frente al escudo pesado.\n- En las **Tierras Guía**, si farmeas, cambia una joya defensiva o de munición por una **Geológica** para activar **Experto en minerales** (Geologist).\n- Con un curtido nuevo, empieza por Guardia 5 + Escudo ×3 y quítalo cuando conozcas sus ataques.\n- La ascensión de rango maestro 100 contra **Nergigante Regio** se hace bien con Abanico: según Chancla de Fresa, en menos de 10 minutos.\n",
+    "data": null,
+    "video_ids": [
+     "F0V5UkF5svQ",
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 7,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     }
+    ]
+   },
+   {
+    "id": "ranuras",
+    "tab": "personalizacion",
+    "title_es": "Ranuras de mods por rareza",
+    "body_md_es": "Los mods son **gratuitos**: se cambian en la herrería cuando quieras y se pueden apilar. El número de ranuras depende de la rareza de la ballesta.\n\nTodas las ballestas de esta guía son de rareza 10 a 12: **5 ranuras**. El tope exacto de apilado de cada mod no está verificado, así que la app solo te limita por las ranuras.\n",
+    "data": {
+     "slots_by_rarity": [
+      {
+       "rarity": "R1-R2",
+       "slots": 1
+      },
+      {
+       "rarity": "R3-R4",
+       "slots": 2
+      },
+      {
+       "rarity": "R5-R8",
+       "slots": 3
+      },
+      {
+       "rarity": "R9",
+       "slots": 4
+      },
+      {
+       "rarity": "R10-R12",
+       "slots": 5
+      }
+     ],
+     "notes_es": "Los mods son gratuitos, se cambian en la herrería cuando quieras y se pueden apilar. Rareza 9 con 4 mods y rarezas 10-12 con 5 mods coincide con la lista de ballestas pesadas de Iceborne."
+    },
+    "video_ids": [
+     "F0V5UkF5svQ"
+    ],
+    "sort": 8,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     },
+     {
+      "title": "Fextralife MHW - Iceborne Heavy Bowguns (columna Mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Iceborne+Heavy+Bowguns"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     }
+    ]
+   },
+   {
+    "id": "combinaciones",
+    "tab": "personalizacion",
+    "title_es": "Combinaciones de mods por arquetipo",
+    "body_md_es": "Con 5 ranuras, estas son las combinaciones de partida. Todas son ajustables:\n\n| Arquetipo | Mods | Total |\n|---|---|---|\n| A. Explosivos | Supresor de retroceso ×1, Asistencia de recarga ×1, Escudo ×3 | 5 |\n| B. Perforante | Cañón de poder ×2, Aumento de largo alcance ×2, Escudo ×1 | 5 |\n| C. Abanico | Aumento de corto alcance (quemarropa) ×2, Escudo ×3 | 5 |\n| D. Elemental | Cañón de poder ×2, Asistencia de recarga ×2, Escudo ×1 | 5 |\n| E. Normal | Supresor de retroceso ×2, Aumento de largo alcance ×2, Escudo ×1 | 5 |\n\nLa **Mira especial** vale menos cuando ya tienes mucha afinidad (Chancla de Fresa no la usa en Perforante). Las variantes de endgame de cada arquetipo (Explosivos, Perforante y Abanico) están en la pestaña de arquetipos.\n\nSi la ballesta no tiene **desvío**, no uses Supresor de desvío. El mod de disparo especial solo cambia a la versión Tipo 2.\n",
+    "data": {
+     "combos": [
+      {
+       "archetype_id": "hbg_sticky",
+       "letter": "A",
+       "label_es": "Explosivos",
+       "mods": [
+        {
+         "mod_id": "recoil",
+         "count": 1
+        },
+        {
+         "mod_id": "reload",
+         "count": 1
+        },
+        {
+         "mod_id": "shield",
+         "count": 3
+        }
+       ],
+       "total": 5
+      },
+      {
+       "archetype_id": "hbg_pierce",
+       "letter": "B",
+       "label_es": "Perforante",
+       "mods": [
+        {
+         "mod_id": "power_barrel",
+         "count": 2
+        },
+        {
+         "mod_id": "long_range",
+         "count": 2
+        },
+        {
+         "mod_id": "shield",
+         "count": 1
+        }
+       ],
+       "total": 5
+      },
+      {
+       "archetype_id": "hbg_spread",
+       "letter": "C",
+       "label_es": "Abanico",
+       "mods": [
+        {
+         "mod_id": "close_range",
+         "count": 2
+        },
+        {
+         "mod_id": "shield",
+         "count": 3
+        }
+       ],
+       "total": 5
+      },
+      {
+       "archetype_id": "hbg_elemental",
+       "letter": "D",
+       "label_es": "Elemental",
+       "mods": [
+        {
+         "mod_id": "power_barrel",
+         "count": 2
+        },
+        {
+         "mod_id": "reload",
+         "count": 2
+        },
+        {
+         "mod_id": "shield",
+         "count": 1
+        }
+       ],
+       "total": 5
+      },
+      {
+       "archetype_id": "hbg_normal",
+       "letter": "E",
+       "label_es": "Normal",
+       "mods": [
+        {
+         "mod_id": "recoil",
+         "count": 2
+        },
+        {
+         "mod_id": "long_range",
+         "count": 2
+        },
+        {
+         "mod_id": "shield",
+         "count": 1
+        }
+       ],
+       "total": 5
+      }
+     ]
+    },
+    "video_ids": [
+     "F0V5UkF5svQ",
+     "JAGgKurTUkI",
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 9,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     }
+    ]
+   },
+   {
+    "id": "escudo_movilidad",
+    "tab": "personalizacion",
+    "title_es": "Escudo o movilidad",
+    "body_md_es": "El escudo es seguro, pero lento: te quedas quieto y pierdes tiempo de disparo. La movilidad te deja reposicionarte.\n\n- **Escudo ×3 y Guardia 5**: para monstruos curtidos de ataques en línea o rápidos, y para el arquetipo Abanico.\n- **Sin escudo (o 1 escudo) y Evasión**: para Archicurtidos y Fatalis. Usa Intervalo de evasión (Evade Window) y Distancia de evasión (Evade Extender).\n- Los mods libres de escudo van a Cañón de poder, Largo alcance o Recarga.\n- Con Escudo (Guard Up) puedes bloquear ataques normalmente imbloqueables, pero no los que son imposibles de bloquear.\n",
+    "data": null,
+    "video_ids": [
+     "F0V5UkF5svQ"
+    ],
+    "sort": 10,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     },
+     {
+      "title": "Windows Central - guía Fatalis",
+      "url": "https://www.windowscentral.com/monster-hunter-world-fatalis-ultimate-guide"
+     },
+     {
+      "title": "Fextralife MHW - Guard Up",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+     }
+    ]
+   },
+   {
+    "id": "mejoras",
+    "tab": "personalizacion",
+    "title_es": "Mejoras personalizadas",
+    "body_md_es": "Las ballestas de rareza alta se mejoran con **mejoras personalizadas** (augments). Para la ballesta pesada lo más útil es **Ataque**, que sube todo el daño de la munición, y **Afinidad**.\n\n- Ranuras de mejora por defecto: rareza 10, 11 y 12 tienen 5, 4 y 3. Con mejoras llegan a 10, 8 y 6.\n- No se pueden revertir: piensa antes de gastar.\n- Elemento/estado probablemente no sirve en ballesta pesada, porque el elemento viene de la munición.\n- Las mejoras personalizadas «de aspecto» solo están en armas con base Acero, Hueso, Kulve Taroth o Kjárr.\n",
+    "data": {
+     "augments": [
+      {
+       "id": "slots",
+       "name_es": "Ranuras de personalización extra",
+       "name_en": "Extra Augmentation Slots",
+       "effect_es": "Rareza 10 / 11 / 12: 5 / 4 / 3 ranuras de personalización por defecto; con mejoras se llega a 10 / 8 / 6. No se pueden revertir."
+      },
+      {
+       "id": "attack",
+       "name_es": "Aumento de ataque",
+       "name_en": "Attack Increase",
+       "effect_es": "+5 de ataque bruto por aplicación. Recomendado en ballesta pesada: sube todo el daño de munición."
+      },
+      {
+       "id": "affinity",
+       "name_es": "Aumento de afinidad",
+       "name_en": "Affinity Increase",
+       "effect_es": "+10% la primera vez y +5% en las siguientes. Útil con Debilidad y Elemento crítico."
+      },
+      {
+       "id": "defense_health_deco",
+       "name_es": "Defensa / Regeneración de salud / Ranura de joya",
+       "name_en": "Defense Increase / Health Regen / Decoration Slot",
+       "effect_es": "Defensa +10 con un efecto de reducción de daño; regeneración de salud proporcional al daño que infliges; y una ranura de joya adicional."
+      },
+      {
+       "id": "element_status",
+       "name_es": "Aumento de elemento/estado",
+       "name_en": "Element/Status Effect Up",
+       "effect_es": "+30 de elemento/estado base por aplicación. En ballestas pesadas el elemento viene de la munición, no de la ballesta; probablemente sin utilidad (needs_review)."
+      },
+      {
+       "id": "custom_upgrades",
+       "name_es": "Mejoras personalizadas",
+       "name_en": "Custom Upgrades",
+       "effect_es": "Pequeño bonus de estadísticas y cambio de aspecto. Solo en armas con base Acero, Hueso, Kulve Taroth o Kjárr (no únicas)."
+      },
+      {
+       "id": "safi_awakening",
+       "name_es": "Despertar de Safi'jiiva",
+       "name_en": "Safi'jiiva Awakening",
+       "effect_es": "Las ballestas de Safi se despiertan en la herrería con materiales del asedio. Las ballestas pesadas pueden usar habilidades despertadas relacionadas con munición (Supresor de retroceso, Supresor de desvío, Asistencia de recarga). Solo un despertar de nivel VI a la vez. Datos de Game8/GameWith; no verificados en página completa (needs_review)."
+      }
+     ]
+    },
+    "video_ids": [
+     "F0V5UkF5svQ"
+    ],
+    "sort": 11,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Fextralife MHW - Augmentations and Upgrades",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+     },
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=F0V5UkF5svQ"
+     }
+    ]
+   },
+   {
+    "id": "despertar_safi",
+    "tab": "personalizacion",
+    "title_es": "Despertar de Safi'jiiva",
+    "body_md_es": "Las ballestas de Safi'jiiva se **despiertan** en la herrería con materiales del asedio. En ballesta pesada las habilidades despertadas útiles son las de munición: Supresor de retroceso, Supresor de desvío y Asistencia de recarga, además de **Capacidad de Normal, Perforante, Abanico o Elemental (I a III)**, que agrandan el cargador. No existe una Capacidad de Explosivo.\n- Las builds de endgame de Perforante y Abanico de Chancla de Fresa piden Aumento de ataque V ×2, una Mejora de ranuras, Supresor de retroceso y la Capacidad del tipo de munición.\n\n- Solo puedes tener un despertar de nivel VI a la vez.\n- Los datos salen de Game8 y GameWith. Los nombres en español de estas habilidades no están en el catálogo: compruébalos en el juego.\n",
+    "data": null,
+    "video_ids": [
+     "ZJUWbVLNR9A"
+    ],
+    "sort": 12,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Game8 MHW - Safi'jiiva awakened abilities",
+      "url": "https://game8.co/games/Monster-Hunter-World/archives/297487"
+     },
+     {
+      "title": "GameWith MHW - Safi'jiiva awakened",
+      "url": "https://gamewith.net/monsterhunterworld-iceborne/article/show/14528"
+     },
+     {
+      "title": "Game8 MHW - Safi'jiiva Heavy Bowguns (habilidades despertadas)",
+      "url": "https://game8.co/games/Monster-Hunter-World/archives/297487"
+     },
+     {
+      "title": "Chancla de Fresa: TOP 3 Ballestas Pesadas que DESTRUYEN TODO en Iceborne",
+      "url": "https://www.youtube.com/watch?v=ZJUWbVLNR9A"
+     }
+    ]
+   },
+   {
+    "id": "tabla_municion",
+    "tab": "ballestas",
+    "title_es": "Cómo leer la tabla de munición",
+    "body_md_es": "La tabla de cada ballesta tiene una fila por tipo de munición y estas columnas:\n\n| Columna | Qué significa |\n|---|---|\n| **Cargador** | Disparos antes de recargar. Munición plus lo amplía. |\n| **Disparo rápido** | La munición se puede disparar en ráfaga seguida. Con retroceso bajo rinde más. |\n| **Retroceso** | Cuánto te frena cada disparo. Un número mayor es más retroceso; el mod Supresor de retroceso lo baja. |\n| **Recarga** | Velocidad de recarga, de muy lenta a normal. |\n| **Desvío** | Dispersión de los disparos. Si es 0, la ballesta dispara recto y el mod de desvío no sirve. |\n\nSolo aparecen los tipos de munición que la ballesta puede usar (cargador mayor que 0). Si una munición no sale en la tabla, esa ballesta no la tiene.\n",
+    "data": null,
+    "video_ids": [
+     "JAGgKurTUkI"
+    ],
+    "sort": 13,
+    "needs_review": true,
+    "sources": [
+     {
+      "title": "Investigación del usuario (vídeos citados)",
+      "url": "https://www.youtube.com/watch?v=JAGgKurTUkI"
+     },
+     {
+      "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+      "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   {
+    "name": "DaRK FaLGu",
+    "role_es": "Guía de manejo de la ballesta pesada en Iceborne: mods (retroceso, recarga, desvío, quemarropa, largo alcance, escudo, mira especial, cañón potente y largo) y los estilos explosivo, abanico y perforante.",
+    "video_ids": [
+     "F0V5UkF5svQ"
+    ]
+   },
+   {
+    "name": "Franky Quests",
+    "role_es": "Fundamentos de la ballesta pesada en Monster Hunter World: controles, recarga del cargador, cambio rápido de munición, disparo especial de wyvern y munición de estado y apoyo.",
+    "video_ids": [
+     "OKFPW3OgAiI"
+    ]
+   },
+   {
+    "name": "Dem",
+    "role_es": "Builds de rango maestro sin piezas de endgame: Esencia de Zorah Magdaros para explosivos, sets versátiles y variantes elementales con Elemento crítico sin Kjárr.",
+    "video_ids": [
+     "38QwGFRDS44",
+     "_AD9WTGEXJE"
+    ]
+   },
+   {
+    "name": "Akrem",
+    "role_es": "Guía y tutorial: mecánica de cargadores, Munición plus, Bonus tiro especial, Artillería, Balística, Guardia mejorada, menú radial y Bombardero Felyne.",
+    "video_ids": [
+     "JAGgKurTUkI"
+    ]
+   },
+   {
+    "name": "Chancla de Fresa",
+    "role_es": "Builds de endgame de Perforante, Abanico y Explosivo con las ballestas de Safi'jiiva y el set de Rajang Rabioso.",
+    "video_ids": [
+     "ZJUWbVLNR9A"
+    ]
+   }
+  ]
+ }
+}

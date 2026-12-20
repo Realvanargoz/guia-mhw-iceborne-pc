@@ -110,3 +110,39 @@ export async function canteen({ page, render, UI, A }) {
   upd();tl.to(P,{t:1,duration:2.4,ease:'none',onUpdate:upd},0);`;
   save(render('steam', page(160, 220, sbody, '', sjs, 2.4), 'webm', 24, ['--crf', '46']), 'vapor.webm', 32);   // not 'steam': scripts/check_package.py forbids *steam* in the package
 }
+
+/* ---- heavy bowgun guide: muzzle-flash (96x96, 0.8 s, once) and build-seal (128x128, 1.2 s, holds) ---- */
+export async function hbg({ page, render, UI, A }) {
+  const save = (out, name, kb) => {
+    const dest = path.join(UI, 'anim', name);
+    fs.copyFileSync(out, dest);
+    if (fs.statSync(dest).size > kb * 1024) console.warn('WARNING: ' + name + ' over budget');
+  };
+  /* muzzle-flash: barrel tip kicks back, small gold/orange flash, last frame transparent */
+  const fcss = `#g{position:absolute;left:6px;top:40px;width:44px;height:16px;border-radius:2px 0 0 2px;background:linear-gradient(#f0d98a,#b08a38 55%,#6e430c);box-shadow:0 0 0 1.5px #3b2717}
+  #g::before{content:"";position:absolute;left:-3px;top:-2px;width:5px;height:20px;background:#d8b25a;border-radius:2px;box-shadow:0 0 0 1.5px #3b2717}
+  #f{position:absolute;left:48px;top:48px;width:0;height:0}#f svg{position:absolute;left:-40px;top:-40px;width:80px;height:80px;overflow:visible;transform-origin:40px 40px;opacity:0}`;
+  const fsv = (id, p, fill, op = 1) => `<svg id="${id}" viewBox="-40 -40 80 80"><polygon points="${p}" fill="${fill}" fill-opacity="${op}"/></svg>`;
+  const pts = (R, r, n) => Array.from({ length: n * 2 }, (_, i) => { const a = (Math.PI * i) / n - Math.PI / 2, q = i % 2 ? r : R; return (Math.cos(a) * q).toFixed(1) + ',' + (Math.sin(a) * q).toFixed(1); }).join(' ');
+  const fbody = `<div id="g"></div><div id="f">${fsv('f1', pts(38, 12, 7), '#f29500', .9)}${fsv('f2', pts(26, 9, 6), '#f0d98a')}${fsv('f3', pts(12, 6, 5), '#fffbe0')}</div>`;
+  const fjs = `gsap.set(['#f1','#f2','#f3'],{scale:.2,opacity:0});
+  tl.to('#g',{x:-7,duration:.07,ease:'power2.out'},.08).to('#g',{x:0,duration:.4,ease:'power2.out'},.15);
+  tl.to('#f1',{scale:1,opacity:1,rotation:20,duration:.1,ease:'power3.out'},.08).to('#f1',{scale:1.15,opacity:0,rotation:40,duration:.3,ease:'power1.in'},.18);
+  tl.to('#f2',{scale:1,opacity:1,rotation:-15,duration:.08,ease:'power3.out'},.08).to('#f2',{scale:1.1,opacity:0,duration:.22,ease:'power1.in'},.16);
+  tl.to('#f3',{scale:1,opacity:1,duration:.06,ease:'power3.out'},.08).to('#f3',{scale:.4,opacity:0,duration:.15,ease:'power1.in'},.14);
+  tl.to('#g',{opacity:0,duration:.18,ease:'none'},.6);`;
+  save(render('hbg-muzzle-flash', page(96, 96, fbody, fcss, fjs, .8), 'webm', 30, ['--crf', '38']), 'muzzle-flash.webm', 30);
+
+  /* build-seal: skill-seal approach, bowgun-crosshair emblem; plays once, last frame holds */
+  const kcss = `#s{position:absolute;left:4px;top:4px;width:120px;height:120px;transform-origin:50% 55%}#s svg{display:block}
+  #sh{position:absolute;left:12px;top:12px;width:96px;height:96px;border-radius:50%;overflow:hidden}
+  #sh i{position:absolute;top:-30px;left:-60px;width:26px;height:160px;background:linear-gradient(90deg,transparent,rgba(255,250,220,.85),transparent);transform:rotate(25deg)}
+  #ring{position:absolute;left:10px;top:10px;width:108px;height:108px;border-radius:50%;border:3px solid #f0cf7e;opacity:0}`;
+  const kbody = `<div id="ring"></div><div id="s">${A.skillSealSvg(A.hbgSealEmblem)}<div id="sh"><i id="b"></i></div></div>`;
+  const kjs = `gsap.set('#s',{opacity:0,scale:1.8});
+  tl.to('#s',{opacity:1,scale:.9,duration:.22,ease:'power3.in'},.02).to('#s',{scale:1.04,duration:.12,ease:'sine.out'}).to('#s',{scale:1,duration:.12,ease:'sine.inOut'});
+  tl.fromTo('#ring',{scale:.8,opacity:.9},{scale:1.18,opacity:0,duration:.42,ease:'power2.out',immediateRender:false},.24);
+  tl.fromTo('#b',{x:0},{x:200,duration:.5,ease:'power1.inOut'},.62);
+  tl.set({}, {}, 1.2);`;
+  save(render('hbg-build-seal', page(128, 128, kbody, kcss, kjs, 1.2), 'webm', 30, ['--crf', '40']), 'build-seal.webm', 30);
+}

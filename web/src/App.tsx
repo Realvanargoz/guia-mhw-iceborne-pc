@@ -36,6 +36,7 @@ const QuestPage = lazy(() => import("./pages/Quests").then((m) => ({ default: m.
 const GuideList = lazy(() => import("./pages/Guides").then((m) => ({ default: m.GuideList })));
 const GuidePage = lazy(() => import("./pages/Guides").then((m) => ({ default: m.GuidePage })));
 const CanteenPage = lazy(() => import("./pages/canteen/CanteenPage"));
+const HbgPage = lazy(() => import("./pages/hbg/HbgPage"));
 const MelderPage = lazy(() => import("./pages/Melder"));
 const CalendarPage = lazy(() => import("./pages/Calendar"));
 const Bestiary = lazy(() => import("./pages/Bestiary"));
@@ -44,7 +45,7 @@ const Builder = lazy(() => import("./pages/builder/index"));
 const DesignSystem = lazy(() => import("./pages/DesignSystem"));
 
 /** Páginas que usan el ancho --page-max-wide (clase .main--wide). */
-const WIDE = ["/bestiario", "/constructor", "/calendario", "/estadisticas", "/cantina"];
+const WIDE = ["/bestiario", "/constructor", "/calendario", "/estadisticas", "/cantina", "/ballesta-pesada"];
 
 const svgProps = {
   viewBox: "0 0 24 24",
@@ -273,6 +274,7 @@ export default function App() {
                     <Route path="/calendario" element={page("Calendario", <CalendarPage />)} />
                     <Route path="/diseno" element={<DesignSystem />} />
                     <Route path="/cantina" element={page("Cantina", <CanteenPage />)} />
+                    <Route path="/ballesta-pesada" element={page("Ballesta pesada", <HbgPage />)} />
                     <Route path="/fusionador" element={page("Maxifusionador", <MelderPage />)} />
                     <Route path="/guias" element={page("Guías", <GuideList />)} />
                     <Route path="/acerca" element={<About />} />

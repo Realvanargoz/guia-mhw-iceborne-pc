@@ -306,6 +306,37 @@ def load_weapons(c: Ctx) -> None:
                 if iid:
                     recipes.append((wid, r["type"], iid, to_int(r[f"item{i}_qty"])))
     c.insert("weapon_recipes", ["weapon_id", "type", "item_id", "quantity"], recipes)
+    load_weapon_ammo(c, base, ids)
+
+
+# Bowgun ammo: weapon_ammo.csv has one row per ammo_config ("key"); every light/heavy bowgun joins to its row.
+# Columns are <ammo>_clip / _rapid / _recoil / _reload; some ammo types have no _rapid or _recoil column.
+AMMO_TYPES = ("light-bowgun", "heavy-bowgun")
+
+
+def load_weapon_ammo(c: Ctx, base: list[dict], ids: dict) -> None:
+    ammo_rows = {key(r["key"]): r for r in read_csv("weapons/weapon_ammo.csv")}
+    rows = []
+    for r in base:
+        if r["weapon_type"] not in AMMO_TYPES or not r["ammo_config"]:
+            continue
+        wid = ids[(key(r["name_en"]), r["weapon_type"])]
+        a = ammo_rows.get(key(r["ammo_config"]))
+        if a is None:
+            c.misses.add("weapon_ammo", r["ammo_config"], f"ammo of {r['name_en']}")
+            continue
+        ammo = {}
+        prefixes = [col[:-len("_clip")] for col in a if col.endswith("_clip")]
+        for p in prefixes:
+            clip = to_int(a.get(f"{p}_clip"))
+            if not clip or clip <= 0:
+                continue
+            ammo[p] = {"clip": clip,
+                       "rapid": (a.get(f"{p}_rapid") or "").strip().upper() == "TRUE",
+                       "recoil": to_int(a.get(f"{p}_recoil")),
+                       "reload": a.get(f"{p}_reload") or None}
+        rows.append((wid, r["ammo_config"], a.get("deviation") or None, a.get("special") or None, J(ammo)))
+    c.insert("weapon_ammo", ["weapon_id", "ammo_config", "deviation", "special", "ammo"], rows)
 
 
 def load_decorations_charms(c: Ctx) -> None:

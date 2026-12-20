@@ -14,8 +14,9 @@ import { GoalBuild } from "../components/GoalBuild";
 import { Rules } from "../components/Rules";
 import { usePageTitle } from "../usePageTitle";
 
-const KIND_ORDER = ["cooking", "gathering", "loot"];
+const KIND_ORDER = ["weapon", "cooking", "gathering", "loot"];
 const KIND_LINK: Record<string, { to: string; label: string }[]> = {
+  weapon: [{ to: "/ballesta-pesada", label: "Abrir la guía interactiva de Ballesta pesada" }],
   cooking: [{ to: "/cantina", label: "Abrir la Cantina y su constructor de comida" }],
   gathering: [
     { to: "/cantina?tab=recoleccion", label: "Equipo y reglas de recolección" },
@@ -107,7 +108,7 @@ function sanitizeGuide(html: string): string {
           node.setAttribute("href", href);
           node.setAttribute("target", "_blank");
           node.setAttribute("rel", "noopener noreferrer");
-        } else if (!node.getAttribute("href")?.startsWith("/")) node.removeAttribute("href");
+        } else if (!/^\/(?![\/\\])/.test(node.getAttribute("href") ?? "")) node.removeAttribute("href");
       }
     });
   }
@@ -147,6 +148,13 @@ export function GuidePage() {
         </Section>
       )}
       {html && <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />}
+      {g.kind === "weapon" && (
+        <p>
+          <Link className="bg-btn" to="/ballesta-pesada">
+            Abrir la guía interactiva
+          </Link>
+        </p>
+      )}
       {g.kind === "cooking" && (
         <p>
           <Link className="bg-btn" to="/cantina">
@@ -174,7 +182,7 @@ export function GuidePage() {
           <ul className="inline-list">
             {g.related.map((r: any, i: number) => (
               <li key={i}>
-                {r.type === "guide" ? <Link to={`/guias/${r.name_en}`}>{r.name_es || r.name_en}</Link> : r.id ? <ELink type={r.type} id={r.id} en={r.name_en} /> : <span>{r.name_en}</span>}
+                {r.type === "guide" ? <Link to={`/guias/${r.name_en}`}>{r.name_es || r.name_en}</Link> : r.id ? <ELink type={r.type} id={r.id} es={r.name_es} en={r.name_en} /> : <span>{r.name_en}</span>}
                 {r.note_es && <span className="muted small"> · {r.note_es}</span>}
               </li>
             ))}

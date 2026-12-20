@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "../youtube.css";
 
 export type VideoInfo = {
   youtube_id: string;

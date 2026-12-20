@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "research seed: heavy_bowgun",
+  "type": "object",
+  "required": ["topic", "entries"],
+  "properties": {
+    "topic": {"const": "heavy_bowgun"},
+    "retrieved_at": {"type": "string"},
+    "notes": {"type": "string"},
+    "entries": {
+      "type": "object",
+      "required": ["archetypes", "monsters", "mods", "sections", "credits"],
+      "additionalProperties": false,
+      "properties": {
+        "archetypes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "letter", "label_es", "ammo_keys", "armor_pre", "armor_end", "set_bonus_en",
+                         "skills", "mods", "guns", "notes_es", "video_ids", "needs_review", "sources"],
+            "properties": {
+              "id": {"enum": ["hbg_sticky", "hbg_pierce", "hbg_spread", "hbg_elemental", "hbg_normal"]},
+              "letter": {"enum": ["A", "B", "C", "D", "E"]},
+              "label_es": {"type": "string", "minLength": 1},
+              "style_es": {"type": "string"},
+              "ammo_keys": {"type": "array", "items": {"$ref": "#/$defs/ammo_key"}, "minItems": 1},
+              "armor_pre": {"$ref": "#/$defs/armor_list"},
+              "armor_end": {"$ref": "#/$defs/armor_list"},
+              "set_bonus_en": {"type": ["string", "null"]},
+              "skills": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["name_en", "level", "tier"],
+                  "properties": {
+                    "name_en": {"type": "string", "minLength": 1},
+                    "level": {"type": "integer", "minimum": 1},
+                    "tier": {"type": "integer", "minimum": 1, "maximum": 3},
+                    "why_es": {"type": "string"}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "mods": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["mod_id", "count"],
+                  "properties": {
+                    "mod_id": {"$ref": "#/$defs/mod_id"},
+                    "count": {"type": "integer", "minimum": 1},
+                    "why_es": {"type": "string"}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "guns": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["name_en", "tier"],
+                  "properties": {
+                    "name_en": {"type": "string", "minLength": 1},
+                    "tier": {"enum": ["pre", "end"]},
+                    "why_es": {"type": "string"}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "notes_es": {
+                "oneOf": [
+                  {"type": "array", "items": {"type": "string"}},
+                  {"type": "string"}
+                ]
+              },
+              "video_ids": {"type": "array", "items": {"type": "string"}},
+              "variants": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id", "label_es", "author", "video_id", "gun_en", "mods", "needs_review", "sources"],
+                  "properties": {
+                    "id": {"type": "string", "minLength": 1},
+                    "label_es": {"type": "string", "minLength": 1},
+                    "author": {"type": "string", "minLength": 1},
+                    "video_id": {"type": "string", "minLength": 1},
+                    "gun_en": {"type": "string", "minLength": 1},
+                    "awakenings_es": {"type": "array", "items": {"type": "string"}},
+                    "mods": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": ["mod_id", "count"],
+                        "properties": {
+                          "mod_id": {"$ref": "#/$defs/mod_id"},
+                          "count": {"type": "integer", "minimum": 1},
+                          "why_es": {"type": "string"}
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "armor_es": {"type": "string"},
+                    "set_bonuses_en": {"type": "array", "items": {"type": "string", "minLength": 1}},
+                    "skills": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": ["name_en"],
+                        "properties": {
+                          "name_en": {"type": "string", "minLength": 1},
+                          "level": {"type": "integer", "minimum": 1},
+                          "why_es": {"type": "string"}
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "tips_es": {"type": "array", "items": {"type": "string"}},
+                    "target_es": {"type": ["string", "null"]},
+                    "needs_review": {"type": "boolean"},
+                    "sources": {"$ref": "#/$defs/sources"}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "needs_review": {"type": "boolean"},
+              "sources": {"$ref": "#/$defs/sources"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "monsters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name_en", "sort", "stage", "primary", "secondary", "options", "needs_review", "sources"],
+            "properties": {
+              "name_en": {"type": "string", "minLength": 1},
+              "sort": {"type": "integer", "minimum": 1},
+              "stage": {"enum": ["base", "iceborne"]},
+              "primary": {"enum": ["hbg_sticky", "hbg_pierce", "hbg_spread", "hbg_elemental", "hbg_normal"]},
+              "secondary": {
+                "enum": ["hbg_sticky", "hbg_pierce", "hbg_spread", "hbg_elemental", "hbg_normal", null]
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["ammo", "target_es", "gun_pre_en", "gun_end_en"],
+                  "properties": {
+                    "ammo": {"$ref": "#/$defs/ammo_key"},
+                    "target_es": {"type": "string"},
+                    "gun_pre_en": {"type": ["string", "null"]},
+                    "gun_end_en": {"type": ["string", "null"]}
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "tempered_es": {"type": ["string", "null"]},
+              "changes_es": {"type": ["string", "null"]},
+              "needs_review": {"type": "boolean"},
+              "sources": {"$ref": "#/$defs/sources"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "mods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name_es", "name_en", "effect_es", "limit_es", "notes_es", "needs_review", "sources"],
+            "properties": {
+              "id": {"$ref": "#/$defs/mod_id"},
+              "name_es": {"type": "string", "minLength": 1},
+              "name_en": {"type": "string", "minLength": 1},
+              "effect_es": {"type": "string"},
+              "limit_es": {"type": "string"},
+              "notes_es": {"type": "string"},
+              "needs_review": {"type": "boolean"},
+              "sources": {"$ref": "#/$defs/sources"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "tab", "title_es", "body_md_es", "data", "video_ids", "sort", "needs_review", "sources"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+              "tab": {"enum": ["manejo", "personalizacion", "ballestas"]},
+              "title_es": {"type": "string", "minLength": 1},
+              "body_md_es": {"type": "string"},
+              "data": {"type": ["object", "null"]},
+              "video_ids": {"type": "array", "items": {"type": "string"}},
+              "sort": {"type": "integer", "minimum": 1},
+              "needs_review": {"type": "boolean"},
+              "sources": {"$ref": "#/$defs/sources"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "credits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "role_es", "video_ids"],
+            "properties": {
+              "name": {"type": "string", "minLength": 1},
+              "role_es": {"type": "string"},
+              "video_ids": {"type": "array", "items": {"type": "string"}}
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ammo_key": {
+      "enum": [
+        "normal1", "normal2", "normal3",
+        "pierce1", "pierce2", "pierce3",
+        "spread1", "spread2", "spread3",
+        "sticky1", "sticky2", "sticky3",
+        "cluster1", "cluster2", "cluster3",
+        "recover1", "recover2",
+        "poison1", "poison2",
+        "paralysis1", "paralysis2",
+        "sleep1", "sleep2",
+        "exhaust1", "exhaust2",
+        "flaming", "water", "freeze", "thunder", "dragon", "slicing", "wyvern", "demon", "armor", "tranq"
+      ]
+    },
+    "mod_id": {
+      "enum": ["recoil", "reload", "deviation", "close_range", "long_range", "shield", "long_barrel",
+               "power_barrel", "special", "scope"]
+    },
+    "armor_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name_en", "note_es"],
+        "properties": {
+          "name_en": {"type": "string", "minLength": 1},
+          "note_es": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": {"type": "string"},
+          "url": {"type": "string", "pattern": "^https?://"}
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

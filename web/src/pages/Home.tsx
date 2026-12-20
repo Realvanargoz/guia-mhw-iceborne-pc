@@ -21,6 +21,7 @@ const TILES: [string, string, string, string][] = [
   ["/mapas", "Mapas", "locations", "Áreas, campamentos, recolección y monstruos por zona."],
   ["/misiones", "Misiones", "quests", "Misiones con objetivos y recompensas."],
   ["/guias", "Guías", "guides", "Progresión, desbloqueos y rutas de farmeo."],
+  ["/ballesta-pesada", "Ballesta pesada", "hbg", "Guía interactiva: munición, arquetipos y build por monstruo."],
   ["/calendario", "Calendario", "festivals", "Festivales, asedios y recordatorios con fechas."],
 ];
 

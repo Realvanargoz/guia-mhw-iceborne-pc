@@ -259,6 +259,18 @@ CREATE TABLE weapon_recipes (
 );
 CREATE INDEX idx_weapon_recipes_item_id ON weapon_recipes (item_id);
 
+-- Bowgun ammo (light + heavy). One row per bowgun weapon, joined from weapon_base.ammo_config -> weapon_ammo.key.
+-- ammo = JSON {"<ammo key>": {"clip": int, "rapid": bool, "recoil": int|null, "reload": str|null}}, clip > 0 only.
+-- Ammo keys: normal1..3, pierce1..3, spread1..3, sticky1..3, cluster1..3, recover1..2, poison1..2, paralysis1..2,
+-- sleep1..2, exhaust1..2, flaming, water, freeze, thunder, dragon, slicing, wyvern, demon, armor, tranq.
+CREATE TABLE weapon_ammo (
+  weapon_id    INTEGER PRIMARY KEY REFERENCES weapons(id),
+  ammo_config  TEXT NOT NULL,
+  deviation    TEXT,
+  special      TEXT,
+  ammo         JSON NOT NULL DEFAULT '{}'
+);
+
 -- ------------------------------------------------------ decorations / charms
 CREATE TABLE decorations (
   id       INTEGER PRIMARY KEY,
@@ -523,6 +535,73 @@ CREATE TABLE canteen_recipes (
   sources           JSON NOT NULL DEFAULT '[]',
   needs_review      BOOLEAN NOT NULL DEFAULT 0,
   review_notes      JSON NOT NULL DEFAULT '[]'
+);
+
+-- ------------------------------------------------------ heavy bowgun guide
+-- Seed: research/heavy_bowgun/hbg_guide.json (topic heavy_bowgun). Lists in the seed become JSON columns; name_en
+-- references are resolved to ids at load time (armor/armor_set, skill, weapon, monster, armor_set_bonus).
+CREATE TABLE hbg_archetypes (
+  id            TEXT PRIMARY KEY,      -- hbg_sticky | hbg_pierce | hbg_spread | hbg_elemental | hbg_normal
+  letter        TEXT NOT NULL,         -- A..E
+  label_es      TEXT NOT NULL,
+  style_es      TEXT,
+  ammo_keys     JSON NOT NULL DEFAULT '[]',   -- keys of weapon_ammo.ammo
+  armor_pre     JSON NOT NULL DEFAULT '[]',   -- [{armor_id, set_id, name_en, name_es, note_es}]
+  armor_end     JSON NOT NULL DEFAULT '[]',   -- same shape
+  set_bonus_id  INTEGER REFERENCES armor_set_bonuses(id),
+  skills        JSON NOT NULL DEFAULT '[]',   -- [{skill_id, name_en, name_es, level, tier, why_es}]
+  mods          JSON NOT NULL DEFAULT '[]',   -- [{mod_id, count, why_es}]
+  guns          JSON NOT NULL DEFAULT '[]',   -- [{weapon_id, name_en, name_es, rarity, tier, why_es}]
+  notes_es      JSON NOT NULL DEFAULT '[]',
+  video_ids     JSON NOT NULL DEFAULT '[]',
+  variants      JSON NOT NULL DEFAULT '[]',   -- [{id, label_es, author, video_id, gun, awakenings_es, mods, armor_es, set_bonuses, skills, tips_es, target_es, needs_review, sources}]
+  needs_review  BOOLEAN NOT NULL DEFAULT 0,
+  sources       JSON NOT NULL DEFAULT '[]',
+  sort_order    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_monsters (
+  monster_id    INTEGER PRIMARY KEY REFERENCES monsters(id),
+  sort_order    INTEGER NOT NULL DEFAULT 0,
+  stage         TEXT NOT NULL,         -- base | iceborne
+  primary_arch  TEXT NOT NULL,         -- hbg_archetypes.id (not a FK: a bad seed value must not abort the load)
+  secondary_arch TEXT,
+  options       JSON NOT NULL DEFAULT '[]',   -- [{ammo, target_es, gun_pre: {weapon_id, name_en, name_es}|null, gun_end: ...|null}]
+  tempered_es   TEXT,
+  changes_es    TEXT,
+  needs_review  BOOLEAN NOT NULL DEFAULT 0,
+  sources       JSON NOT NULL DEFAULT '[]'
+);
+
+CREATE TABLE hbg_mods (
+  id            TEXT PRIMARY KEY,
+  name_es       TEXT NOT NULL,
+  name_en       TEXT,
+  effect_es     TEXT,
+  limit_es      TEXT,
+  notes_es      TEXT,
+  needs_review  BOOLEAN NOT NULL DEFAULT 0,
+  sources       JSON NOT NULL DEFAULT '[]',
+  sort_order    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_sections (
+  id            TEXT PRIMARY KEY,
+  tab           TEXT NOT NULL,         -- manejo | personalizacion | ballestas
+  title_es      TEXT NOT NULL,
+  body_md_es    TEXT,
+  data          JSON,
+  video_ids     JSON NOT NULL DEFAULT '[]',
+  needs_review  BOOLEAN NOT NULL DEFAULT 0,
+  sources       JSON NOT NULL DEFAULT '[]',
+  sort_order    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE hbg_credits (
+  name          TEXT PRIMARY KEY,
+  role_es       TEXT,
+  video_ids     JSON NOT NULL DEFAULT '[]',
+  sort_order    INTEGER NOT NULL DEFAULT 0
 );
 
 -- Loot / gathering rule seeds (research/loot/*.json): one row per entry, free-form data in JSON.

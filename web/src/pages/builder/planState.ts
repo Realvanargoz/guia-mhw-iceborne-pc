@@ -1,4 +1,5 @@
 /* Estado del asistente del constructor (método de Dem): objetivo, habilidades con prioridad, bono de set y modo. */
+import { WEAPON_TYPE } from "../../labels";
 import { Build, CharmInfo, DecoInfo, Defense, LoadoutState, PieceInfo, SLOTS, SlotId, loadoutFromBuild } from "../../build";
 
 export type Rank = "LR" | "HR" | "MR";
@@ -364,7 +365,7 @@ export const hasContent = (s: PlanState) =>
 /* ---------------------------------------------------------------- arranque desde la URL */
 export type Boot = {
   /** monster | goal (enlaces antiguos) | guardado: abre «probar» */
-  kind: "legacy" | "saved" | "none";
+  kind: "legacy" | "saved" | "link" | "none";
   step: StepId | null;
   monster: number | null;
   goal: "recoleccion" | "botin" | null;
@@ -373,6 +374,10 @@ export type Boot = {
   owned: boolean;
   saved: number | null;
   version: number | null;
+  /** enlace profundo ?arma=&arquetipo=&ranuras= (guías de arma): tipo, arquetipo (se valida con las reglas) y ranuras del arma */
+  weapon: string | null;
+  archetype: string | null;
+  slots: number[];
 };
 
 const intParam = (v: string | null) => {
@@ -388,7 +393,18 @@ export function readBoot(sp: URLSearchParams): Boot {
   const monster = intParam(sp.get("monster"));
   const saved = intParam(sp.get("guardado"));
   const paso = sp.get("paso");
-  const kind: Boot["kind"] = saved != null ? "saved" : monster || goal ? "legacy" : "none";
+  const armaRaw = sp.get("arma") ?? "";
+  const weapon = /^[a-z-]{3,30}$/.test(armaRaw) && armaRaw in WEAPON_TYPE ? armaRaw : null;
+  const arqRaw = sp.get("arquetipo") ?? "";
+  const archetype = weapon && /^[a-z_]{1,40}$/.test(arqRaw) ? arqRaw : null;
+  const slots = weapon
+    ? (sp.get("ranuras") ?? "")
+        .split(",")
+        .slice(0, 3)
+        .map((x) => (/^[0-4]$/.test(x) ? Number(x) : 0))
+        .filter((n) => n > 0)
+    : [];
+  const kind: Boot["kind"] = saved != null ? "saved" : weapon ? "link" : monster || goal ? "legacy" : "none";
   return {
     kind,
     step: isStep(paso) ? paso : null,
@@ -399,11 +415,14 @@ export function readBoot(sp: URLSearchParams): Boot {
     owned: sp.get("owned") === "1",
     saved,
     version: intParam(sp.get("v")),
+    weapon,
+    archetype,
+    slots,
   };
 }
 
 /** Paso efectivo para una URL: ?paso= válido, o «probar» si llega un enlace antiguo / guardado. */
 export const stepFromParams = (sp: URLSearchParams): StepId => {
   const b = readBoot(sp);
-  return b.step ?? (b.kind !== "none" ? "probar" : "objetivo");
+  return b.step ?? (b.kind === "legacy" || b.kind === "saved" ? "probar" : "objetivo");
 };

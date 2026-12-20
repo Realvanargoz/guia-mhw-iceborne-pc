@@ -44,7 +44,8 @@
               "event",
               "cooking",
               "gathering",
-              "loot"
+              "loot",
+              "weapon"
             ]
           },
           "title_es": {

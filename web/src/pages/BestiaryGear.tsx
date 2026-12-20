@@ -7,7 +7,106 @@ import { DecoChip, DefenseBox, OwnedBadge, Resistances, SkillList, SlotRow } fro
 import { EntityIcon, Icon } from "../components/Icon";
 import { ErrorBox, OrnateHeader, useRovingKeys } from "../components/ui";
 import { Build, MonsterBuilds, SLOTS, SLOT_ES, loadOwned, loadoutFromBuild, monsterBuildsPath } from "../build";
-import { RANK_LABEL } from "../labels";
+import { AMMO_LABEL, RANK_LABEL, ammoGlyph } from "../labels";
+import { ARCH_GLYPH, Glyph, archColor } from "./hbg/glyph";
+import { constructorLink } from "./hbg/constructorLink";
+import "../hbg.css";
+
+type HbgRef = { weapon_id: number; name_es: string | null; name_en: string; rarity?: number; ammo?: { clip: number; rapid: boolean } | null };
+type HbgArch = { id: string; letter: string; label_es: string };
+type HbgMon = {
+  monster_id: number;
+  primary: HbgArch;
+  secondary: HbgArch | null;
+  options: { ammo: string; ammo_label_es: string; target_es: string | null; gun_pre: HbgRef | null; gun_end: HbgRef | null }[];
+  tempered_es: string | null;
+  changes_es: string | null;
+  needs_review: boolean;
+};
+
+/** Bloque «Ballesta pesada» del monstruo: arquetipo, munición y enlaces a la guía y al Constructor (nada si no hay datos). */
+function HbgBlock({ monsterId }: { monsterId: number }) {
+  const { data } = useApi<HbgMon>(`/heavy-bowgun/monster/${monsterId}`);
+  if (!data) return null;
+  const arch = (a: HbgArch) => (
+    <span className="hbgb__emb" key={a.id} style={archColor(a.id)}>
+      <span className="hbgb__disc">
+        <Glyph name={ARCH_GLYPH[a.id] ?? "arch-normal"} size={24} />
+      </span>
+      <b className="hbgb__l" aria-hidden>
+        {a.letter}
+      </b>
+      <span className="hbgb__t">
+        <span className="sr-only">Arquetipo {a.letter}: </span>
+        {a.label_es}
+      </span>
+    </span>
+  );
+  const gun = (g: HbgRef | null, tag: string) =>
+    g ? (
+      <span className="hbgb__gun">
+        <Icon kind="equip" type="heavy-bowgun" rarity={g.rarity ?? 12} size="sm" />
+        <span>
+          <small>{tag}</small> <Link to={`/armas/${g.weapon_id}`}>{g.name_es || g.name_en}</Link>
+          {g.ammo && (
+            <>
+              {" "}
+              <span className="hbg-b" title="Tamaño del cargador">
+                Cargador {g.ammo.clip}
+                {g.ammo.rapid ? " »" : ""}
+              </span>
+            </>
+          )}
+        </span>
+      </span>
+    ) : null;
+  const archId = data.primary.id;
+  return (
+    <section className="hbgb" style={archColor(archId)} aria-label="Ballesta pesada">
+      <OrnateHeader as="h3" className="ohead--sm">
+        Ballesta pesada
+      </OrnateHeader>
+      <div className="hbgb__arch">
+        {arch(data.primary)}
+        {data.secondary && arch(data.secondary)}
+        {data.needs_review && <span className="badge badge--warn">Revisar</span>}
+      </div>
+      {data.options.length > 0 && (
+        <ul className="hbgb__opts">
+          {data.options.map((o, i) => (
+            <li key={i} className="hbgb__opt">
+              <span className="hbgb__ammo">
+                <span className="hbg-chip">
+                  <Glyph name={ammoGlyph(o.ammo)} size={18} />
+                  {AMMO_LABEL[o.ammo] ?? o.ammo_label_es}
+                </span>
+                {o.target_es && <small>Apunta a: {o.target_es}</small>}
+              </span>
+              <span className="hbgb__guns">
+                {gun(o.gun_pre, "Antes del endgame:")}
+                {gun(o.gun_end, "Endgame:")}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {data.tempered_es && (
+        <p className="hbgb__temp">
+          <b>Curtidos y archicurtidos</b>
+          {data.tempered_es}
+        </p>
+      )}
+      <div className="bg-actions">
+        <Link className="bg-btn" to={`/ballesta-pesada?tab=monstruos&m=${monsterId}`}>
+          Ver guía de Ballesta pesada
+        </Link>
+        <Link className="bg-btn" to={constructorLink({ arch: archId, monster: monsterId })}>
+          Abrir en el constructor
+        </Link>
+      </div>
+    </section>
+  );
+}
 
 export function Skeleton() {
   return (
@@ -340,6 +439,8 @@ export default function BestiaryGear({ monsterId, monsterName, ranks }: { monste
           </div>
         </>
       )}
+
+      <HbgBlock monsterId={monsterId} />
 
       {data && (
         <div className="bg-foot">

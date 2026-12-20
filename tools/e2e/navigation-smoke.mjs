@@ -10,7 +10,7 @@ const FEST = process.argv.includes("--fest");
 const CHROME = process.env.CHROME ?? "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const SHOTS = process.env.SHOTS ?? path.join(os.tmpdir(), "mhw-e2e-shots");
 fs.mkdirSync(SHOTS, { recursive: true });
-const NAV = ["Monstruos", "Materiales", "Armaduras", "Armas", "Superpuestas", "Logros", "Mapas", "Misiones", "Eventos", "Calendario", "Bestiario", "Guías"];
+const NAV = ["Monstruos", "Materiales", "Armaduras", "Armas", "Superpuestas", "Logros", "Mapas", "Misiones", "Eventos", "Calendario", "Bestiario", "Guías", "Ballesta pesada"];
 const PER_LIST = 2, DEPTH_LINKS = 1;
 
 const browser = await puppeteer.launch({

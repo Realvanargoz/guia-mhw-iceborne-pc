@@ -1,0 +1,944 @@
+{
+ "topic": "heavy_bowgun_corrections",
+ "retrieved_at": "2026-12-20",
+ "mods": [
+  {
+   "id": "recoil_suppressor",
+   "name_en": "Recoil Suppressor",
+   "name_es": "Supresor de retroceso (traducción no oficial)",
+   "effect_es": "Reduce el retroceso al disparar; menos retroceso implica mayor cadencia de fuego, así que sube el daño por segundo. La eficacia depende del tipo de munición.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Pieza clave para munición de disparo rápido (Normal, Perforante, Abanico).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "reload_assist",
+   "name_en": "Reload Assist",
+   "name_es": "Asistencia de recarga (traducción no oficial)",
+   "effect_es": "Acelera la recarga. La eficacia varía según el tipo de munición.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Útil en armas con cargadores pequeños o munición de alta capacidad de uso.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "deviation_suppressor",
+   "name_en": "Deviation Suppressor",
+   "name_es": "Supresor de desvío (traducción no oficial)",
+   "effect_es": "Reduce la dispersión de los disparos. Solo se puede usar si la ballesta tiene desvío.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "No sirve en ballestas sin desvío.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "close_range_up",
+   "name_en": "Close Range Up",
+   "name_es": "Aumento de corto alcance / Quemarropa (traducción no oficial)",
+   "effect_es": "Aumenta el daño a corta distancia.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Es el mod de 'Quemarropa' de las guías en español. Va bien con Abanico.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "long_range_up",
+   "name_en": "Long Range Up",
+   "name_es": "Aumento de largo alcance (traducción no oficial)",
+   "effect_es": "Aumenta el daño a larga distancia.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Se combina con Perforante y Normal a media o larga distancia.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "shield",
+   "name_en": "Shield",
+   "name_es": "Escudo",
+   "effect_es": "Permite bloquear ataques de frente con la ballesta.",
+   "limit": "Se apila. En la comunidad se citan hasta 4 escudos; 3 es lo habitual. Con más escudos se reduce más el daño por bloqueo.",
+   "notes_es": "Guardia mejorada (Guard) reduce retroceso y gasto de aguante; Escudo (Guard Up) permite bloquear ataques normalmente imbloqueables. Fatalis causa mucho daño de chip al bloquear.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    },
+    {
+     "title": "Steam MHW - 4 Shields on HBG (hilo de la comunidad)",
+     "url": "https://steamcommunity.com/app/582010/discussions/0/1744519865920465877"
+    },
+    {
+     "title": "GameWith MHW Iceborne - How to use Heavy Bowgun",
+     "url": "https://gamewith.net/monsterhunterworld-iceborne/article/show/9282"
+    }
+   ]
+  },
+  {
+   "id": "long_barrel",
+   "name_en": "Long Barrel",
+   "name_es": "Cañón largo (traducción no oficial)",
+   "effect_es": "Aumenta el rango crítico y la velocidad del proyectil.",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Lo que las guías llaman 'Largo alcance' en el cañón puede referirse a este mod o a Long Range Up; conviene confirmarlo dentro del juego.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "power_barrel",
+   "name_en": "Power Barrel",
+   "name_es": "Cañón de poder / potente (traducción no oficial)",
+   "effect_es": "Aumenta la frecuencia de impactos de la munición perforante y la acumulación de aturdimiento/agotamiento de la munición Adhesiva (Sticky) y Agotadora (Exhaust).",
+   "limit": "Se apila; tope exacto no verificado (needs_review).",
+   "notes_es": "Encaja con Perforante y con Explosivos (Sticky).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "wyvernheart_mod",
+   "name_en": "Wyvernheart Mod",
+   "name_es": "Mod de Corazón de Wyvern (traducción no oficial)",
+   "effect_es": "Cambia el Wyvernheart de la ballesta por la versión Wyvernheart Tipo 2.",
+   "limit": "Una sola vez (modifica el disparo especial); needs_review.",
+   "notes_es": "Solo tiene sentido en ballestas cuyo disparo especial es Wyvernheart.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "wyvernsnipe_mod",
+   "name_en": "Wyvernsnipe Mod",
+   "name_es": "Mod de Francotirador de Wyvern (traducción no oficial)",
+   "effect_es": "Cambia el Wyvernsnipe de la ballesta por la versión Wyvernsnipe Tipo 2.",
+   "limit": "Una sola vez (modifica el disparo especial); needs_review.",
+   "notes_es": "Solo tiene sentido en ballestas cuyo disparo especial es Wyvernsnipe.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "special_scope",
+   "name_en": "Special Scope",
+   "name_es": "Mira especial (traducción no oficial)",
+   "effect_es": "Permite equipar la mira especial: +30% de daño al acertar a distancia supercrítica.",
+   "limit": "Un solo mod (needs_review).",
+   "notes_es": "Dato de una sola fuente. En la guía del usuario aparece como 'mira especial'.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  }
+ ],
+ "mod_slots_by_rarity": {
+  "R1-R2": 1,
+  "R3-R4": 2,
+  "R5-R8": 3,
+  "R9": 4,
+  "R10-R12": 5,
+  "notes_es": "Los mods son gratuitos, se cambian en la herrería cuando quieras y se pueden apilar. Rareza 9 con 4 mods y rarezas 10-12 con 5 mods coincide con la lista de ballestas pesadas de Iceborne.",
+  "sources": [
+   {
+    "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+    "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+   },
+   {
+    "title": "Fextralife MHW - Iceborne Heavy Bowguns (columna Mods)",
+    "url": "https://monsterhunterworld.wiki.fextralife.com/Iceborne+Heavy+Bowguns"
+   }
+  ]
+ },
+ "skills": [
+  {
+   "name_en": "Artillery",
+   "name_es": "Artillería",
+   "max_level": "3 (5 con Artillería clave)",
+   "user_term_es": "Artillería",
+   "effect_es": "Sube el daño de ataques explosivos, incluida la munición Adhesiva (Sticky), un 10% por nivel (hasta +50% en nivel 5) y reduce el enfriamiento del Fuego de Wyvern. Niveles 4 y 5 requieren Artillería clave.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Artillery",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+    },
+    {
+     "title": "Fextralife MHW - Zorah Magdaros Essence",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+    },
+    {
+     "title": "Fextralife MHW - Artillery Secret",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery+Secret"
+    }
+   ]
+  },
+  {
+   "name_en": "Heavy Artillery",
+   "name_es": "Artillería pesada",
+   "max_level": 2,
+   "user_term_es": "Artillería Pesada",
+   "effect_es": "Sube un 50% / 100% la potencia de ballestas, cañones y dragonator (equipo de asedio), no de la ballesta pesada.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Artillery",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Artillery"
+    }
+   ]
+  },
+  {
+   "name_en": "Free Elem/Ammo Up",
+   "name_es": "Elem. oculto/munición+",
+   "max_level": 3,
+   "user_term_es": "Munición Plus",
+   "effect_es": "Amplía el tamaño del cargador de varios tipos de munición (y desbloquea el elemento oculto en armas cuerpo a cuerpo).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Free Elem Ammo Up",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Free+Elem+Ammo+Up"
+    }
+   ]
+  },
+  {
+   "name_en": "Special Ammo Boost",
+   "name_es": "Bonus tiro especial",
+   "max_level": 2,
+   "user_term_es": "Bonus Tiro Especial",
+   "effect_es": "Sube un 10% / 20% el poder del disparo especial (Wyvernheart/Wyvernsnipe), Perforadragones y Mil Dragones.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Special Ammo Boost",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Special+Ammo+Boost"
+    }
+   ]
+  },
+  {
+   "name_en": "Focus",
+   "name_es": "Tiempo de carga",
+   "max_level": 3,
+   "user_term_es": "(no citada)",
+   "effect_es": "Reduce los tiempos de carga y, según una guía, el enfriamiento del disparo especial de ballesta.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Focus",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Focus"
+    },
+    {
+     "title": "Windows Central - guía Fatalis (cita Focus para el enfriamiento)",
+     "url": "https://www.windowscentral.com/monster-hunter-world-fatalis-ultimate-guide"
+    }
+   ],
+   "notes_es": "Efecto sobre el enfriamiento del disparo especial: una sola fuente, needs_review."
+  },
+  {
+   "name_en": "Piercing Shots",
+   "name_es": "Disparo perforante",
+   "max_level": 2,
+   "user_term_es": "Disparo Perforante",
+   "effect_es": "Sube el daño de la munición Perforante (Pierce 1/2/3) un 10% / 20%.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Piercing Shots",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Piercing+Shots"
+    }
+   ]
+  },
+  {
+   "name_en": "Spread/Power Shots",
+   "name_es": "Disparo abanico/potente",
+   "max_level": 2,
+   "user_term_es": "Disparo Abanico",
+   "effect_es": "Sube el daño de la munición Abanico (Spread 1/2/3) un 10% / 20%. Existe Abanico nivel 3 en MHW.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Spread Power Shots",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Spread+Power+Shots"
+    },
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "name_en": "Normal Shots",
+   "name_es": "Disparo normal",
+   "max_level": 2,
+   "user_term_es": "Tiro Normal",
+   "effect_es": "Sube el daño de la munición Normal (Normal 1/2/3) un 10% / 20%.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Normal Shots",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Normal+Shots"
+    }
+   ]
+  },
+  {
+   "name_en": "Guard",
+   "name_es": "Guardia mejorada",
+   "max_level": 5,
+   "user_term_es": "Guardia Mejorada / Guardia 5",
+   "effect_es": "Reduce el retroceso al bloquear y el gasto de aguante. Nivel 5 es el máximo.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Guard",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Guard"
+    }
+   ]
+  },
+  {
+   "name_en": "Guard Up",
+   "name_es": "Escudo",
+   "max_level": 1,
+   "user_term_es": "Joya Escudo",
+   "effect_es": "Permite bloquear ataques normalmente imbloqueables. La 'Joya Escudo' del usuario corresponde a este skill (nivel 1).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Guard Up",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+    }
+   ],
+   "notes_es": "No confundir con el mod Escudo de la ballesta. Los ataques 'imbloqueables de verdad', como la supernova Zafiro de Safi'jiiva, no se bloquean ni con Escudo."
+  },
+  {
+   "name_en": "Offensive Guard",
+   "name_es": "Bloqueo agresivo",
+   "max_level": 3,
+   "user_term_es": "Bloqueo Agresivo",
+   "effect_es": "Sube el ataque un 5% / 10% / 15% de forma temporal tras un bloqueo perfecto.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Offensive Guard",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Offensive+Guard"
+    }
+   ]
+  },
+  {
+   "name_en": "Critical Element",
+   "name_es": "Elemento crítico",
+   "max_level": 1,
+   "user_term_es": "Elemento Crítico",
+   "effect_es": "Los críticos también multiplican el daño elemental. Con ballesta pesada el multiplicador es 1,5x. Existe True Critical Element ('Elemento crítico real', 1 nivel) como bonus.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Critical Element",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Critical+Element"
+    },
+    {
+     "title": "Fextralife MHW - True Critical Element",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/True+Critical+Element"
+    }
+   ]
+  },
+  {
+   "name_en": "Weakness Exploit",
+   "name_es": "Bonus punto débil",
+   "max_level": 3,
+   "user_term_es": "Debilidad / Punto débil",
+   "effect_es": "Sube la afinidad en puntos débiles: +10% / +15% / +30%, más extra en partes heridas.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Weakness Exploit",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Weakness+Exploit"
+    }
+   ]
+  },
+  {
+   "name_en": "Critical Eye",
+   "name_es": "Bonus afinidad",
+   "max_level": 7,
+   "user_term_es": "Afinidad / Ojo Crítico",
+   "effect_es": "Sube la afinidad: +5% por nivel hasta +30% en nivel 6 y +40% en nivel 7.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Critical Eye",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Critical+Eye"
+    }
+   ]
+  },
+  {
+   "name_en": "Health Boost",
+   "name_es": "Bonus salud",
+   "max_level": 3,
+   "user_term_es": "Salud 3 / Bonus Salud",
+   "effect_es": "Salud +15 / +30 / +50.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Health Boost",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Health+Boost"
+    }
+   ]
+  },
+  {
+   "name_en": "Stun Resistance",
+   "name_es": "Anti aturdimiento",
+   "max_level": 3,
+   "user_term_es": "Antiaturdimiento",
+   "effect_es": "Reduce la duración del aturdimiento un 60% / 90%; nivel 3 lo evita.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Stun Resistance",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Stun+Resistance"
+    }
+   ]
+  },
+  {
+   "name_en": "Mind's Eye/Ballistics",
+   "name_es": "Ojo mental/balística",
+   "max_level": 1,
+   "user_term_es": "Ojo Mental / Balística",
+   "effect_es": "Con armas a distancia solo aplica Balística: la munición alcanza el máximo poder a menor distancia. 'Ojo Mental' y 'Balística' son el mismo skill en MHW.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Mind's Eye Ballistics",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Mind%27s+Eye+Ballistics"
+    }
+   ],
+   "notes_es": "Bonus de set (p. ej., Maestría de Rathalos); en el juego es un único nivel."
+  },
+  {
+   "name_en": "Razor Sharp/Spare Shot",
+   "name_es": "Afiladísimo/tiro extra",
+   "max_level": 1,
+   "user_term_es": "Disparo Extra",
+   "effect_es": "Probabilidad de no gastar munición (aprox. 20% en ballestas). Existe True Razor Sharp/Spare Shot ('tiro extra real').",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Razor Sharp Spare Shot",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Razor+Sharp+Spare+Shot"
+    }
+   ],
+   "notes_es": "'Disparo Extra' del usuario = Spare Shot."
+  },
+  {
+   "name_en": "Slugger",
+   "name_es": "Bonus al aturdir",
+   "max_level": 5,
+   "user_term_es": "Bonus Aturdir",
+   "effect_es": "Sube la acumulación de aturdimiento +20% a +40% (nivel 3); niveles 4 y 5 necesitan Slugger Secret. Afecta a la munición Adhesiva (Sticky) y a los golpes cuerpo a cuerpo con ballesta.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Slugger",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Slugger"
+    }
+   ]
+  },
+  {
+   "name_en": "Agitator",
+   "name_es": "Instigador",
+   "max_level": 7,
+   "user_term_es": "Instigador",
+   "effect_es": "Sube ataque y afinidad mientras el monstruo está enfurecido; niveles 6-7 necesitan Agitator Secret.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Agitator",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Agitator"
+    }
+   ]
+  },
+  {
+   "name_en": "Evade Window",
+   "name_es": "Intervalo de evasión",
+   "max_level": 5,
+   "user_term_es": "Evasión",
+   "effect_es": "Alarga el tiempo de invulnerabilidad al esquivar.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Evade Window",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Evade+Window"
+    }
+   ]
+  },
+  {
+   "name_en": "Evade Extender",
+   "name_es": "Distancia de evasión",
+   "max_level": 3,
+   "user_term_es": "Extensión Evasión",
+   "effect_es": "Alarga la distancia de la esquiva.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Evade Extender",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Evade+Extender"
+    }
+   ]
+  },
+  {
+   "name_en": "Fire Attack (y Water/Thunder/Ice/Dragon Attack)",
+   "name_es": "Ataque de fuego (agua / rayo / hielo / draco)",
+   "max_level": 6,
+   "user_term_es": "Ataque Elemental 5-6",
+   "effect_es": "Nivel 1 +30, 2 +60, 3 +100 de elemento base; niveles 4-6 suman porcentajes (hasta +20% y +100). Solo afecta a munición elemental.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Fire Attack",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Fire+Attack"
+    }
+   ]
+  },
+  {
+   "name_en": "Recoil Down / Reload Speed / Steadiness",
+   "name_es": "No existen como habilidades de armadura en MHW",
+   "max_level": null,
+   "user_term_es": "Retroceso / Recarga (mods)",
+   "effect_es": "En MHW son mods de la ballesta (Supresor de retroceso, Asistencia de recarga, Supresor de desvío), no habilidades de armadura. No aparecen en el catálogo de habilidades de la app.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "name_en": "Wyvernheart / Wyvernsnipe",
+   "name_es": "Corazón de Wyvern / Francotirador de Wyvern (traducción no oficial)",
+   "max_level": null,
+   "user_term_es": "Coraje Wyvern / Francotirador",
+   "effect_es": "No son habilidades: son los dos tipos de disparo especial. Wyvernheart dispara una ráfaga continua hasta vaciar el medidor; Wyvernsnipe dispara un tiro de precisión que atraviesa. Cada ballesta trae uno fijo (p. ej., Safi's Burstcannon = Wyvernheart; Safi's Snipecannon = Wyvernsnipe).",
+   "sources": [
+    {
+     "title": "GameWith MHW Iceborne - How to use Heavy Bowgun",
+     "url": "https://gamewith.net/monsterhunterworld-iceborne/article/show/9282"
+    },
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    },
+    {
+     "title": "Fextralife MHW - Safi's Burstcannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Burstcannon"
+    },
+    {
+     "title": "Fextralife MHW - Safi's Snipecannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Snipecannon"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "kushala_wind",
+   "claim_es": "Kushala Daora: prohibido Perforante/Normal (rebotan); solo Explosivos.",
+   "verdict": "unclear",
+   "correction_es": "Fextralife dice que su barrera de viento 'desvía proyectiles y ataques cuerpo a cuerpo', sin distinguir tipos de munición. No hay fuente que diga que Perforante/Normal rebotan y Explosivos no. En MHW el skill Ojo mental/Balística evita los rebotes de ataques. Recomendación: no declarar 'prohibido'; sugerir Balística y Explosivos como opción.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Kushala Daora",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Kushala+Daora"
+    },
+    {
+     "title": "Fextralife MHW - Mind's Eye Ballistics",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Mind%27s+Eye+Ballistics"
+    }
+   ]
+  },
+  {
+   "id": "safi_sapphire",
+   "claim_es": "Safi'jiiva: la supernova Zafiro no se bloquea.",
+   "verdict": "confirmed",
+   "correction_es": "Correcto: el Zafiro del Emperador es un ataque verdaderamente imbloqueable, ni con Escudo (Guard Up). Se evita escondiéndose tras las rocas del mapa.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Guard Up",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+    },
+    {
+     "title": "Push Square - Safi'jiiva Siege",
+     "url": "https://www.pushsquare.com/news/2019/12/monster_hunter_world_icebornes_safijiiva_siege_is_live_on_ps4"
+    },
+    {
+     "title": "Fextralife MHW - Safi'jiiva",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi%27jiiva"
+    }
+   ]
+  },
+  {
+   "id": "bombardier",
+   "claim_es": "Felino Bombardero potencia Racimo y Adhesiva (Sticky).",
+   "verdict": "unclear",
+   "correction_es": "El skill de comida Felyne Bombardier sube el daño de ballestas, cañones, proyectiles de lanza pistola, Fuego de Wyvern y +15% la munición Adhesiva (Sticky) y las fases de impacto de hacha cargada. Racimo (Cluster) no se menciona en las fuentes. Corregir: 'potencia Sticky', no afirmar Racimo.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Felyne Bombardier",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Felyne+Bombardier"
+    },
+    {
+     "title": "Fextralife MHW - Artillery",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery"
+    }
+   ]
+  },
+  {
+   "id": "slugger_sticky",
+   "claim_es": "Slugger / Bonus Aturdir afecta al aturdimiento de la munición Adhesiva.",
+   "verdict": "confirmed",
+   "correction_es": "Correcto: Slugger lista expresamente la munición Adhesiva (Sticky) y los golpes cuerpo a cuerpo de ballesta. Power Barrel además sube la acumulación de aturdimiento de Sticky y Exhaust.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Slugger",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Slugger"
+    },
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "wyvern_type",
+   "claim_es": "Wyvernheart vs Wyvernsnipe: qué ballestas traen cuál.",
+   "verdict": "confirmed",
+   "correction_es": "Cada ballesta trae un tipo fijo. Ejemplos verificados: Safi's Burstcannon = Wyvernheart; Safi's Snipecannon = Wyvernsnipe. Existen mods para pasar a Tipo 2 de cada uno. La lista completa por arma la cubre la tabla local de ballestas.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Safi's Burstcannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Burstcannon"
+    },
+    {
+     "title": "Fextralife MHW - Safi's Snipecannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Snipecannon"
+    },
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "id": "spread3",
+   "claim_es": "Existe Abanico 3 y lo potencia el skill de disparo abanico.",
+   "verdict": "confirmed",
+   "correction_es": "Correcto: existe Spread 1/2/3 (ráfagas de 3, 5 y 7 impactos). El skill es 'Disparo abanico/potente' (Spread/Power Shots), con máximo nivel 2 (+10% / +20%).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    },
+    {
+     "title": "Fextralife MHW - Spread Power Shots",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Spread+Power+Shots"
+    }
+   ]
+  },
+  {
+   "id": "furious_rajang_quest",
+   "claim_es": "'Mew are Number One' como misión de Rajang Furioso.",
+   "verdict": "confirmed",
+   "correction_es": "Correcto: 'Mew are Number One!' es una misión de evento de Rajang Furioso (Furious Rajang), rango maestro. Otras misiones con Rajang Furioso: 'The Fury Remains', 'Mighty Muscle Monkey Madness', 'Monkey Business', 'All That Glitters is Furious'. Confirmado en Fextralife y en el catálogo local de la app.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Furious Rajang (misiones objetivo)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Furious+Rajang"
+    }
+   ]
+  },
+  {
+   "id": "leshen_pc",
+   "claim_es": "Leshen / Leshen Antiguo existen en PC (evento Witcher) y la señal Igni ayuda.",
+   "verdict": "unclear",
+   "correction_es": "Existen: 'Contract: Trouble in the Ancient Forest' (Leshen, rango alto, solo un jugador) y 'Contract: Woodland Spirit' (Leshen Antiguo, estrellas 9, requiere HR50). El evento Witcher llegó a PC. Igni es una señal de Geralt (el personaje jugable en la misión), no una herramienta del cazador común; su uso descrito es quemar las raíces de Leshen. No hay fuente que diga que 'aturde'. Corregir el texto de la guía.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Contract: Woodland Spirit",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Contract:+Woodland+Spirit"
+    },
+    {
+     "title": "TheGamer - evento Witcher en PC",
+     "url": "https://www.thegamer.com/the-witcher-3-geralt-monster-hunter-world-pc-event/"
+    }
+   ]
+  },
+  {
+   "id": "behemoth_extreme",
+   "claim_es": "Behemoth Extremo: Guardia 5 + Escudo + Regeneración; rol de ballesta pesada.",
+   "verdict": "unclear",
+   "correction_es": "La misión se llama 'A Visitor from Eorzea (Extreme)': evento de HR50, Behemoth curtido, 30 minutos, Elder's Recess, con daño fijo de vida (monstruo de incursión). Escudo (Guard Up) es necesario para su 'belly-flop' y la explosión de fuego. El rol recomendado para la ballesta (Explosivos/Abanico) no está respaldado por una fuente: marcar como sugerencia.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - A Visitor from Eorzea (Extreme)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/A+Visitor+from+Eorzea+(Extreme)"
+    },
+    {
+     "title": "Fextralife MHW - Guard Up",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+    }
+   ]
+  },
+  {
+   "id": "kulve_stage",
+   "claim_es": "Kulve Taroth figura como 'Base (MHW)'.",
+   "verdict": "confirmed",
+   "correction_es": "Parcialmente correcto: el asedio de Kulve Taroth es del juego base (rango alto, 'The Fury of El Dorado'). La versión de rango maestro es la misión de evento 'The Eternal Gold Rush' de Iceborne, que no es un asedio. Mantener 'Base (asedio) + Iceborne (evento MR)'.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Kulve Taroth",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Kulve+Taroth"
+    }
+   ]
+  },
+  {
+   "id": "fatalis_shield",
+   "claim_es": "Fatalis: evitar escudo pesado.",
+   "verdict": "unclear",
+   "correction_es": "Una guía advierte de que Fatalis causa tanto daño de chip al bloquear que puede dejarte en block-stun hasta morir, y considera Guard/Guard Up más viables en Lanza. Fextralife lista el aliento de fuego cargado entre los ataques que requieren Escudo. No hay fuente específica de ballesta pesada: la recomendación es razonable pero marcarla como consejo.",
+   "sources": [
+    {
+     "title": "Windows Central - guía Fatalis",
+     "url": "https://www.windowscentral.com/monster-hunter-world-fatalis-ultimate-guide"
+    },
+    {
+     "title": "Fextralife MHW - Guard Up",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Guard+Up"
+    }
+   ]
+  },
+  {
+   "id": "alatreon_element",
+   "claim_es": "Elemental es viable contra Safi'jiiva y Alatreon (Juicio Escatón necesita elemento).",
+   "verdict": "unclear",
+   "correction_es": "Cierto: el Juicio de Escaton se debilita al derribar a Alatreon con daño elemental. Pero la ballesta pesada tiene un multiplicador elemental de 0,2 (el más bajo), lo que exige umbrales altos (aprox. 3.188 / 4.250 / 5.313 / 6.375 según un cálculo de la comunidad) frente a ~580 del espadón. Elemental con ballesta pesada contra Alatreon es posible pero poco eficiente; mejor depender del equipo. Contra Safi'jiiva no hay requisito elemental.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Alatreon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Alatreon"
+    },
+    {
+     "title": "Gamestegy - Alatreon elemental thresholds",
+     "url": "https://gamestegy.com/post/monster-hunter-world-iceborne/245/alatreon-elemental-thresholds"
+    }
+   ]
+  },
+  {
+   "id": "safi_progression",
+   "claim_es": "Snipecannon / Burstcannon se citan en la progresión inicial.",
+   "verdict": "refuted",
+   "correction_es": "Safi's Snipecannon y Safi's Burstcannon son armas especiales del asedio de Safi'jiiva (rareza 12, no mejorables); no son de progresión inicial. El Excel las usa como 'pre-endgame' para varios monstruos.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Safi's Snipecannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Snipecannon"
+    },
+    {
+     "title": "Fextralife MHW - Safi's Burstcannon",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Safi's+Burstcannon"
+    }
+   ]
+  },
+  {
+   "id": "artillery_cap",
+   "claim_es": "Artillería 5 mediante Zorah Magdaros.",
+   "verdict": "confirmed",
+   "correction_es": "Artillería llega a 3 de forma normal. Artillería clave (Artillery Secret) la sube a 5: se activa con 3 piezas de Zorah α+ o β+ (Esencia de Zorah Magdaros), o 4 piezas de Raging Brachy α+/β+ (Voluntad de Brachydios). Deben ser las piezas de rango maestro (+), no las de rango alto.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Zorah Magdaros Essence",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+    },
+    {
+     "title": "Fextralife MHW - Artillery Secret",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Artillery+Secret"
+    }
+   ]
+  }
+ ],
+ "armor": [
+  {
+   "user_text": "3 Zorah (+ Acidic Glavenus β + Zinogre α)",
+   "name_en": "Zorah α+/β+ (MR) x3; Acidic Glavenus β+; Zinogre α+",
+   "notes_es": "Plausible. Zorah Magdaros Essence exige 3 piezas del set de rango maestro Zorah α+ o β+. Acidic Glavenus y Zinogre existen en MR como α+/β+. Aclarar 'MR' en la guía (con piezas α/β/γ de rango alto no se activa).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Zorah Magdaros Essence",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Zorah+Magdaros+Essence"
+    }
+   ]
+  },
+  {
+   "user_text": "Tocado Dorado β",
+   "name_en": "Golden Lunehelm β+ (set Golden Lune β+, de Rathian Dorada)",
+   "notes_es": "Probable error de nombre: el yelmo se llama 'Yelmo luna dorada β+' en el catálogo, no 'Tocado Dorado'. Es pieza de MR.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Master Rank Armor",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Master+Rank+Armor"
+    }
+   ]
+  },
+  {
+   "user_text": "Kaiser α",
+   "name_en": "Kaiser Crown/Mail/Vambraces/Coil/Greaves α (set Teostra α)",
+   "notes_es": "Correcto: 'Káiser' son las piezas del set Teostra α/β/γ (rango alto). Ej.: Kaiser Mail α aporta Bonus tiro especial (Special Ammo Boost).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Special Ammo Boost",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Special+Ammo+Boost"
+    }
+   ]
+  },
+  {
+   "user_text": "Shara β / Kirin β",
+   "name_en": "Shara Ishvalda β+ ; Kirin β",
+   "notes_es": "Existen: Shara Ishvalda α+/β+ (MR) y Kirin α/β/γ (HR) con α+/β+ (MR).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Heavy Bowgun (attachments / mods)",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Heavy+Bowgun"
+    }
+   ]
+  },
+  {
+   "user_text": "Kulve α+ / Velkhana γ+ / 2 Velkhana β / 5 Safi'jiiva",
+   "name_en": "Kulve Taroth α+; Velkhana γ+; Velkhana β+; Safi'jiiva α+/β+ (Safi Crested ...)",
+   "notes_es": "Los sets existen en MR. 'Velkhana β' debería ser β+ en MR.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Armor sets Iceborne",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Master+Rank+Armor"
+    }
+   ]
+  },
+  {
+   "user_text": "4 Fatalis",
+   "name_en": "Fatalis α+ / β+ (set Fatalis Legend)",
+   "notes_es": "Existen Fatalis α+/β+ de rango maestro. El set bonus Fatalis Legend da 'Inheritance' con 2 piezas y 'Transcendence' con 4 (secretos de habilidades). Contradice la restricción de la guía (sin Fatalis en progresión); mantener solo en endgame.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Fatalis Alpha+ Armor",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Fatalis+Alpha+++Armor"
+    }
+   ]
+  },
+  {
+   "user_text": "Kjárr (Spark, Ice, Elemental, Rage)",
+   "name_en": "Kjárr weapons (Scorchcannon etc.)",
+   "notes_es": "Las ballestas Kjárr existen en Iceborne (p. ej., Scorchcannon rareza 12). Los nombres 'Kjárr Spark/Ice/Rage/Elemental' no se pudieron verificar: needs_review.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Iceborne Heavy Bowguns",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Iceborne+Heavy+Bowguns"
+    }
+   ]
+  }
+ ],
+ "augments": [
+  {
+   "id": "slots",
+   "name_en": "Extra Augmentation Slots",
+   "name_es": "Ranuras de personalización extra",
+   "effect_es": "Rareza 10 / 11 / 12: 5 / 4 / 3 ranuras de personalización por defecto; con mejoras se llega a 10 / 8 / 6. No se pueden revertir.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "attack",
+   "name_en": "Attack Increase",
+   "name_es": "Aumento de ataque",
+   "effect_es": "+5 de ataque bruto por aplicación. Recomendado en ballesta pesada: sube todo el daño de munición.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "affinity",
+   "name_en": "Affinity Increase",
+   "name_es": "Aumento de afinidad",
+   "effect_es": "+10% la primera vez y +5% en las siguientes. Útil con Debilidad y Elemento crítico.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "defense_health_deco",
+   "name_en": "Defense Increase / Health Regen / Decoration Slot",
+   "name_es": "Defensa / Regeneración de salud / Ranura de joya",
+   "effect_es": "Defensa +10 con un efecto de reducción de daño; regeneración de salud proporcional al daño que infliges; y una ranura de joya adicional.",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "element_status",
+   "name_en": "Element/Status Effect Up",
+   "name_es": "Aumento de elemento/estado",
+   "effect_es": "+30 de elemento/estado base por aplicación. En ballestas pesadas el elemento viene de la munición, no de la ballesta; probablemente sin utilidad (needs_review).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "custom_upgrades",
+   "name_en": "Custom Upgrades",
+   "name_es": "Mejoras personalizadas",
+   "effect_es": "Pequeño bonus de estadísticas y cambio de aspecto. Solo en armas con base Acero, Hueso, Kulve Taroth o Kjárr (no únicas).",
+   "sources": [
+    {
+     "title": "Fextralife MHW - Augmentations and Upgrades",
+     "url": "https://monsterhunterworld.wiki.fextralife.com/Augmentations+and+Upgrades"
+    }
+   ]
+  },
+  {
+   "id": "safi_awakening",
+   "name_en": "Safi'jiiva Awakening",
+   "name_es": "Despertar de Safi'jiiva",
+   "effect_es": "Las ballestas de Safi se despiertan en la herrería con materiales del asedio. Las ballestas pesadas pueden usar habilidades despertadas relacionadas con munición (Supresor de retroceso, Supresor de desvío, Asistencia de recarga). Solo un despertar de nivel VI a la vez. Datos de Game8/GameWith; no verificados en página completa (needs_review).",
+   "sources": [
+    {
+     "title": "Game8 MHW - Safi'jiiva awakened abilities",
+     "url": "https://game8.co/games/Monster-Hunter-World/archives/297487"
+    },
+    {
+     "title": "GameWith MHW - Safi'jiiva awakened",
+     "url": "https://gamewith.net/monsterhunterworld-iceborne/article/show/14528"
+    }
+   ]
+  }
+ ]
+}
